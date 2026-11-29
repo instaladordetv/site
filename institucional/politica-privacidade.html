@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade | Instalador de TV em Santos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Acessibilidade */
+    .skip-links {
+      position: absolute;
+      top: -100px;
+      left: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 16px;
+      z-index: 100;
+      transition: top 0.2s;
+    }
+    .skip-links:focus {
+      top: 0;
+    }
+
+    /* Cabeçalho / Navbar */
+    header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+      color: #ffffff;
+      padding: 4rem 1.5rem 5.5rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Conteúdo Principal */
+    main {
+      max-width: 860px;
+      margin: -3rem auto 4rem;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 3rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+    }
+
+    .intro-box {
+      background-color: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 2.5rem;
+      font-size: 0.98rem;
+    }
+
+    .intro-box a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .intro-box a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .section-number {
+      background-color: #eff6ff;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      margin: 1rem 0;
+      padding-left: 0.25rem;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    ul li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 1.2rem;
+      position: absolute;
+      left: 0;
+      top: -2px;
+    }
+
+    ul li strong {
+      color: var(--primary);
+    }
+
+    .update-badge {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .badge {
+      background-color: #f1f5f9;
+      color: var(--primary);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: var(--primary);
+      color: #cbd5e1;
+      padding: 4rem 1.5rem 2rem;
+    }
+
+    .footer-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid #334155;
+    }
+
+    .footer-col h3 {
+      color: #ffffff;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .footer-col p {
+      font-size: 0.92rem;
+      color: #94a3b8;
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-top: 0.5rem;
+      transition: background-color 0.2s;
+    }
+
+    .contact-btn:hover {
+      background-color: #15803d;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      max-width: 1100px;
+      margin: 2rem auto 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .policy-card {
+        padding: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#conteudo-principal" class="skip-links">Pular para o conteúdo principal</a>
+  <a href="#navegacao" class="skip-links">Pular para a navegação</a>
+
+  <!-- Cabeçalho -->
+  <header id="navegacao">
+    <div class="nav-container">
+      <a href="https://www.instaladortv.com/" class="brand">
+        Instalador<span>TV</span>.com
+      </a>
+      <nav class="nav-links" aria-label="Navegação Principal">
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="transparencia.html">Transparência</a>
+        <a href="politica-privacidade.html" class="active">Política de Privacidade</a>
+        <a href="termos.html">Termos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Superior -->
+  <div class="hero">
+    <h1>Política de Privacidade</h1>
+    <p>Política de Privacidade | InstaladorTV.com</p>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main id="conteudo-principal">
+    <article class="policy-card">
+      
+      <div class="intro-box">
+        A sua privacidade é uma prioridade para o <a href="https://www.instaladortv.com/">InstaladorTV.com</a>. Esta política detalha como tratamos as informações coletadas em nossa plataforma, reafirmando nosso compromisso com a transparência e a segurança de nossos usuários e clientes em Santos e em todo o Brasil.
+      </div>
+
+      <section>
+        <h2><span class="section-number">1</span> Coleta de Informações</h2>
+        <p>Solicitamos informações pessoais (como nome e WhatsApp) apenas quando estritamente necessário para:</p>
+        <ul>
+          <li>Realizar orçamentos de instalação de TV e serviços elétricos.</li>
+          <li>Responder a dúvidas técnicas enviadas via formulário ou chat.</li>
+          <li>Melhorar sua experiência de navegação através de análises de dados.</li>
+        </ul>
+        <p>Fazemo-lo por meios justos e legais, sempre com o seu consentimento explícito.</p>
+      </section>
+
+      <section>
+        <h2><span class="section-number">2</span> Retenção e Segurança de Dados</h2>
+        <p>As informações coletadas são armazenadas apenas pelo tempo necessário para cumprir o serviço solicitado ou obrigações legais. Protegemos esses dados utilizando padrões de segurança comercialmente aceitos para evitar acessos não autorizados, divulgação ou modificação.</p>
+      </section>
+
+      <section>
+        <h2><span class="section-number">3</span> Compartilhamento com Terceiros e Links Externos</h2>
+        <p>O <strong>InstaladorTV.com</strong> não compartilha informações de identificação pessoal publicamente. No entanto, o usuário deve estar ciente de que:</p>
+        <ul>
+          <li><strong>Links de Afiliados:</strong> Nosso site contém recomendações de produtos com links para parceiros (como Amazon ou Mercado Livre). Ao clicar nesses links, você será direcionado a sites externos com suas próprias políticas de privacidade, sobre as quais não temos controle.</li>
+          <li><strong>Serviços de Análise:</strong> Podemos utilizar cookies de terceiros (como Google Analytics) para entender o comportamento de navegação e otimizar nosso conteúdo técnico.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="section-number">4</span> Direitos do Usuário</h2>
+        <p>Você é livre para recusar a nossa solicitação de informações pessoais, ciente de que isso poderá inviabilizar a prestação de certos serviços, como o agendamento de visitas técnicas ou o recebimento de consultorias personalizadas.</p>
+      </section>
+
+      <section>
+        <h2><span class="section-number">5</span> Compromisso do Usuário</h2>
+        <p>Ao navegar no <strong>InstaladorTV.com</strong>, o usuário compromete-se a:</p>
+        <ul>
+          <li><strong>Uso Ético:</strong> Não utilizar as informações técnicas aqui disponibilizadas para fins ilegais ou prejudiciais.</li>
+          <li><strong>Integridade do Sistema:</strong> Não introduzir vírus ou qualquer software que possa comprometer a integridade do hardware ou software da plataforma.</li>
+          <li><strong>Respeito à Propriedade:</strong> Respeitar o conteúdo intelectual e as análises técnicas produzidas por Milton Santos.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="section-number">6</span> Mais Informações e Cookies</h2>
+        <p>Para garantir o funcionamento de recursos como comparativos de produtos e botões de contato, utilizamos cookies. Recomendamos mantê-los ativos para uma experiência completa. Caso deseje desativá-los, você pode fazê-lo diretamente nas configurações do seu navegador.</p>
+        <p>Se tiver dúvidas sobre como lidamos com seus dados, entre em contato através de nossos canais oficiais.</p>
+      </section>
+
+      <div class="update-badge">
+        <span>Esta política é efetiva a partir de <strong>Maio de 2023</strong>.</span>
+        <span class="badge">Última atualização: Dezembro de 2025</span>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Instalador de TV em Santos</h3>
+        <p>Técnico especializado na instalação de suportes de TV em paredes e painéis. Configuração completa de Smart TVs.</p>
+        <a href="tel:+5513991171478" class="contact-btn">
+          📞 (13) 99117-1478
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Atendimento</h3>
+        <p><strong>Atendemos em Santos</strong><br>Base de atendimento técnico em Santos - SP</p>
+        <p>Atendimento exclusivo na cidade de Santos</p>
+        <p><strong>Horário de atendimento:</strong><br>Segunda a Sábado: 08:00 às 17:00</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links Rápidos</h3>
+        <div class="footer-links">
+          <a href="quem-somos.html">Quem Somos</a>
+          <a href="transparencia.html">Transparência</a>
+          <a href="politica-privacidade.html">Política de Privacidade</a>
+          <a href="termos.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 InstaladorTV.com - Referência em instalação de TV</p>
+    </div>
+  </footer>
+
+</body>
+</html>

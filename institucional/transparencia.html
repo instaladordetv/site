@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Transparência | Instalador de TV em Santos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Acessibilidade */
+    .skip-links {
+      position: absolute;
+      top: -100px;
+      left: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 16px;
+      z-index: 100;
+      transition: top 0.2s;
+    }
+    .skip-links:focus {
+      top: 0;
+    }
+
+    /* Cabeçalho / Navbar */
+    header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+      color: #ffffff;
+      padding: 4rem 1.5rem 5.5rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* Conteúdo Principal */
+    main {
+      max-width: 860px;
+      margin: -3rem auto 4rem;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 3rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+    }
+
+    .intro-box {
+      background-color: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 2.5rem;
+      font-size: 0.98rem;
+    }
+
+    .intro-box a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .intro-box a:hover {
+      text-decoration: underline;
+    }
+
+    .intro-box p {
+      margin-bottom: 0.85rem;
+    }
+
+    .intro-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .section-number {
+      background-color: #eff6ff;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      list-style: none;
+      margin: 1rem 0;
+      padding-left: 0.25rem;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    ul li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 1.2rem;
+      position: absolute;
+      left: 0;
+      top: -2px;
+    }
+
+    ul li strong {
+      color: var(--primary);
+    }
+
+    .signature-box {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .signature-info strong {
+      display: block;
+      color: var(--primary);
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .signature-info span {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background-color 0.2s;
+    }
+
+    .whatsapp-btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: var(--primary);
+      color: #cbd5e1;
+      padding: 4rem 1.5rem 2rem;
+    }
+
+    .footer-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid #334155;
+    }
+
+    .footer-col h3 {
+      color: #ffffff;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .footer-col p {
+      font-size: 0.92rem;
+      color: #94a3b8;
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-top: 0.5rem;
+      transition: background-color 0.2s;
+    }
+
+    .contact-btn:hover {
+      background-color: #15803d;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      max-width: 1100px;
+      margin: 2rem auto 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .policy-card {
+        padding: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#conteudo-principal" class="skip-links">Pular para o conteúdo principal</a>
+  <a href="#navegacao" class="skip-links">Pular para a navegação</a>
+
+  <!-- Cabeçalho -->
+  <header id="navegacao">
+    <div class="nav-container">
+      <a href="https://www.instaladortv.com/" class="brand">
+        Instalador<span>TV</span>.com
+      </a>
+      <nav class="nav-links" aria-label="Navegação Principal">
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="transparencia.html" class="active">Transparência</a>
+        <a href="politica-privacidade.html">Política de Privacidade</a>
+        <a href="termos.html">Termos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Superior -->
+  <div class="hero">
+    <h1>Política de Transparência</h1>
+    <p>Transparência e Ética Editorial | InstaladorTV.com</p>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main id="conteudo-principal">
+    <article class="policy-card">
+
+      <div class="intro-box">
+        <p>No <a href="https://www.instaladortv.com/">InstaladorTV.com</a>, acreditamos que a confiança é a base de qualquer recomendação técnica. Como profissionais que atuam diariamente na casa de clientes, sabemos que uma escolha errada pode resultar em prejuízos materiais e riscos à segurança.</p>
+        <p>Por isso, estabelecemos esta <strong>Política de Transparência</strong> para esclarecer como produzimos nosso conteúdo e como mantemos este portal ativo.</p>
+      </div>
+
+      <section>
+        <h2><span class="section-number">1</span> Como selecionamos os produtos?</h2>
+        <p>Diferente de sites de tecnologia genéricos, nossas recomendações nascem "do campo para a web". Os suportes de TV, antenas, cabos e dispositivos que analisamos são, em sua grande maioria, <strong>equipamentos que instalamos, configuramos e testamos na prática</strong> em nossos atendimentos em Santos e região.</p>
+        <p>Nossos critérios de seleção baseiam-se em:</p>
+        <ul>
+          <li><strong>Segurança Estrutural:</strong> Capacidade real de carga e qualidade dos materiais.</li>
+          <li><strong>Facilidade de Instalação:</strong> Avaliamos se o produto oferece um bom acabamento e manual claro.</li>
+          <li><strong>Custo-Benefício:</strong> Recomendamos o que realmente entrega valor pelo preço cobrado.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="section-number">2</span> Divulgação de Links de Afiliados</h2>
+        <p>Para manter a estrutura do site, a produção de guias gratuitos e a atualização constante de informações técnicas, o <strong>InstaladorTV.com</strong> participa de programas de marketing de afiliados (como Amazon, Mercado Livre, entre outros).</p>
+        <p>O que isso significa para você?</p>
+        <ul>
+          <li><strong>Quando você clica em um link de produto</strong> no nosso site e realiza uma compra, nós podemos receber uma pequena comissão do lojista.</li>
+          <li><strong>Isso não gera nenhum custo adicional para você.</strong> O preço do produto é exatamente o mesmo.</li>
+          <li><strong>Nossa opinião técnica não é influenciada</strong> por essas comissões. Se um produto é de baixa qualidade, nós o diremos ou simplesmente não o recomendaremos, pois nossa prioridade é a sua segurança e a nossa reputação técnica de <strong>20 anos</strong>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="section-number">3</span> Independência Editorial</h2>
+        <p>Não aceitamos pagamentos para publicar avaliações "positivas" de produtos que não aprovamos tecnicamente. Nosso compromisso principal é com o leitor e com o cliente final. Se um fabricante nos envia um produto para teste, deixaremos isso claro, mas a análise manterá o rigor e a imparcialidade que nossos clientes de Santos já conhecem.</p>
+      </section>
+
+      <section>
+        <h2><span class="section-number">4</span> Responsabilidade Técnica</h2>
+        <p>Embora forneçamos orientações detalhadas baseadas em normas técnicas (como a <strong>NBR 5410</strong>), lembramos que cada instalação é única. O conteúdo do site é informativo. Sempre recomendamos que serviços que envolvam furação de infraestrutura e manipulação de redes elétricas sejam realizados por um profissional qualificado.</p>
+      </section>
+
+      <section>
+        <h2><span class="section-number">5</span> Dúvidas?</h2>
+        <p>Se você tiver qualquer dúvida sobre nossa relação com parceiros ou sobre como testamos os produtos, sinta-se à vontade para entrar em contato conosco.</p>
+
+        <div class="signature-box">
+          <div class="signature-info">
+            <strong>Milton Santos</strong>
+            <span>Especialista Técnico e Consultor de Produtos de Tecnologia</span>
+          </div>
+          <a href="tel:+5513991171478" class="whatsapp-btn">
+            Falar com Milton Santos
+          </a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Instalador de TV em Santos</h3>
+        <p>Técnico especializado na instalação de suportes de TV em paredes e painéis. Configuração completa de Smart TVs.</p>
+        <a href="tel:+5513991171478" class="contact-btn">
+          📞 Chamar no WhatsApp
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Atendimento</h3>
+        <p><strong>Atendemos em Santos</strong><br>Base de atendimento técnico em Santos - SP</p>
+        <p>Atendimento exclusivo na cidade de Santos</p>
+        <p><strong>Horário de atendimento:</strong><br>Segunda a Sábado: 08:00 às 17:00</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links Rápidos</h3>
+        <div class="footer-links">
+          <a href="quem-somos.html">Quem Somos</a>
+          <a href="transparencia.html">Transparência</a>
+          <a href="politica-privacidade.html">Política de Privacidade</a>
+          <a href="termos.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 InstaladorTV.com - Referência em instalação de TV</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página não encontrada (404) | Instalador de TV em Santos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #1e283a;
+      --bg-card: #27344b;
+      --accent-gold: #e5b84b;
+      --accent-gold-hover: #f0c75e;
+      --whatsapp-green: #25d366;
+      --whatsapp-green-hover: #20bd5a;
+      --text-light: #ffffff;
+      --text-muted: #cbd5e1;
+      --border-subtle: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      line-height: 1.6;
+    }
+
+    /* Cabeçalho simples */
+    header {
+      padding: 1.25rem 2rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text-light);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand span {
+      color: var(--accent-gold);
+    }
+
+    /* Conteúdo Principal */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+
+    .error-container {
+      max-width: 640px;
+      width: 100%;
+      text-align: center;
+      background: var(--bg-card);
+      padding: 3rem 2rem;
+      border-radius: 16px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Ilustração estilizada de TV "Sem Sinal" */
+    .tv-frame {
+      width: 180px;
+      height: 110px;
+      margin: 0 auto 1.5rem;
+      background: #111827;
+      border: 4px solid #475569;
+      border-radius: 10px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      overflow: hidden;
+    }
+
+    .tv-frame::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.03),
+        rgba(255, 255, 255, 0.03) 2px,
+        transparent 2px,
+        transparent 4px
+      );
+      pointer-events: none;
+    }
+
+    .tv-code {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: var(--accent-gold);
+      text-shadow: 0 0 12px rgba(229, 184, 75, 0.4);
+    }
+
+    .tv-stand {
+      width: 70px;
+      height: 8px;
+      background: #475569;
+      margin: -4px auto 1.75rem;
+      border-radius: 0 0 6px 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(229, 184, 75, 0.15);
+      color: var(--accent-gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+      color: var(--text-light);
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    /* Botões de Ação */
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-gold);
+      color: #111827;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-gold-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp-green);
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-green-hover);
+      transform: translateY(-2px);
+    }
+
+    /* Links Rápidos */
+    .quick-links {
+      margin-top: 2.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .quick-links a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      margin: 0 0.6rem;
+    }
+
+    .quick-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Rodapé */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    @media (max-width: 480px) {
+      .error-container {
+        padding: 2.25rem 1.25rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="brand">
+      📺 Instalador de TV <span>em Santos</span>
+    </a>
+  </header>
+
+  <main>
+    <div class="error-container">
+      <!-- Ícone visual de TV com erro 404 -->
+      <div class="tv-frame" aria-hidden="true">
+        <span class="tv-code">404</span>
+      </div>
+      <div class="tv-stand" aria-hidden="true"></div>
+
+      <span class="badge">Sinal não encontrado</span>
+      <h1>Ops! Essa página saiu do ar.</h1>
+      <p>
+        O link que você acessou pode ter sido movido ou não existe mais. 
+        Mas não se preocupe: continuamos instalando sua TV com segurança, nivelamento a laser e acabamento sem fios em Santos.
+      </p>
+
+      <div class="actions">
+        <a href="index.html" class="btn btn-primary">
+          Voltar para a Página Inicial
+        </a>
+        <a href="https://wa.me/5513991171478?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20instala%C3%A7%C3%A3o%20de%20TV." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          Solicitar Orçamento no WhatsApp
+        </a>
+      </div>
+
+      <div class="quick-links">
+        <span>Ou acesse diretamente:</span><br><br>
+        <a href="index.html#servicos-title">Serviços</a> •
+        <a href="index.html#area-cobertura">Bairros Atendidos</a> •
+        <a href="index.html#faq-title">Perguntas Frequentes</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 InstaladorTV.com - Atendimento em Santos - SP • Seg a Sáb: 08:00 às 17:00
+  </footer>
+
+</body>
+</html>

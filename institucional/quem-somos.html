@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quem Somos | Instalador de TV em Santos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Acessibilidade */
+    .skip-links {
+      position: absolute;
+      top: -100px;
+      left: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 16px;
+      z-index: 100;
+      transition: top 0.2s;
+    }
+    .skip-links:focus {
+      top: 0;
+    }
+
+    /* Cabeçalho / Navbar */
+    header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+      color: #ffffff;
+      padding: 4rem 1.5rem 5.5rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Conteúdo Principal */
+    main {
+      max-width: 920px;
+      margin: -3rem auto 4rem;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 3rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+    }
+
+    .intro-box {
+      background-color: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 2.25rem;
+      font-size: 0.98rem;
+    }
+
+    .intro-box strong {
+      color: var(--primary);
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 2rem;
+      align-items: center;
+      margin-top: 1rem;
+    }
+
+    .tech-photo {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+
+    .tech-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .tech-photo figcaption {
+      padding: 0.75rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: #f1f5f9;
+      border-top: 1px solid var(--border-color);
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.32rem;
+      font-weight: 700;
+      margin-bottom: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .section-number {
+      background-color: #eff6ff;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      margin: 1rem 0;
+      padding-left: 0.25rem;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 0.8rem;
+    }
+
+    ul li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 1.2rem;
+      position: absolute;
+      left: 0;
+      top: -2px;
+    }
+
+    ul li strong {
+      color: var(--primary);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .faq-item {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 1.15rem 1.35rem;
+    }
+
+    .faq-item h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .faq-item p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
+    .highlight-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .info-box {
+      background: #f1f5f9;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    .info-box span {
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: var(--primary);
+      color: #cbd5e1;
+      padding: 4rem 1.5rem 2rem;
+    }
+
+    .footer-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid #334155;
+    }
+
+    .footer-col h3 {
+      color: #ffffff;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .footer-col p {
+      font-size: 0.92rem;
+      color: #94a3b8;
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-top: 0.5rem;
+      transition: background-color 0.2s;
+    }
+
+    .contact-btn:hover {
+      background-color: #15803d;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      max-width: 1100px;
+      margin: 2rem auto 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .policy-card {
+        padding: 1.75rem;
+      }
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#conteudo-principal" class="skip-links">Pular para o conteúdo principal</a>
+  <a href="#navegacao" class="skip-links">Pular para a navegação</a>
+
+  <!-- Cabeçalho -->
+  <header id="navegacao">
+    <div class="nav-container">
+      <a href="https://www.instaladortv.com/" class="brand">
+        Instalador<span>TV</span>.com
+      </a>
+      <nav class="nav-links" aria-label="Navegação Principal">
+        <a href="quem-somos.html" class="active">Quem Somos</a>
+        <a href="transparencia.html">Transparência</a>
+        <a href="politica-privacidade.html">Política de Privacidade</a>
+        <a href="termos.html">Termos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Superior -->
+  <div class="hero">
+    <h1>Quem Somos</h1>
+    <p>Técnico Especializado em Instalação de TV em Santos — referência em áudio e vídeo no bairro do Boqueirão.</p>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main id="conteudo-principal">
+    <article class="policy-card">
+
+      <div class="intro-box">
+        <p><strong>Técnico Especializado em Instalação de TV em Santos:</strong> Serviço de <strong>Instalação de TV em Santos</strong> localizado no coração do bairro do Boqueirão, referência em serviços técnicos de áudio e vídeo na cidade de Santos - SP.</p>
+        <p style="margin-bottom: 0;">Nossa missão é unir o rigor das <strong>normas técnicas de segurança</strong> com um atendimento personalizado, garantindo que sua única preocupação seja escolher o que assistir.</p>
+      </div>
+
+      <section>
+        <h2><span class="section-number">1</span> Experiência que Gera Confiança</h2>
+        <div class="experience-grid">
+          <div>
+            <p>Com <strong>mais de 20 anos de trajetória</strong>, Milton Santos é o instalador de TV mais antigo e mais bem avaliado em Santos.</p>
+            <p>Sua reputação foi construída sobre resultados reais: mantemos a <strong>nota máxima (5 estrelas) no Google Maps</strong>, com mais de 150 avaliações que comprovam o compromisso com a excelência.</p>
+            <p style="margin-bottom: 0;">Sua atuação é o ponto de encontro entre o conhecimento técnico rigoroso e a paixão por sistemas de entretenimento de alta performance.</p>
+          </div>
+          <figure class="tech-photo">
+            <img src="assets/img/instalar-tv.jpg" alt="Milton – Técnico Especialista em Instalação de TV">
+            <figcaption>Milton – Técnico Especialista em Instalação de TV</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="section-number">2</span> Atendimento Técnico e Relacionamento Humanizado</h2>
+        <ul>
+          <li><strong>Rigor Técnico e Segurança:</strong> Seguimos estritamente as diretrizes de segurança das <strong>normas NBR 5410 e NR 10</strong>. Utilizamos insumos de alta resistência específicos para cada superfície (alvenaria, painéis de MDF e paredes de drywall), garantindo a fixação firme e segura de Smart TVs de até 65 polegadas ou mais.</li>
+          <li><strong>Atenção Especial e Dedicada ao Público Sênior:</strong> Entendemos que a tecnologia deve ser acessível a todos. O técnico <strong>Milton</strong> é amplamente reconhecido em Santos pelo seu atendimento humanizado, empático e paciente com idosos. Mais do que a montagem física, ele garante uma explicação didática e sem pressa sobre como usar o controle remoto, alternar canais e navegar nos aplicativos de streaming.</li>
+          <li><strong>Configuração Completa do Sistema:</strong> Após a fixação física do suporte, realizamos a conexão com a rede Wi-Fi, atualização do sistema e configuração prática dos principais aplicativos (Netflix, Prime Video, Disney+, Globoplay e YouTube), deixando a TV pronta para uso.</li>
+          <li><strong>Limpeza, Organização e Estética:</strong> Sua casa é tratada com total respeito. Realizamos perfurações limpas e precisas, organizando a fiação de forma discreta para esconder cabos HDMI e de energia no painel ou canaletas, entregando o ambiente impecável.</li>
+          <li><strong>Pontualidade e Respeito ao Seu Tempo:</strong> O cumprimento rigoroso do horário agendado é um compromisso fundamental do nosso atendimento em todos os bairros de Santos.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="section-number">3</span> Como É Feito o Serviço do Instalador de TV?</h2>
+        <p>O serviço consiste na visita técnica especializada de <strong>Milton Santos</strong> à sua residência em Santos para realizar a <strong>instalação segura, nivelada e alinhada da sua Smart TV</strong>.</p>
+        <p>A execução começa com uma avaliação técnica detalhada do ambiente e da estrutura — seja <strong>alvenaria, painel de madeira ou drywall</strong> — para definir a altura ideal de visualização ergonômica e <strong>indicar o suporte mais adequado</strong> (fixo, inclinável ou articulado das marcas ELG ou Brasforma).</p>
+        <p>Com <strong>mais de 20 anos de experiência prática</strong> no mercado local e alinhado aos padrões de segurança das <strong>normas NBR 5410</strong> e <strong>NR-10</strong>, o atendimento utiliza ferramentas de precisão e buchas de alta resistência (como Fischer UX e Toggle Bolt) para garantir estabilidade total em telas de todas as polegadas.</p>
+        <p style="margin-bottom: 0;">Com duração média de <strong>1 hora e meia</strong>, o procedimento inclui a <strong>organização estética dos cabos</strong>, <strong>conexão à internet</strong>, <strong>instalação de aplicativos</strong> de streaming e uma demonstração prática de como utilizar os recursos inteligentes da sua TV.</p>
+      </section>
+
+      <section>
+        <h2><span class="section-number">4</span> Nossos Serviços</h2>
+        <p>Oferecemos soluções completas para residências, escritórios e consultórios:</p>
+        <ul>
+          <li><strong>Instalação de TVs:</strong> Instalação em painel de madeira, parede de alvenaria ou drywall, além de acabamento e organização de fios.</li>
+          <li><strong>Venda de suportes de TV:</strong> Fornecemos com a instalação suportes de TVs modelo fixos, inclináveis e articulados.</li>
+          <li><strong>Configuração de Smart TVs:</strong> Serviço de configuração completa de TVs Smart, incluindo Integração com internet, Wi-Fi, instalação e configuração de aplicativos (Netflix, Prime Vídeo, Disney Plus, GloboPlay e outros).</li>
+          <li><strong>Consultoria:</strong> Orientação na escolha dos melhores equipamentos e proteção elétrica para seus aparelhos.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="section-number">5</span> O Método de Instalação</h2>
+        <p>O protocolo de instalação executado por Milton Santos segue um <strong>padrão rigoroso de engenharia e acabamento</strong>, fundamentado em critérios de <strong>segurança técnica</strong> e nas <strong>especificações oficiais</strong> dos fabricantes (como a Samsung):</p>
+        <ul>
+          <li><strong>Avaliação estrutural prévia:</strong> Inspeção minuciosa da superfície de fixação (alvenaria, drywall ou painel de madeira) para verificar a capacidade de suporte de carga e garantir a integridade da parede.</li>
+          <li><strong>Medição e marcação de precisão:</strong> Definição da altura ideal de visão ergonômica (geralmente entre 120 cm e 160 cm do piso até o centro da tela), utilizando nível de bolha para assegurar alinhamento milimétrico.</li>
+          <li><strong>Furação e ancoragem técnica:</strong> Aplicação de brocas e buchas de alta performance (como Fischer UX e Toggle Bolt) específicas para cada tipo de substrato, proporcionando máxima rigidez ao suporte antes do acoplamento do televisor.</li>
+          <li><strong>Montagem e segurança estrutural:</strong> Encaixe e travamento mecânico da TV no suporte, assegurando estabilidade absoluta contra quedas ou vibrações.</li>
+          <li><strong>Gerenciamento e organização de cabos:</strong> Na etapa final, faz-se o direcionamento estético dos cabos. Em modelos sofisticados com centrais externas (como o sistema One Connect da Samsung The Frame), os cabos de fibra óptica invisíveis recebem tratamento especializado para evitar dobras acentuadas, vincos ou esmagamentos.</li>
+        </ul>
+        <p style="margin-bottom: 0;">Essa metodologia protege a garantia do seu equipamento, elimina riscos elétricos ou físicos e entrega um acabamento estético superior para o seu ambiente.</p>
+      </section>
+
+      <section>
+        <h2><span class="section-number">6</span> Perguntas Frequentes (FAQ)</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>1. O serviço de instalação inclui o suporte de parede para a TV?</h3>
+            <p>Oferecemos ambas as opções. Você pode utilizar um suporte que já adquiriu ou solicitar o fornecimento direto no momento do agendamento. Trabalhamos com suportes de alta qualidade nos <strong>modelos fixos, inclináveis e articulados</strong>, adequados para o tamanho, peso e padrão VESA da sua Smart TV.</p>
+          </div>
+          <div class="faq-item">
+            <h3>2. É seguro instalar TVs grandes em paredes de drywall ou painéis de madeira?</h3>
+            <p>Sim, totalmente seguro. Realizamos a avaliação da estrutura e utilizamos <strong>buchas e fixadores especiais de alta resistência</strong> específicos para drywall (gesso acartonado) ou painéis de MDF/madeira. Isso garante sustentação firme e sem riscos de acidentes.</p>
+          </div>
+          <div class="faq-item">
+            <h3>3. Vocês ajudam a configurar os aplicativos da Smart TV e a conexão com a internet?</h3>
+            <p>Sim! O atendimento não se limita à montagem física. Após fixar a TV, realizamos a conexão com a rede Wi-Fi e deixamos configurados os principais aplicativos de streaming, como Netflix, Prime Vídeo, Disney+, GloboPlay e YouTube.</p>
+          </div>
+          <div class="faq-item">
+            <h3>4. Como funciona o atendimento especializado para idosos?</h3>
+            <p>Entendemos que a tecnologia pode ser desafiadora. Por isso, oferecemos um atendimento humanizado, paciente e didático (com atenção especial ao público sênior). Após a instalação, explicamos passo a passo como ligar a TV, alternar entre canais, usar o controle remoto e acessar os aplicativos, garantindo que o cliente saiba navegar com autonomia e tranquilidade.</p>
+          </div>
+          <div class="faq-item">
+            <h3>5. Como é feita a organização dos cabos de energia e HDMI?</h3>
+            <p>Prezamos por um acabamento limpo e elegante. Organizamos e escondemos a fiação utilizando os canais do próprio painel, conduítes embutidos na parede (quando existentes) ou canaletas organizadoras discretas, evitando fios pendurados e mantendo a estética do ambiente impecável.</p>
+          </div>
+          <div class="faq-item">
+            <h3>6. Quais bairros de Santos vocês atendem e qual o horário de agendamento?</h3>
+            <p>Atendemos os principais bairro da cidade de Santos/SP, como <strong>Gonzaga, Ponta da Praia, Boqueirão, Marapé, Campo Grande, José Menino, Estuário, Pompeia, Aparecida e Embaré</strong>. O atendimento ocorre de segunda a sábados das 08:00 às 17:00.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="section-number">7</span> Horário, Atendimento e Área de Cobertura em Santos</h2>
+        <ul>
+          <li><strong>Horário de Atendimento:</strong> <strong>Segunda a Sábados</strong>: 08:00 às 17:00.</li>
+          <li><strong>Atendimento Personalizado:</strong> Todo o atendimento — desde a avaliação inicial até a montagem final — é realizado diretamente por Milton Santos <strong>como um prestador de serviço autônomo (profissional liberal)</strong>. Isso garante responsabilidade técnica de ponta a ponta, sem intermediários ou terceirização.</li>
+          <li><strong>Especialista Dedicado:</strong> Milton atua exclusivamente com instalação de TV e suporte de TV, não realizando serviços de eletricista.</li>
+          <li><strong>Atendimento Local:</strong> Atendimento nos bairros do Gonzaga, Ponta da Praia, Boqueirão, Embaré, Pompeia, Aparecida, Marapé, Campo Grande, José Menino e Estuário.</li>
+        </ul>
+
+        <div class="highlight-strip">
+          <div class="info-box">
+            <strong>Horário de Atendimento</strong>
+            <span>Segunda a Sábados: 08:00 às 17:00</span>
+          </div>
+          <div class="info-box">
+            <strong>Atuação Direta</strong>
+            <span>Milton Santos (profissional liberal, sem terceirização)</span>
+          </div>
+          <div class="info-box">
+            <strong>Bairros Atendidos</strong>
+            <span>Gonzaga, Ponta da Praia, Boqueirão, Embaré, Pompeia, Aparecida, Marapé, Campo Grande, José Menino e Estuário</span>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Instalador de TV em Santos</h3>
+        <p>Técnico especializado na instalação de suportes de TV em paredes e painéis. Configuração completa de Smart TVs.</p>
+        <a href="tel:+5513991171478" class="contact-btn">
+          📞 Chamar no WhatsApp
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Atendimento</h3>
+        <p><strong>Atendemos em Santos</strong><br>Base de atendimento técnico em Santos - SP</p>
+        <p>Atendimento exclusivo na cidade de Santos</p>
+        <p><strong>Horário de atendimento:</strong><br>Segunda a Sábado: 08:00 às 17:00</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links Rápidos</h3>
+        <div class="footer-links">
+          <a href="quem-somos.html">Quem Somos</a>
+          <a href="transparencia.html">Transparência</a>
+          <a href="politica-privacidade.html">Política de Privacidade</a>
+          <a href="termos.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 InstaladorTV.com - Referência em instalação de TV</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Preços Instalação de TV em Santos | Especialista em Smart TV</title>
+    <meta name="description" content="Tabela de preços para instalação de TV em Santos. Especialista em suportes fixos, articulados e Samsung The Frame. Atendimento rápido via WhatsApp.">
+    
+    <link rel="icon" href="https://instaladortv.com/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --primary-blue:#1c2c49;
+            --energy-yellow:#6eaddf; 
+            --whatsapp-green:#25d366;
+            --white:#ffffff;
+            --light-gray:#f8f9fa;
+            --text-gray:#6c757d;
+            --accent-blue: #0a1425;
+            --frame-gold: #d4af37;
+        }
+        body{font-family:'Inter',sans-serif;line-height:1.6;color:#333;overflow-x:hidden;background-color: var(--white);}
+        .container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+        /* Hero Section */
+        .hero{
+            background:linear-gradient(135deg,var(--primary-blue) 0%, var(--accent-blue) 100%);
+            color:#fff;
+            padding:80px 0 60px;
+            text-align:center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+            color: #fff;
+            text-transform: uppercase;
+            animation: textGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes textGlow {
+            0%, 100% { text-shadow: 0 0 10px rgba(110, 173, 223, 0.2); }
+            50% { text-shadow: 0 0 20px var(--energy-yellow), 0 0 35px var(--energy-yellow); }
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 850px;
+            margin: 0 auto 2.5rem;
+            opacity: 0.9;
+        }
+
+        /* BOTÃO WHATSAPP */
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.2rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: .3s;
+            font-size: 1.1rem;
+            gap: 15px;
+            background: var(--whatsapp-green);
+            color: #fff;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-whatsapp i {
+            font-size: 1.8rem;
+            line-height: 1;
+        }
+
+        .btn-whatsapp:hover { 
+            transform: translateY(-3px); 
+            background: #20bd5a; 
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.5); 
+        }
+
+        /* Estilo da Tabela de Preços */
+        .section { padding: 60px 0; }
+        .section-title { text-align: center; margin-bottom: 3rem; font-size: 2.2rem; color: var(--primary-blue); font-weight: 800; }
+        
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .price-card {
+            background: var(--light-gray);
+            border-radius: 20px;
+            padding: 30px;
+            border: 1px solid #eee;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        .price-card:hover { border-color: var(--energy-yellow); transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        
+        .price-card h3 { color: var(--primary-blue); margin-bottom: 15px; font-size: 1.4rem; border-bottom: 2px solid var(--energy-yellow); padding-bottom: 10px; }
+        
+        /* CARD ESPECIAL SAMSUNG THE FRAME */
+        .price-card.featured-frame {
+            grid-column: 1 / -1;
+            background: linear-gradient(145deg, #1c2c49 0%, #0d1727 100%);
+            color: #fff;
+            border: 2px solid var(--frame-gold);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+        .price-card.featured-frame:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.25);
+        }
+        .price-card.featured-frame h3 {
+            color: #fff;
+            border-bottom: 2px solid var(--frame-gold);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.6rem;
+        }
+        .price-card.featured-frame .badge-tag {
+            background: var(--frame-gold);
+            color: #000;
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            margin-left: auto;
+        }
+        .price-card.featured-frame .price-label { color: #d0d7e3; }
+        .price-card.featured-frame .price-value { color: #fff; }
+        .price-card.featured-frame .price-value.pix { color: #4dabf7; }
+        
+        .frame-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 10px;
+        }
+        .frame-item-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 15px;
+        }
+        .frame-item-title {
+            font-weight: 700;
+            color: var(--frame-gold);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .frame-info-text {
+            font-size: 0.95rem;
+            color: #d0d7e3;
+            margin-top: 15px;
+            line-height: 1.5;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 12px;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 8px 0;
+            border-bottom: 1px dashed rgba(221, 221, 221, 0.3);
+        }
+        .price-card:not(.featured-frame) .price-row {
+            border-bottom-color: #ddd;
+        }
+        .price-label { font-size: 0.95rem; color: #555; }
+        .price-value { font-weight: 800; color: var(--primary-blue); font-size: 1.1rem; }
+        .price-value.pix { color: #2196F3; }
+
+        /* Estilos do Novo Card de Orçamento (CTA) */
+        .card-container-budget {
+            position: relative;
+            width: 100%;
+            background: linear-gradient(135deg, #051636 0%, #0a224f 50%, #06132a 100%);
+            border-radius: 24px;
+            padding: 40px;
+            color: #ffffff;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            margin-bottom: 40px;
+        }
+
+        .bg-lines {
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            pointer-events: none;
+            opacity: 0.15;
+        }
+
+        .bg-tv-icon {
+            position: absolute;
+            right: 40px;
+            top: 50%;
+            transform: translateY(-50%) rotate(4deg);
+            opacity: 0.12;
+            color: #ffffff;
+            font-size: 180px;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bg-tv-icon .check-overlay {
+            position: absolute;
+            font-size: 70px;
+            top: 35%;
+        }
+
+        .budget-content {
+            position: relative;
+            z-index: 2;
+            max-width: 650px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .budget-title {
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        .budget-description {
+            font-size: 15px;
+            line-height: 1.5;
+            color: #d1d5db;
+            margin-bottom: 28px;
+        }
+
+        .buttons-wrapper-budget {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+            margin-bottom: 24px;
+        }
+
+        .btn-budget {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 24px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-budget-whatsapp {
+            background-color: #25D366;
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-budget-whatsapp:hover {
+            background-color: #20bd5a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-budget-phone {
+            background-color: #ffffff;
+            color: #051636;
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-budget-phone:hover {
+            background-color: #f3f4f6;
+            transform: translateY(-2px);
+        }
+
+        .footer-info-budget {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #9ca3af;
+            width: 100%;
+        }
+
+        /* Estilos do Bloco de Soluções de Fixação Segura */
+        .main-container-fixation {
+            width: 100%;
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 20px;
+            padding: 30px 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            margin-bottom: 40px;
+        }
+
+        .section-header-fixation {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .section-header-fixation h2 {
+            font-size: 18px;
+            font-weight: 800;
+            color: #051636;
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-transform: uppercase;
+        }
+
+        .section-header-fixation h2 i {
+            color: #4a5568;
+            font-size: 16px;
+        }
+
+        .cards-grid-fixation {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .info-card-fixation {
+            background-color: #f8fafc;
+            border-radius: 14px;
+            padding: 22px 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+            border: 1px solid #edf2f7;
+        }
+
+        .info-card-fixation.border-blue {
+            border-left: 4px solid #051636;
+        }
+
+        .info-card-fixation.border-yellow {
+            border-left: 4px solid #fbbf24;
+        }
+
+        .card-title-fixation {
+            font-size: 17px;
+            font-weight: 700;
+            color: #051636;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .card-description-fixation {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #4b5563;
+        }
+
+        /* Diferenciais e Processo */
+        .info-box {
+            background: #eef4f8;
+            padding: 40px;
+            border-radius: 30px;
+            margin-top: 40px;
+        }
+        .info-box h2 { color: var(--primary-blue); margin-bottom: 20px; }
+        .info-list { list-style: none; }
+        .info-list li { margin-bottom: 15px; display: flex; gap: 15px; align-items: flex-start; }
+        .info-list i { color: var(--energy-yellow); margin-top: 5px; }
+
+        /* Footer */
+        .footer { background: #050a14; color: white; padding: 60px 0 30px; text-align: center; }
+        .footer-cta { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+
+        /* AJUSTES PARA CELULAR */
+        @media (max-width:768px){
+            .hero { padding: 50px 0; }
+            .hero h1 { font-size: 1.8rem; }
+            .section-title { font-size: 1.8rem; }
+            
+            .btn-whatsapp {
+                padding: 1rem 1.5rem;
+                font-size: 1rem;
+                gap: 12px;
+                width: 100%;
+                max-width: 340px;
+            }
+
+            .btn-whatsapp i {
+                font-size: 1.6rem;
+            }
+
+            .price-card { padding: 20px; }
+            .price-card.featured-frame h3 { font-size: 1.3rem; flex-wrap: wrap; }
+            .price-card.featured-frame .badge-tag { margin-left: 0; }
+
+            .card-container-budget {
+                padding: 24px 20px;
+                border-radius: 18px;
+            }
+
+            .budget-title {
+                font-size: 24px;
+            }
+
+            .budget-description {
+                font-size: 14px;
+                margin-bottom: 20px;
+            }
+
+            .buttons-wrapper-budget {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn-budget {
+                width: 100%;
+            }
+
+            .bg-tv-icon {
+                font-size: 120px;
+                right: -20px;
+                bottom: -20px;
+                top: auto;
+                transform: none;
+                opacity: 0.08;
+            }
+
+            .footer-info-budget {
+                font-size: 12px;
+            }
+
+            .main-container-fixation {
+                padding: 20px 14px;
+                border-radius: 14px;
+            }
+
+            .section-header-fixation h2 {
+                font-size: 15px;
+            }
+
+            .cards-grid-fixation {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .info-card-fixation {
+                padding: 18px 16px;
+            }
+
+            .card-title-fixation {
+                font-size: 16px;
+            }
+
+            .card-description-fixation {
+                font-size: 13.5px;
+            }
+        }
+    </style>
+</head>
+<body class="page-service">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+        <button type="button" class="menu-toggle" aria-controls="header-right" aria-expanded="false" aria-label="Abrir menu de navegação">☰</button>
+        <div id="header-right" class="header-right">
+          <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+            <ul class="nav-list">
+              <li><a href="https://api.whatsapp.com/send?phone=5513991171478">Contatos</a></li>
+              <li class="has-submenu">
+                <button type="button" class="submenu-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="submenu-servicos">Serviços <span aria-hidden="true">▾</span></button>
+                <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                  <li><a href="instalar-configurar.html">Configuração de TV</a></li>
+                  <li><a href="instalar-suporte.html">Valor da Instalação</a></li>
+                  <li><a href="instalar-suporte-tv.html">Instalação de suporte</a></li>
+                  <li><a href="servico-instalar-tv.html">Serviço de instalação</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <script>
+      const menuToggle = document.querySelector('.menu-toggle');
+      const headerRight = document.getElementById('header-right');
+      const submenuToggle = document.querySelector('.submenu-toggle');
+      const submenu = document.getElementById('submenu-servicos');
+
+      if (menuToggle && headerRight && submenuToggle && submenu) {
+        menuToggle.addEventListener('click', () => {
+          const open = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', String(!open));
+          menuToggle.setAttribute('aria-label', open ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+          headerRight.classList.toggle('is-open', !open);
+        });
+        submenuToggle.addEventListener('click', (event) => {
+          event.stopPropagation();
+          const open = submenuToggle.getAttribute('aria-expanded') === 'true';
+          submenuToggle.setAttribute('aria-expanded', String(!open));
+          submenu.classList.toggle('is-open', !open);
+        });
+        document.addEventListener('click', (event) => {
+          if (!event.target.closest('.has-submenu')) {
+            submenuToggle.setAttribute('aria-expanded', 'false');
+            submenu.classList.remove('is-open');
+          }
+          if (!event.target.closest('.site-header')) {
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+            headerRight.classList.remove('is-open');
+          }
+        });
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') {
+            submenuToggle.setAttribute('aria-expanded', 'false');
+            submenu.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+            headerRight.classList.remove('is-open');
+            menuToggle.focus();
+          }
+        });
+      }
+    </script>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Quanto Custa Instalar uma TV?</h1>
+            <p>Instalamos sua TV com segurança e o melhor custo-benefício da região!</p>
+            
+            <a href="https://api.whatsapp.com/send?phone=5513991171478&text=Ol%C3%A1!%20Encontrei%20seu%20site%20no%20Google,%20vi%20a%20tabela%20de%20pre%C3%A7os%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i> PEÇA SEU ORÇAMENTO AGORA
+            </a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Tabela de Preços - Instalação Profissional</h2>
+            
+            <div class="price-grid">
+
+                <!-- CARDS CONVENCIONAIS DA TABELA DE PREÇOS -->
+                <div class="price-card">
+                    <h3>TVs 32" a 43"</h3>
+                    <div class="price-row">
+                        <span class="price-label">Cartão (1x)</span>
+                        <span class="price-value">R$ 170,00</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price-label">Pix / Dinheiro</span>
+                        <span class="price-value pix">R$ 160,00</span>
+                    </div>
+                </div>
+
+                <div class="price-card">
+                    <h3>TVs 50" a 55"</h3>
+                    <div class="price-row">
+                        <span class="price-label">Cartão (1x)</span>
+                        <span class="price-value">R$ 180,00</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price-label">Pix / Dinheiro</span>
+                        <span class="price-value pix">R$ 170,00</span>
+                    </div>
+                </div>
+
+                <div class="price-card">
+                    <h3>TVs 60" a 65"</h3>
+                    <div class="price-row">
+                        <span class="price-label">Cartão (1x)</span>
+                        <span class="price-value">R$ 200,00</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price-label">Pix / Dinheiro</span>
+                        <span class="price-value pix">R$ 185,00</span>
+                    </div>
+                </div>
+
+                <div class="price-card">
+                    <h3>TVs 70" a 75"</h3>
+                    <div class="price-row">
+                        <span class="price-label">Cartão (1x)</span>
+                        <span class="price-value">R$ 360,00</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price-label">Pix / Dinheiro</span>
+                        <span class="price-value pix">R$ 330,00</span>
+                    </div>
+                </div>
+
+                <div class="price-card">
+                    <h3>TVs 80" a 85"</h3>
+                    <div class="price-row">
+                        <span class="price-label">Cartão (1x)</span>
+                        <span class="price-value">R$ 500,00</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price-label">Pix / Dinheiro</span>
+                        <span class="price-value pix">R$ 480,00</span>
+                    </div>
+                </div>
+
+                <!-- QUADRO ESPECIAL DA SAMSUNG THE FRAME -->
+                <div class="price-card featured-frame">
+                    <h3>
+                        <i class="fas fa-gem" style="color: var(--frame-gold);"></i> 
+                        Samsung The Frame
+                        <span class="badge-tag">Instalação Especializada</span>
+                    </h3>
+                    
+                    <div class="frame-grid">
+                        <div class="frame-item-box">
+                            <div class="frame-item-title"><i class="fas fa-tv"></i> 32 Polegadas</div>
+                            <div class="price-row">
+                                <span class="price-label">Cartão (1x)</span>
+                                <span class="price-value">R$ 220,00</span>
+                            </div>
+                            <div class="price-row" style="border:none;">
+                                <span class="price-label">Pix / Dinheiro</span>
+                                <span class="price-value pix">R$ 200,00</span>
+                            </div>
+                        </div>
+
+                        <div class="frame-item-box">
+                            <div class="frame-item-title"><i class="fas fa-tv"></i> 50" a 55" Polegadas</div>
+                            <div class="price-row">
+                                <span class="price-label">Cartão (1x)</span>
+                                <span class="price-value">R$ 270,00</span>
+                            </div>
+                            <div class="price-row" style="border:none;">
+                                <span class="price-label">Pix / Dinheiro</span>
+                                <span class="price-value pix">R$ 250,00</span>
+                            </div>
+                        </div>
+
+                        <div class="frame-item-box">
+                            <div class="frame-item-title"><i class="fas fa-tv"></i> 60" a 65" Polegadas</div>
+                            <div class="price-row">
+                                <span class="price-label">Cartão (1x)</span>
+                                <span class="price-value">R$ 320,00</span>
+                            </div>
+                            <div class="price-row" style="border:none;">
+                                <span class="price-label">Pix / Dinheiro</span>
+                                <span class="price-value pix">R$ 300,00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="frame-info-text">
+                        <i class="fas fa-info-circle" style="color: var(--frame-gold);"></i> 
+                        <strong>Incluso na Instalação The Frame:</strong> Montagem do suporte Slim Fit de fábrica (rente à parede), fixação precisa, nivelamento a laser e organização/passagem oculta do cabo invisível <i>One Connect</i>.
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="info-box" style="text-align: center; border: 2px dashed var(--primary-blue);">
+                <i class="fas fa-tools fa-2x" style="color: var(--primary-blue); margin-bottom: 15px;"></i>
+                <h3>Instalação em Teto</h3>
+                <p>Suportes especiais e projetos personalizados sob consulta.</p>
+                <a href="https://api.whatsapp.com/send?phone=5513991171478&text=Ol%C3%A1!%20Encontrei%20seu%20site%20no%20Google,%20vi%20a%20tabela%20de%20pre%C3%A7os%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es" style="color: var(--primary-blue); font-weight: 700; display: block; margin-top: 10px;" target="_blank" rel="noopener noreferrer">Consultar via WhatsApp <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOVO CARD DE ORÇAMENTO INSERIDO ANTES DA SEÇÃO DE SOLUÇÕES DE FIXAÇÃO -->
+    <section class="section" style="padding-top: 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="card-container-budget">
+                <!-- SVG de Linhas Decorativas de Fundo -->
+                <svg class="bg-lines" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="450" cy="250" r="200" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" />
+                    <circle cx="450" cy="250" r="320" stroke="#ffffff" stroke-width="1" />
+                </svg>
+
+                <!-- Ícone de TV Decorativo de Fundo -->
+                <div class="bg-tv-icon">
+                    <i class="fa-solid fa-tv"></i>
+                    <i class="fa-solid fa-check check-overlay"></i>
+                </div>
+
+                <!-- Conteúdo Principal -->
+                <div class="budget-content">
+                    <h2 class="budget-title">Solicite um Orçamento de Instalação de TV</h2>
+                    
+                    <p class="budget-description">
+                        Orçamento gratuito!
+                    </p>
+
+                    <div class="buttons-wrapper-budget">
+                        <a href="https://api.whatsapp.com/send?phone=5513991171478&text=Ol%C3%A1!%20Achei%20seu%20contato%20no%20Google%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20instala%C3%A7%C3%A3o%20de%20TV." target="_blank" class="btn-budget btn-budget-whatsapp">
+                            <i class="fa-brands fa-whatsapp fa-lg"></i>
+                            Chamar no WhatsApp
+                        </a>
+
+                        <a href="tel:13991171478" class="btn-budget btn-budget-phone">
+                            <i class="fa-solid fa-phone"></i>
+                            Falar com um técnico
+                        </a>
+                    </div>
+
+                    <div class="footer-info-budget">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Seg a Sáb · 8h às 17h · resposta rápida no horário comercial</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOLUÇÕES DE FIXAÇÃO SEGURA -->
+    <section class="section" style="padding-top: 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="main-container-fixation">
+                <div class="section-header-fixation">
+                    <h2>
+                        <i class="fa-solid fa-screwdriver-wrench"></i> Soluções de Fixação Segura
+                    </h2>
+                </div>
+
+                <div class="cards-grid-fixation">
+                    <div class="info-card-fixation border-blue">
+                        <h3 class="card-title-fixation">Suportes Fixos e Articulados</h3>
+                        <p class="card-description-fixation">
+                            Fixação de suportes ultra slim rentes à parede ou articulados bi-móveis pesados com total estabilidade.
+                        </p>
+                    </div>
+
+                    <div class="info-card-fixation border-yellow">
+                        <h3 class="card-title-fixation">Super Telas (Até 100")</h3>
+                        <p class="card-description-fixation">
+                            Ancoragem estruturada com distribuição correta de peso para TVs de 55, 65, 75, 85 e 100 polegadas OLED ou QLED.
+                        </p>
+                    </div>
+
+                    <div class="info-card-fixation border-blue">
+                        <h3 class="card-title-fixation">Drywall e Painéis de Madeira</h3>
+                        <p class="card-description-fixation">
+                            Uso exclusivo de buchas basculantes industriais de aço para gesso e parafusos específicos para MDF e ripados.
+                        </p>
+                    </div>
+
+                    <div class="info-card-fixation border-yellow">
+                        <h3 class="card-title-fixation">Samsung The Frame</h3>
+                        <p class="card-description-fixation">
+                            Instalação no-gap perfeitamente rente à parede com efeito de moldura decorativa sem fios soltos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--light-gray);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+                <div>
+                    <h2 style="color: var(--primary-blue); margin-bottom: 20px;">Como Funciona o Serviço?</h2>
+                    <ul class="info-list">
+                        <li><i class="fas fa-check-circle"></i> Retirada cuidadosa da embalagem</li>
+                        <li><i class="fas fa-check-circle"></i> Instalação técnica (Parede, Painel ou Teto)</li>
+                        <li><i class="fas fa-check-circle"></i> Conexão de Equipamentos e Organização dos cabos</li>
+                        <li><i class="fas fa-check-circle"></i> Configuração completa da Smart TV</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 style="color: var(--primary-blue); margin-bottom: 20px;">Nossos Diferenciais</h2>
+                    <ul class="info-list">
+                        <li><i class="fas fa-shield-alt"></i> Uso de buchas e parafusos de alta performance</li>
+                        <li><i class="fas fa-star"></i> Especialista com 20 anos de experiência</li>
+                        <li><i class="fas fa-broom"></i> Limpeza após a instalação</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-cta">
+                <h2 style="font-size: 2rem; margin-bottom: 20px;">Precisa de um técnico para instalar TV?</h2>
+                <p style="margin-bottom: 25px; opacity: 0.8;">Fale diretamente com o especialista e agende seu horário em Santos.</p>
+                <a href="https://api.whatsapp.com/send?phone=5513991171478&text=Ol%C3%A1!%20Encontrei%20seu%20site%20no%20Google,%20vi%20a%20tabela%20de%20pre%C3%A7os%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i> CHAMAR NO WHATSAPP
+                </a>
+                <p style="margin-top: 25px; font-weight: 700; font-size: 1.3rem;">
+                    <i class="fas fa-phone"></i> (13) 99117-1478
+                </p>
+            </div>
+            <p style="font-size: 0.8rem; opacity: 0.4;">© 2026 InstaladorTV.com - Instalação de TV Profissional em Santos.</p>
+        </div>
+    </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.instaladortv.com/#business",
+      "name": "Instalador de TV em Santos",
+      "url": "https://www.instaladortv.com/",
+      "telephone": "+55-13-99117-1478",
+      "priceRange": "$$",
+      "description": "Instalação segura de TV em parede, painel ou drywall com nivelamento a laser e acabamento sem fios aparentes. Atendimento no mesmo dia em Santos.",
+      "founder": {
+        "@type": "Person",
+        "name": "Milton Santos",
+        "jobTitle": "Técnico Especialista em Instalação de TV"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "R. Soares de Camargo, 73",
+        "addressLocality": "Santos",
+        "addressRegion": "SP",
+        "postalCode": "11045-050",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Santos"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Gonzaga"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Ponta da Praia"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Boqueirão"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Marapé"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Campo Grande"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "José Menino"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Estuário"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Pompeia"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "paymentAccepted": "Pix, Dinheiro, Cartão de Crédito",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de Instalação e Configuração de TV",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Instalação de Suporte de TV",
+              "description": "Instalação de suporte fixo, inclinável ou articulado para TV em parede, painel de madeira e drywall com nivelamento a laser."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Configuração de Smart TV",
+              "description": "Conexão à internet (Wi-Fi ou cabo), instalação de aplicativos de streaming (Netflix, Prime Video, Disney+) e orientação de uso."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Integração de Dispositivos e Organização de Cabos",
+              "description": "Instalação de Soundbars, Home Theaters, consoles de videogame, TV Box, Fire Stick e ocultação/gerenciamento de cabos."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.instaladortv.com/especialidades/instalar-suporte#webpage",
+      "url": "https://www.instaladortv.com/especialidades/instalar-suporte",
+      "name": "Instalador de TV em Santos - Quanto Custa Instalar uma TV? Confira os valores atualizados",
+      "about": {
+        "@id": "https://www.instaladortv.com/#business"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.instaladortv.com/especialidades/instalar-suporte#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto custa instalar uma TV em Santos por tamanho de tela?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os valores de instalação padrão em Santos são: 32\" a 43\" por R$ 160,00 (Pix/Dinheiro) ou R$ 170,00 (Cartão 1x); 50\" a 55\" por R$ 170,00 (Pix/Dinheiro) ou R$ 180,00 (Cartão 1x); 60\" a 65\" por R$ 185,00 (Pix/Dinheiro) ou R$ 200,00 (Cartão 1x); 70\" a 75\" por R$ 330,00 (Pix/Dinheiro) ou R$ 360,00 (Cartão 1x); e 80\" a 85\" por R$ 480,00 (Pix/Dinheiro) ou R$ 500,00 (Cartão 1x)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que está incluso na instalação especializada da Samsung The Frame?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inclui a montagem do suporte Slim Fit de fábrica (rente à parede), fixação precisa, nivelamento a laser e organização/passagem oculta do cabo invisível One Connect. Os valores vão de R$ 200,00 a R$ 300,00 no Pix/Dinheiro (ou R$ 220,00 a R$ 320,00 no Cartão 1x) conforme o tamanho de 32\" até 65\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feita a instalação em drywall, painéis de madeira ou teto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para drywall e painéis de madeira, são utilizadas buchas basculantes industriais de aço para gesso e parafusos específicos para MDF e ripados. Para instalação em teto, suportes especiais e projetos personalizados são avaliados sob consulta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o atendimento e o horário de funcionamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O atendimento em Santos ocorre de segunda a sábado, das 8h às 17h, com orçamento gratuito e agendamento pelo WhatsApp ou telefone (13) 99117-1478. O serviço inclui retirada cuidadosa da embalagem, instalação técnica, conexão de equipamentos, organização de cabos, configuração da Smart TV e limpeza após a instalação."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
