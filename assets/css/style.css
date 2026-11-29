@@ -5,8 +5,8 @@
   --azul-marinho: #112d5b;
   --azul-marinho-escuro: #112d5b;
   --azul-link: #1d4ed8;
-  --verde-whatsapp: #15803d;
-  --verde-whatsapp-hover: #166534;
+  --verde-whatsapp: #25D366;
+  --verde-whatsapp-hover: #20bd5a;
   --texto-escuro: #1e293b;
   --texto-suave: #475569;
   --branco: #ffffff;
@@ -54,12 +54,12 @@ body {
   border-radius: 6px;
 }
 
-/* Cabeçalho amarelo compacto em telas pequenas */
+/* Cabeçalho branco compacto em telas pequenas */
 body .site-header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: #e5be54;
+  background-color: var(--branco);
   border-bottom: 1px solid rgba(15, 23, 42, 0.12);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   padding: 8px 12px;
@@ -74,7 +74,7 @@ body .site-header {
 }
 
 body .brand-title {
-  color: #0f172a;
+  color: var(--azul-marinho);
   text-decoration: none;
   font-weight: 800;
   font-size: 1.05rem;
@@ -100,7 +100,7 @@ body .main-nav a {
   padding: 8px 14px;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #0f172a;
+  color: var(--azul-marinho);
   text-decoration: none;
   border-radius: 8px;
   transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
@@ -109,12 +109,12 @@ body .main-nav a {
 body .main-nav a:hover,
 body .main-nav a[aria-current="page"] {
   background: rgba(15, 23, 42, 0.1);
-  color: #0f172a;
+  color: var(--azul-marinho);
 }
 
 /* Bandas alternadas branco e azul marinho como no original */
 .section-band {
-  padding: 36px 16px;
+  padding: 52px 16px;
 }
 
 .section-white {
@@ -252,7 +252,7 @@ li {
   font-weight: 700;
   font-size: 0.98rem;
   border-radius: 10px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.24);
 }
 
 .cta-whatsapp:hover {
@@ -358,6 +358,22 @@ li {
 }
 
 /* Avaliações */
+.rating-summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--amarelo-badge);
+}
+
+.google-logo {
+  display: inline-block;
+  width: 74px;
+  height: 24px;
+  object-fit: contain;
+  vertical-align: middle;
+}
 .rating-summary {
   font-weight: 700;
   color: var(--amarelo-badge);
@@ -662,7 +678,7 @@ li {
   }
 
   .section-band {
-    padding: 48px 24px;
+    padding: 72px 24px;
   }
 
   .hero-grid {
@@ -794,7 +810,7 @@ li {
 
 @media (max-width: 480px) {
   .section-band {
-    padding: 28px 16px;
+    padding: 44px 16px;
   }
 
   .prose-container {
@@ -836,7 +852,7 @@ li {
   padding: 6px 8px;
   border: 0;
   background: transparent;
-  color: #111827;
+  color: var(--azul-marinho);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -886,7 +902,7 @@ li {
   border: 1px solid currentColor;
   border-radius: 6px;
   background: transparent;
-  color: #111827;
+  color: var(--azul-marinho);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -898,14 +914,14 @@ li {
 
 @media (max-width: 768px) {
   body .site-header {
-    padding-top: 4px;
-    padding-bottom: 4px;
+    padding-top: 2px;
+    padding-bottom: 2px;
   }
 
   body .header-inner {
     min-height: 0;
-    padding-top: 4px;
-    padding-bottom: 4px;
+    padding-top: 0;
+    padding-bottom: 0;
   }
 
   body .brand-title {
@@ -921,7 +937,7 @@ li {
   :is(.page-chuveiro, .page-home, .page-service) .site-header .header-inner {
     flex-direction: row;
     flex-wrap: wrap;
-    padding: 4px 4px;
+    padding: 2px 4px;
   }
 
   :is(.page-chuveiro, .page-home, .page-service) .menu-toggle {
@@ -1241,4 +1257,27 @@ li {
     flex: 1 1 540px;
     max-width: 620px;
   }
+}
+/* Tipografia e controles compartilhados das páginas principais e de serviço */
+body.page-home h1,
+body.page-home h2,
+body.page-home h3,
+body.page-home h4,
+body.page-service h1,
+body.page-service h2,
+body.page-service h3,
+body.page-service h4,
+body.page-service .section-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+body.page-service :is(.cta-whatsapp, .btn-whatsapp, .whatsapp-btn, .btn-budget-whatsapp) {
+  background-color: #25D366;
+  color: #ffffff !important;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.24);
+}
+
+body.page-service :is(.cta-whatsapp, .btn-whatsapp, .whatsapp-btn, .btn-budget-whatsapp):hover {
+  background-color: #20bd5a;
 }
