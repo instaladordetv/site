@@ -1634,10 +1634,12 @@ body.page-blog :focus-visible {
 }
 /* Botões amarelos dos links de compra associados às imagens dos produtos */
 body.page-blog main#conteudo-principal > article .product-buy-button {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
   align-items: center;
   justify-content: center;
-  margin: 10px 8px 4px 0;
+  margin: 16px auto 28px;
   padding: 10px 16px;
   color: #17365e;
   background: #f5cf64;
