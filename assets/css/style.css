@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Roboto:wght@400;500;700&display=swap');
 :root {
   --amarelo-topo: #f5cf64;
   --amarelo-badge: #ffd147;
@@ -1776,4 +1776,19 @@ body.page-blog main#conteudo-principal > article .product-image-link {
   display: block;
   width: fit-content;
   max-width: 100%;
+}
+
+/* Texto corrido das páginas editoriais nas pastas filtro-de-linha, antena-digital e cabos */
+body.page-blog:is(.page-filter-line, .page-antenna, .page-cables) main#conteudo-principal > article :is(p, li, blockquote, td, figcaption),
+body.page-blog:is(.page-filter-line, .page-antenna, .page-cables) .affiliate-disclosure,
+body.page-blog:is(.page-filter-line, .page-antenna, .page-cables) .affiliate-disclosure p {
+  color: #000000;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 16px;
+}
+
+body.page-blog:is(.page-filter-line, .page-antenna, .page-cables) main#conteudo-principal > article :is(p, li, blockquote, td, figcaption) a {
+  color: #000000;
+  font-family: inherit;
+  font-size: inherit;
 }
