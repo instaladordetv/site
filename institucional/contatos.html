@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contatos | Instalador de TV em Santos</title>
+    
+    <link rel="icon" href="https://instaladortv.com/favicon.ico" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --primary-blue:#1c2c49;
+            --energy-yellow:#6eaddf; 
+            --whatsapp-green:#25d366;
+            --white:#ffffff;
+            --light-gray:#f8f9fa;
+            --text-gray:#6c757d;
+            --insta-color: #E1306C;
+            --face-color: #1877F2;
+            --pin-color: #BD081C;
+        }
+        body{font-family:'Inter',sans-serif; background-color: var(--white); color: #333;}
+
+        /* Layout Dividido */
+        .contact-wrapper {
+            display: flex;
+            min-height: 100vh;
+            flex-wrap: wrap;
+        }
+
+        /* Lado Esquerdo - Chamada para Ação */
+        .contact-cta {
+            flex: 1;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #0a1425 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px;
+            text-align: center;
+        }
+
+        .cta-content h1 { font-size: 3rem; font-weight: 800; margin-bottom: 20px; }
+        .cta-content p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 40px; }
+
+        /* Botão WhatsApp Proporcional */
+        .btn-whatsapp-big {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--whatsapp-green);
+            color: white;
+            padding: 1.5rem 3rem;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.3rem;
+            gap: 15px;
+            transition: 0.3s;
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.3);
+        }
+        .btn-whatsapp-big i { font-size: 2rem; }
+        .btn-whatsapp-big:hover { transform: scale(1.05); background: #20bd5a; }
+
+        /* Lado Direito - Informações Detalhadas */
+        .contact-info-panel {
+            flex: 1.2;
+            padding: 80px;
+            background: var(--white);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        .info-group { margin-bottom: 40px; }
+        .info-group h2 { 
+            color: var(--primary-blue); 
+            font-size: 0.9rem; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .info-group h2::after { content: ""; flex: 1; height: 1px; background: #eee; }
+
+        .info-detail { 
+            font-size: 1.15rem; 
+            font-weight: 500; 
+            color: #444; 
+            margin-bottom: 8px; 
+            white-space: nowrap; 
+        }
+        .info-detail i { color: var(--energy-yellow); width: 25px; }
+
+        /* Redes Sociais Coloridas */
+        .social-row { display: flex; gap: 15px; margin-top: 15px; }
+        .social-row a {
+            text-decoration: none;
+            color: white;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 14px;
+            transition: 0.3s;
+            font-size: 1.4rem;
+        }
+        
+        .social-insta { background: var(--insta-color); box-shadow: 0 5px 15px rgba(225, 48, 108, 0.3); }
+        .social-face { background: var(--face-color); box-shadow: 0 5px 15px rgba(24, 119, 242, 0.3); }
+        .social-pin { background: var(--pin-color); box-shadow: 0 5px 15px rgba(189, 8, 28, 0.3); }
+
+        .social-row a:hover { transform: translateY(-5px) scale(1.1); filter: brightness(1.1); }
+
+        /* Estilo para os Links Institucionais no Rodapé */
+        .footer-links {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .footer-links a {
+            text-decoration: none;
+            color: var(--text-gray);
+            font-size: 0.85rem;
+            transition: 0.3s;
+        }
+        .footer-links a:hover { color: var(--primary-blue); }
+        .copyright-text {
+            margin-top: 15px;
+            font-size: 0.75rem;
+            color: #bbb;
+        }
+
+        /* Responsividade */
+        @media (max-width: 992px) {
+            .contact-wrapper { flex-direction: column; }
+            .contact-cta { padding: 80px 20px; }
+            .contact-info-panel { padding: 40px 20px; }
+            .cta-content h1 { font-size: 2.2rem; }
+            .info-detail { white-space: normal; }
+            .footer-links { justify-content: center; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-wrapper">
+        
+        <div class="contact-cta">
+            <div class="cta-content">
+                <h1>Vamos instalar sua TV hoje?</h1>
+                <p>Solicite seu orçamento pelo WhatsApp.</p>
+                
+                <a href="https://api.whatsapp.com/send?phone=5513991171478" class="btn-whatsapp-big">
+                    <i class="fab fa-whatsapp"></i> INICIAR CONVERSA
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-info-panel">
+            
+            <div class="info-group">
+                <h2>Canais de Contato</h2>
+                <p class="info-detail"><i class="fas fa-phone-alt"></i> (13) 99117-1478</p>
+                <p class="info-detail"><i class="fab fa-whatsapp"></i> (13) 99117-1478</p>
+            </div>
+
+            <div class="info-group">
+                <h2>Horário de Atendimento</h2>
+                <p class="info-detail"><i class="far fa-clock"></i> Segunda a Sexta: 08:00 às 20:00</p>
+                <p class="info-detail"><i class="far fa-clock"></i> Sábado: 08:00 às 16:00</p>
+            </div>
+
+            <div class="info-group">
+                <h2>Nossas Redes</h2>
+                <div class="social-row">
+                    <a href="https://www.instagram.com/instalador_tv" class="social-insta" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/tvinstalador" class="social-face" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://br.pinterest.com/instalador_tv/" class="social-pin" target="_blank"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://www.instaladortv.com/institucional/quem-somos">Quem Somos</a>
+                <a href="https://www.instaladortv.com/institucional/politica-privacidade">Política de Privacidade</a>
+                <a href="https://www.instaladortv.com/institucional/termos">Termos de Uso</a>
+                <a href="https://www.instaladortv.com/institucional/transparencia">Transparência</a>
+            </div>
+            <p class="copyright-text">© 2025 InstaladorTV.com - Referência em tecnologia e instalação.</p>
+
+        </div>
+    </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://www.instaladortv.com/institucional/contatos#webpage",
+      "url": "https://www.instaladortv.com/institucional/contatos",
+      "name": "Instalador de TV em Santos - Contatos",
+      "description": "Entre em contato com o técnico Milton Santos para orçamento e agendamento de instalação de TV e suportes em Santos - SP pelo WhatsApp ou telefone.",
+      "inLanguage": "pt-BR",
+      "mainEntity": {
+        "@id": "https://www.instaladortv.com/#business"
+      }
+    },
+    {
+      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+      "@id": "https://www.instaladortv.com/#business",
+      "name": "Instalador de TV em Santos",
+      "url": "https://www.instaladortv.com/",
+      "telephone": "+55-13-99117-1478",
+      "priceRange": "$$",
+      "paymentAccepted": "Pix, Dinheiro, Cartão de Crédito",
+      "currenciesAccepted": "BRL",
+      "founder": {
+        "@type": "Person",
+        "name": "Milton Santos",
+        "jobTitle": "Técnico Instalador de TV"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Santos",
+        "addressRegion": "SP",
+        "addressNeighborhood": "Boqueirão",
+        "addressCountry": "BR"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Santos",
+        "sameAs": "https://www.wikidata.org/wiki/Q81823"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55-13-99117-1478",
+        "contactType": "customer service",
+        "availableLanguage": "Portuguese",
+        "areaServed": "BR",
+        "hoursAvailable": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "16:00"
+          }
+        ]
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "bestRating": "5",
+        "ratingCount": "170"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de Instalação de TV",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fixação de suportes de TV (fixos, inclináveis e articulados)",
+              "description": "Instalação com nivelamento a laser em parede de alvenaria, painel de madeira ou drywall, seguindo as normas NBR 5410 e NR-10."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Configuração de Smart TV e organização de cabos",
+              "description": "Configuração inicial, ocultação de cabos e integração de dispositivos externos com garantia de 3 meses."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
