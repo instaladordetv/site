@@ -17,28 +17,133 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": "https://www.instaladortv.com/cabos/cabo-hdmi-sem-sinal#webpage",
-    "url": "https://www.instaladortv.com/cabos/cabo-hdmi-sem-sinal",
-    "name": "O que fazer quando cabo HDMI não dá sinal?",
-    "inLanguage": "pt-BR"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.instaladortv.com/cabos/cabo-hdmi-sem-sinal#webpage",
+        "url": "https://www.instaladortv.com/cabos/cabo-hdmi-sem-sinal",
+        "name": "O que fazer quando cabo HDMI não dá sinal?",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.instaladortv.com/cabos/cabo-hdmi-sem-sinal#article",
+        "headline": "O que fazer quando cabo HDMI não dá sinal?",
+        "datePublished": "2025-06-19",
+        "author": {
+          "@type": "Person",
+          "name": "Milton Santos"
+        },
+        "inLanguage": "pt-BR",
+        "mainEntityOfPage": "https://www.instaladortv.com/cabos/cabo-hdmi-sem-sinal"
+      }
+    ]
   }
   </script>
 </head>
 <body class="page-blog page-cables">
-  <header>
-    <nav aria-label="Navegação">
-      <a href="#conteudo-principal">Pular para o conteúdo principal</a>
-      <a href="#navegacao">Pular para a navegação</a>
-      <div id="navegacao"><a href="../index.html">Instalador de TV em Santos</a></div>
-    </nav>
+  <a href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <a href="#main-nav">Pular para a navegação</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
   </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
 
   <main id="conteudo-principal">
     <article>
       <header>
         <h1>O que fazer quando cabo HDMI não dá sinal?</h1>
-        <p><strong>Atualizado em:</strong> <time datetime="2025-06-19">19 de junho de 2025</time> | <strong>Por:</strong> Milton R.</p>
+        <p><strong>Atualizado em:</strong> <time datetime="2025-06-19">19 de junho de 2025</time> | <strong>Por:</strong> Milton Santos</p>
         <p>Você conectou tudo certinho, mas a mensagem “sem sinal” continua aparecendo na tela?</p>
         <p>Isso é mais comum do que parece — e a boa notícia é que na maioria dos casos, o problema tem solução simples.</p>
         <p>Vamos entender o que pode estar acontecendo e como resolver?</p>
@@ -77,7 +182,7 @@
         <p>Se você quer evitar o erro de “cabo HDMI não dá sinal” no futuro, aqui estão ótimas opções confiáveis no mercado:</p>
 
         <h3>Cabo Hdmi 2.1 ELG Gold</h3>
-        <img src="../assets/img/cabo-hdmi-sem-sinal-elg-gold.jpg" alt="Cabo HDMI 2.1 ELG Gold">
+        <img src="../assets/img/cabo-hdmi-elg-gold.jpg" alt="Cabo HDMI 2.1 ELG Gold">
         <a class="product-buy-button" href="https://mercadolivre.com/sec/2rUB6M2" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>Padrão HDMI 2.1 com conectores banhados a ouro para garantir confiabilidade, eliminando ruídos e perdas de sinal.</p>
         <p>Motivos para comprar:</p>
@@ -89,7 +194,7 @@
         <p>👉 <a href="https://mercadolivre.com/sec/2rUB6M2" target="_blank" rel="noopener noreferrer">Comprar Agora no Mercado Livre com Desconto Exclusivo</a></p>
 
         <h3>Cabo HDMI 2.1 Encore</h3>
-        <img src="../assets/img/cabo-hdmi-sem-sinal-encore.jpg" alt="Cabo HDMI Encore">
+        <img src="../assets/img/cabo-hdmi-encore.jpg" alt="Cabo HDMI 2.1 Encore">
         <a class="product-buy-button" href="https://mercadolivre.com/sec/2iP42aE" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>Com Certificado Ultra High Speed esse cabo garante altíssima qualidade para um áudio e imagens com maior nitidez.</p>
         <p>Motivos para comprar:</p>
@@ -101,7 +206,7 @@
         <p>👉 <a href="https://mercadolivre.com/sec/2iP42aE" target="_blank" rel="noopener noreferrer">Comprar Agora no Mercado Livre com Desconto Exclusivo</a></p>
 
         <h3>Cabo HDMI 2.1 Ugreen</h3>
-        <img src="../assets/img/cabo-hdmi-sem-sinal-ugreen.jpg" alt="Cabo HDMI 2.1 Ugreen">
+        <img src="../assets/img/cabo-hdmi-ugreen.jpg" alt="Cabo HDMI 2.1 Ugreen">
         <a class="product-buy-button" href="https://mercadolivre.com/sec/23pFFZU" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>Projetado para atender a um alto nível de exigência, possui conectores banhados a ouro e suporte para resoluções 4K, 8K, eARC e VRR.</p>
         <p>Motivos para comprar:</p>
@@ -113,7 +218,7 @@
         <p>👉 <a href="https://mercadolivre.com/sec/23pFFZU" target="_blank" rel="noopener noreferrer">Comprar Agora no Mercado Livre com Desconto Exclusivo</a></p>
 
         <h3>Cabo HDMI 2.1 Aquário</h3>
-        <img src="../assets/img/cabo-hdmi-sem-sinal-aquario.jpg" alt="Cabo HDMI Aquário">
+        <img src="../assets/img/cabo-hdmi-aquario.jpg" alt="Cabo HDMI 2.1 Aquário">
         <a class="product-buy-button" href="https://mercadolivre.com/sec/21yVk89" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>O cabo HDMI Aquário é robusto e fácil de instalar.</p>
         <p>Tem suporte completo a HDR, Dolby Atmos e 4K/8K, sendo ideal para uso em Smart TVs de marcas como LG, Samsung e TCL.</p>
@@ -126,14 +231,14 @@
         <p><a href="https://mercadolivre.com/sec/21yVk89" target="_blank" rel="noopener noreferrer">👉 Comprar Agora no Mercado Livre com Desconto Exclusivo</a></p>
 
         <h3>Cabo HDMI 2.1 Brasforma</h3>
-        <img src="../assets/img/cabo-hdmi-sem-sinal-brasforma.jpg" alt="Cabo HDMI 2.1 Brasforma">
+        <img src="../assets/img/cabo-hdmi-brasforma.jpg" alt="Cabo HDMI 2.1 Brasforma">
         <a class="product-buy-button" href="https://mercadolivre.com/sec/32WbPMb" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>A Brasforma é conhecida pelos seus acessórios de áudio e vídeo, e seu cabo HDMI 2.1 não decepciona.</p>
         <p>Ele tem boa performance com receivers, soundbars e sistemas de home theater mais complexos.</p>
         <p>Motivos para comprar:</p>
         <ul>
           <li>Tecnologia: HDMI 2.1</li>
-          <li>Tipo de Cabo: não b lindado</li>
+          <li>Tipo de Cabo: não blindado</li>
           <li>Comprimento do cabo: 2 metros</li>
         </ul>
         <p><a href="https://mercadolivre.com/sec/32WbPMb" target="_blank" rel="noopener noreferrer">👉 Comprar Agora no Mercado Livre com Desconto Exclusivo</a></p>
@@ -156,18 +261,19 @@
       <section>
         <p>🔗 Leia Também:</p>
         <ul>
-          <li>Para que serve o cabo HDMI?</li>
+          <li><a href="melhor-cabo-hdmi.html">Para que serve o cabo HDMI?</a></li>
           <li><a href="melhor-cabo-hdmi.html">O Melhor Cabo HDMI para TV</a></li>
+          <li><a href="como-conectar-cabo-hdmi-na-tv.html">Como Conectar Cabo HDMI na TV (Sem Erros!)</a></li>
         </ul>
       </section>
 
       <section class="author-section">
         <div class="author-card">
           <div class="author-card-content">
-            <img class="author-photo" src="../assets/img/cabo-hdmi-melhor-autor-milton.jpg" alt="O especialista em instalação de TV">
+            <img class="author-photo" src="../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos">
             <div class="author-bio">
               <h2>Sobre o autor</h2>
-              <p>Milton R. é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 25 anos de experiência atendendo residências e clientes da Baixada Santista.</p>
+              <p>Milton Santos é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 20 anos de experiência atendendo residências e clientes da Baixada Santista.</p>
               <p>Formado pela <a href="https://www.treinasse.com.br/" target="_blank" rel="noopener noreferrer">Escola Técnica Treinasse</a>, especializou-se em sistemas elétricos residenciais, sistemas de áudio e vídeo e instalação de TV, sempre priorizando a segurança, a qualidade da execução e o cumprimento das normas ABNT NBR5410 e NBR5419.</p>
               <p>Além da atuação em campo, Milton compartilha seu conhecimento como colaborador técnico e produtor de conteúdo no site <a href="https://www.eletricistasantos.com/" target="_blank" rel="noopener noreferrer">Eletricista em Santos</a>, onde publica análises detalhadas, recomendações técnicas e orientações valiosas para ajudar o leitor a tomar decisões bem-informadas.</p>
             </div>
@@ -187,7 +293,7 @@
         <p class="footer-heading">Instalador de TV em Santos</p>
         <p>Técnico especializado na instalação de suportes de TV em paredes e painéis. Configuração completa de Smart TVs.</p>
         <p>Atendemos em Santos</p>
-        <p>Segunda a Sexta: 08:00 às 20:00 Sábado: 08:00 às 16:00</p>
+        <p>Segunda a Sábado: 08:00 às 17:00</p>
       </div>
       <nav aria-label="Links Rápidos" class="footer-nav">
         <p class="footer-heading">Links Rápidos:</p>

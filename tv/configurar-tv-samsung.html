@@ -7,12 +7,107 @@
 <link rel="canonical" href="https://www.instaladortv.com/tv/configurar-tv-samsung">
 <meta property="og:type" content="article"><meta property="og:title" content="Como Configurar a TV Samsung? Solução Rápida e Fácil"><meta property="og:description" content="Veja o passo a passo para instalar, conectar à internet e configurar os canais, a conta Samsung, a assistente de voz e os aplicativos da sua TV."><meta property="og:url" content="https://www.instaladortv.com/tv/configurar-tv-samsung">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.instaladortv.com/tv/configurar-tv-samsung#webpage","url":"https://www.instaladortv.com/tv/configurar-tv-samsung","name":"Como Configurar a TV Samsung? Solução Rápida e Fácil","description":"Veja o passo a passo para instalar, conectar à internet e configurar os canais, a conta Samsung, a assistente de voz e os aplicativos da sua TV.","inLanguage":"pt-BR"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.instaladortv.com/tv/configurar-tv-samsung#webpage","url":"https://www.instaladortv.com/tv/configurar-tv-samsung","name":"Como Configurar a TV Samsung? Solução Rápida e Fácil","description":"Veja o passo a passo para instalar, conectar à internet e configurar os canais, a conta Samsung, a assistente de voz e os aplicativos da sua TV.","inLanguage":"pt-BR"},{"@type":"Article","@id":"https://www.instaladortv.com/tv/configurar-tv-samsung#article","url":"https://www.instaladortv.com/tv/configurar-tv-samsung","headline":"Como Configurar a TV Samsung? Solução Rápida e Fácil","description":"Veja o passo a passo para instalar, conectar à internet e configurar os canais, a conta Samsung, a assistente de voz e os aplicativos da sua TV.","inLanguage":"pt-BR","author":{"@type":"Person","name":"Milton Santos"},"datePublished":"2025-12-13"}]}</script>
 </head>
 <body class="page-blog">
-<header><nav aria-label="Navegação"><a href="#conteudo-principal">Pular para o conteúdo principal</a><a href="#navegacao">Pular para a navegação</a><div id="navegacao"><a href="../index.html">Instalador de TV em Santos</a></div></nav></header>
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+<a class="skip-link" href="#navegacao">Pular para a navegação</a>
+  <header class="site-header" id="navegacao">
+    <div class="header-inner">
+      <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
 <main id="conteudo-principal"><article>
-<header><h1>Como Configurar a TV Samsung? Solução Rápida e Fácil</h1><p><strong>Publicado em:</strong> <time datetime="2025-12-13">13 de dezembro de 2025</time> | <strong>Por:</strong> Milton R.</p><p>Acabou de tirar sua nova TV Samsung da caixa e está perdido com as configurações da TV?</p><p>Fica tranquilo!</p><p>Meu nome é Milton, sou Especialista Técnico em Instalação de TVs com 25 anos de experiência em campo.</p><p>No texto abaixo, trago minha visão prática para responder:</p><ul><li>Como configurar sua TV Samsung — de forma rápida, fácil e sem complicação?</li></ul></header>
+<header><h1>Como Configurar a TV Samsung? Solução Rápida e Fácil</h1><p><strong>Publicado em:</strong> <time datetime="2025-12-13">13 de dezembro de 2025</time> | <strong>Por:</strong> Milton Santos</p><p>Acabou de tirar sua nova TV Samsung da caixa e está perdido com as configurações da TV?</p><p>Fica tranquilo!</p><p>Meu nome é Milton Santos, sou Especialista Técnico em Instalação de TVs com mais de 20 anos de experiência em campo.</p><p>No texto abaixo, trago minha visão prática para responder:</p><ul><li>Como configurar sua TV Samsung — de forma rápida, fácil e sem complicação?</li></ul></header>
 <section><h2>Como Instalar Sua TV Samsung</h2>
 <h3>Passo 1: Desembale a TV e Conecte os Cabos</h3><figure><img src="../assets/img/configurar-samsung-passo-1-caixa.jpg" alt="Caixa de uma TV Samsung QLED de 60 polegadas"><figcaption>Desembale a TV e Conecte os Cabos</figcaption></figure><ul><li>Retire a TV da embalagem com cuidado.</li><li>Conecte o cabo de alimentação na parte traseira da TV e em uma tomada elétrica.</li><li>Conecte dispositivos adicionais (como cabo HDMI para consoles de videogame, caixas de som ou decodificadores) nas portas correspondentes.</li></ul>
 <h3>Passo 2: Ligue a TV</h3><figure><img src="../assets/img/configurar-samsung-passo-2-smartthings.jpg" alt="Tela de configuração inicial da TV Samsung"><figcaption>TV Samsung instalada em painel de madeira</figcaption></figure><ul><li>Pressione o botão ligar no controle remoto ou na TV.</li><li>Uma tela inicial irá aparecer perguntando por onde iniciar a configuração da TV.</li><li>Selecione a opção controle remoto.</li></ul>
@@ -23,9 +118,9 @@
 <h3>Passo 7: Configure uma Assistente de Voz</h3><figure><img src="../assets/img/configurar-samsung-passo-7-assistente.jpg" alt="Tela de seleção da assistente de voz na TV Samsung"><figcaption>Conecte Sua Conta Samsung</figcaption></figure><ul><li>Selecione a assistente de voz que deseja usar: você pode escolher entre Bixby e Alexa.</li><li>Faça login na sua conta da Samsung ou da Amazon (para usar Alexa).</li><li>Se desejar, pode pular essa etapa clicando no ícone no alto à direita.</li></ul>
 <h3>Passo 8: Resumo da Configuração</h3><figure><img src="../assets/img/configurar-samsung-passo-8-resumo.jpg" alt="Resumo das configurações da TV Samsung"><figcaption>Tela final da configuração</figcaption></figure><ul><li>Olhando para a tela, verifique no resumo se todas as configurações foram feitas.</li><li>Se estiver tudo certo, clique em “Avançar”.</li><li>Pronto! As configurações terminaram e você já pode usufruir de sua TV nova.</li></ul>
 <h3>Passo 9: Instale Netflix, Globoplay e outros apps na TV Samsung</h3><figure><img src="../assets/img/configurar-samsung-passo-9-smarthub.jpg" alt="Smart Hub com aplicativos na tela da TV Samsung"><figcaption>Smart Hub na tela da TV Samsung</figcaption></figure><ul><li>Com as configurações iniciais prontas, você terá acesso à loja de aplicativos da TV Samsung chamada Smart Hub.</li><li>Navegue até a Samsung Smart Hub usando o controle remoto.</li><li>Procure pelo aplicativo desejado (Netflix, Amazon Prime Video, Max, Star+, Disney+, Globoplay, Telecine Play etc.).</li><li>Selecione o aplicativo para visualizar detalhes.</li><li>Escolha “Instalar” para iniciar o processo de instalação.</li></ul></section>
-<section><h2>TV Samsung Configurada? Agora É Só Aproveitar ao Máximo!</h2><p>Parabéns! Agora que você já aprendeu como configurar sua TV Samsung passo a passo, pode relaxar e curtir tudo o que ela oferece.</p><p>Ah! Daqui a algumas semanas a tela da TV precisará de limpeza; lembre-se de <a href="https://www.instaladortv.com/melhores-suportes-de-tv/dicas/produto-para-limpar-tela">usar apenas os produtos certos!</a></p><p>Lembre-se de explorar todos os recursos e, se quiser, veja também nosso guia de como <a href="https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/suporte-de-tv-na-parede">fixar sua TV na parede</a> ou escolher os melhores suportes para TV.</p></section>
-<section><p>🔗 Leia Também:</p><ul><li><a href="https://www.instaladortv.com/tv/led-ou-qled-qual-a-melhor">LED ou QLED: Entenda as Diferenças e Faça a Escolha Certa!</a></li><li><a href="https://www.instaladortv.com/tv/tv-hq">TV HQ é boa? Avaliação completa da marca</a></li></ul></section>
-<section class="author-section"><div class="author-card"><div class="author-card-content"><img class="author-photo" src="../assets/img/instalador-tv-em-santos.jpg" alt="Milton R., especialista em instalação de TV"><div class="author-bio"><h2>Sobre o autor</h2><p>Milton R. é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 25 anos de experiência no atendimento a residências da região.</p><p>Formado pela Escola Técnica Treinasse, especializou-se em sistemas elétricos residenciais com foco em soluções sob medida, seguras e alinhadas às normas técnicas.</p><p>Além da atuação em campo, Milton compartilha seu conhecimento como colaborador técnico e produtor de conteúdo no site <a href="https://www.eletricistasantos.com/">Eletricista em Santos</a>, onde publica análises detalhadas, recomendações técnicas e orientações valiosas para ajudar o leitor a tomar decisões bem-informadas.</p></div></div></div></section>
+<section><h2>TV Samsung Configurada? Agora É Só Aproveitar ao Máximo!</h2><p>Parabéns! Agora que você já aprendeu como configurar sua TV Samsung passo a passo, pode relaxar e curtir tudo o que ela oferece.</p><p>Ah! Daqui a algumas semanas a tela da TV precisará de limpeza; lembre-se de <a href="https://www.instaladortv.com/limpeza-da-tv/limpar-tela-de-tv">usar apenas os produtos certos!</a></p><p>Lembre-se de explorar todos os recursos e, se quiser, veja também nosso guia de como <a href="https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall">fixar sua TV na parede</a> ou escolher os melhores suportes para TV.</p></section>
+<section><p>🔗 Leia Também:</p><ul><li><a href="As-Melhores-TVs-para-Cozinha.html">TV para Cozinha | Veja as Melhores e no Tamanho Certo!</a></li><li><a href="instalar-samsung-the-frame.html">Como Instalar a Samsung The Frame de Forma Fácil e Rápida</a></li><li><a href="led-ou-qled-qual-a-melhor.html">LED ou QLED: Entenda as Diferenças e Faça a Escolha Certa!</a></li><li><a href="tv-aiwa.html">TV Aiwa é Boa? Análise Sincera com Prós e Contras</a></li><li><a href="tv-britania-e-boa-o-que-esperar-da-marca.html">TV Britânia é boa? Veja a avaliação completa da marca</a></li><li><a href="tv-hisense.html">TV Hisense é boa? Descubra antes de comprar!</a></li><li><a href="tv-hq.html">TV HQ é boa? Avaliação completa da marca</a></li><li><a href="tv-tcl-é-boa-veja-o-que-esperar-da-marca.html">TV TCL é boa? Veja o que esperar da marca</a></li><li><a href="tv-toshiba-e-boa.html">TV Toshiba é boa? Descubra antes de comprar!</a></li></ul></section>
+<section class="author-section"><div class="author-card"><div class="author-card-content"><img class="author-photo" src="../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos"><div class="author-bio"><h2>Sobre o autor</h2><p>Milton Santos é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 20 anos de experiência no atendimento a residências da região.</p><p>Formado pela Escola Técnica Treinasse, especializou-se em sistemas elétricos residenciais com foco em soluções sob medida, seguras e alinhadas às normas técnicas.</p><p>Além da atuação em campo, Milton Santos compartilha seu conhecimento como colaborador técnico e produtor de conteúdo no site <a href="https://www.eletricistasantos.com/">Eletricista em Santos</a>, onde publica análises detalhadas, recomendações técnicas e orientações valiosas para ajudar o leitor a tomar decisões bem-informadas.</p></div></div></div></section>
 </article></main>
 <footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><p class="footer-heading">INSTALADOR DE TV EM SANTOS — MILTON SANTOS</p><p>Técnico especializado em instalação e configuração de TVs. Atendimento em Santos - SP, de segunda a sábado, das 08:00 às 17:00.</p></div><nav aria-label="Menu do rodapé" class="footer-nav"><p class="footer-heading">MENU</p><ul><li><a href="../institucional/quem-somos.html">Quem Somos</a></li><li><a href="../institucional/transparencia.html">Transparência</a></li><li><a href="../institucional/politica-privacidade.html">Política de Privacidade</a></li><li><a href="../institucional/termos.html">Termos de Uso</a></li></ul></nav><div class="footer-social"><p class="footer-heading">ATENDIMENTO</p><div class="social-links"><a href="https://api.whatsapp.com/send?phone=5513991171478">WhatsApp (13) 99117-1478</a></div></div></div><p class="footer-copy">© 2026 InstaladorTV.com - Referência em tecnologia e instalação.</p></footer>
 </body></html>

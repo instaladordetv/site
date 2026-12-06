@@ -14,23 +14,118 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/css/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall#webpage","url":"https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall","name":"Pode Instalar TV em Drywall? Descubra Agora o Que Funciona (E o Que Evitar!)","inLanguage":"pt-BR"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall#webpage","url":"https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall","name":"Pode Instalar TV em Drywall? Descubra Agora o Que Funciona (E o Que Evitar!)","inLanguage":"pt-BR"},{"@type":"Article","@id":"https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall#article","headline":"Pode Instalar TV em Drywall? Descubra Agora o Que Funciona (E o Que Evitar!)","datePublished":"2026-10-19","author":{"@type":"Person","name":"Milton Santos"},"inLanguage":"pt-BR","mainEntityOfPage":"https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall"}]}</script>
 </head>
 <body class="page-blog">
-  <header><nav aria-label="Navegação"><a href="#conteudo-principal">Pular para o conteúdo principal</a><a href="#navegacao">Pular para a navegação</a><div id="navegacao"><a href="../../index.html">Instalador de TV em Santos</a></div></nav></header>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+<a class="skip-link" href="#navegacao">Pular para a navegação</a>
+  <header class="site-header" id="navegacao">
+    <div class="header-inner">
+      <a href="../../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../../institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
   <main id="conteudo-principal"><article>
     <header>
       <h1>Pode Instalar TV em Drywall? Descubra Agora o Que Funciona (E o Que Evitar!)</h1>
-      <p><strong>Atualizado em:</strong> <time datetime="2026-10-19">19 de outubro de 2026</time> | <strong>Por:</strong> Milton</p>
+      <p><strong>Atualizado em:</strong> <time datetime="2026-10-19">19 de outubro de 2026</time> | <strong>Por:</strong> Milton Santos</p>
       <p>Se você comprou uma TV nova e tem receio de que o drywall não aguente o peso, saiba que esse temor é comum, mas infundado quando seguimos as normas corretas de distribuição de carga.</p>
       <p>Como técnico especializado em instalação de TV há mais de 20 anos em Santos, posso garantir que sim, é totalmente possível e seguro instalar uma TV em parede de drywall, desde que você siga os critérios técnicos corretos e escolha o suporte de TV adequado.</p>
       <p>Nessa página você vai descobrir como fazer essa instalação sem riscos, quais são os melhores suportes de TV para drywall e quais buchas e parafusos garantem estabilidade total para a sua televisão ao longo dos anos.</p>
-      <img src="../../assets/img/drywall-estrutura-reforcada.jpg" alt="Reforço de madeira entre os perfis metálicos de uma parede drywall para fixar o suporte de TV">
+      <img src="../../assets/img/drywall-estrutura-reforcada.jpg" alt="Reforço metálico entre os perfis de uma parede drywall para fixar o suporte de TV">
       <figcaption>Estrutura metálica em parede Drywall para fixar suporte de TV</figcaption>
     </header>
     <section>
       <h2>Como Instalar TV em Parede de Drywall com Segurança?</h2>
-      <p>A instalação da TV em drywall é possível — e segura — desde que você analise duas coisa:</p>
+      <p>A instalação da TV em drywall é possível — e segura — desde que você analise duas coisas:</p>
       <ol><li>O tipo de parede drywall</li><li>Um suporte de TV que distribua o peso de forma adequada a esse tipo de parede.</li></ol>
       <p>Vamos examinar esse assunto mais a fundo:</p>
       <h3>Parede de drywall com placa tradicional</h3>
@@ -40,13 +135,13 @@
       <ol><li>Durante a montagem da parede é feito um reforço na estrutura (veja fotos).</li><li>O suporte de TV é aparafusado por cima da placa no local do reforço.</li><li>A instalação é finalizada encaixando a TV no suporte da forma tradicional.</li></ol>
       <h3>Parede de drywall com placa de alta resistência</h3>
       <p>Nesse tipo de parede a instalação segue outros critérios:</p>
-      <ol><li>A parede é revestida com placas de drywall mais resistentes (placa Performa) que suportam até 50 kg.</li><li>Não é feito reforço na estrutura pois a placa suporta o peso.</li><li>Utiliza-se buchas especiais para drywall que distribui o peso em cada ponto.</li><li>O suporte de TV é fixo nessas bucha e a TV nesse suporte.</li></ol>
+      <ol><li>A parede é revestida com placas de drywall mais resistentes (placa Performa) que suportam até 50 kg.</li><li>Não é feito reforço na estrutura pois a placa suporta o peso.</li><li>Utiliza-se buchas especiais para drywall que distribui o peso em cada ponto.</li><li>O suporte de TV é fixo nessas buchas e a TV nesse suporte.</li></ol>
       <p>Analisado isso, a próxima etapa é usar o suporte de TV adequado.</p>
     </section>
     <section>
       <h2>Quais os Melhores Suportes de TV para Parede Drywall?</h2>
-      <p>Abaixo selecionamos algumas sugestões e incluimos uma breve explicação de cada um deles:</p>
-      <h3>Suporte ELG N01V8 - Melhor Suporte Slim para Drywall</h3><img src="../../assets/img/ELG-N01V8.jpg" alt="Suporte fixo ELG N01V8 para TV"><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2s31R3v">Compre no Mercado Livre</a></p>
+      <p>Abaixo selecionamos algumas sugestões e incluímos uma breve explicação de cada um deles:</p>
+      <h3>Suporte ELG N01V8 - Melhor Suporte Slim para Drywall</h3><img src="../../assets/img/suporte-elg-n01v8-tv60.jpg" alt="Embalagem do suporte fixo ELG N01V8 para TV de 19 a 99 polegadas"><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2s31R3v">Compre no Mercado Livre</a></p>
       <p>Desenvolvido para quem prioriza um visual clean sem abrir mão da estabilidade estrutural, o Suporte de TV Fixo ELG N01V8 é uma das soluções mais confiáveis do mercado para instalações em gesso acartonado.</p>
       <p>Como especialista que lida com montagens em drywall regularmente, posso afirmar: o grande trunfo deste modelo em paredes de gesso é a sua base de fixação ampla com múltiplos pontos de contato. Essa engenharia permite ancorar o suporte em diferentes pontos da placa ou diretamente nos perfis metálicos, distribuindo o peso de forma totalmente equilibrada.</p>
       <p>Motivos para a compra:</p><ul><li>Compatibilidade Ampla: Indicado com total segurança para TVs de 55" até 100", atendendo perfeitamente a painéis de grande formato.</li><li>Perfil Slim Ultra Fino: Mantém a televisão bem rente à parede, garantindo um acabamento sofisticado e moderno para o ambiente.</li><li>Trava de Segurança Integrada: Conta com um sistema de engate rápido e seguro que impede quedas acidentais, oferecendo tranquilidade absoluta por longos anos.</li></ul>
@@ -57,29 +152,41 @@
       <p>Recomendo esse modelo por causa de sua base de fixação ampla, que permite fixar parafusos em várias parte da estrutura metálica da parede drywall, o que contribui para distribuir o peso de forma equilibrada.</p>
       <p>Motivos para a compra:</p><ul><li>Ampla Compatibilidade: Indicado com segurança para TVs de 10" a 75", atendendo perfeitamente desde monitores corporativos até smart TVs de médio porte.</li><li>Braços Articulados Reforçados: Oferece extensão de até 50 cm da parede, permitindo giro e inclinação fluidos sem sobrecarregar os pontos de ancoragem no drywall.</li></ul>
       <p>👉 <a href="https://mercadolivre.com/sec/1San9Vu">Compre agora com oferta exclusiva no Mercado Livre</a></p><p>👉 <a href="https://amzn.to/4ndtvg0">Comprar na Amazon</a>
-      <h3>Suporte Inclinável ELG A03V8XL – Ideal para evitar reflexos</h3><img src="../../assets/img/ELG%20A03V8XL.jpg" alt="Suporte inclinável ELG A03V8XL para TV"><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2fRM7Tf">Compre no Mercado Livre</a></p>
+      <h3>Suporte Inclinável ELG A03V8XL – Ideal para evitar reflexos</h3><img src="../../assets/img/suporte-elg-a03v8xl-tv60.jpg" alt="Suporte inclinável ELG A03V8XL para TV"><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2fRM7Tf">Compre no Mercado Livre</a></p>
       <p>Desenvolvido para quem busca robustez e precisa eliminar incômodos reflexos de luz na tela, o Suporte Inclinável ELG A03V8XL é ótima opção para paredes de drywall.</p>
       <p>Seu grande mérito é na sua placa de fixação estendida e estrutura super reforçada que dissipa o peso e o torque mecânico de TVs por uma área maior da parede, prevenindo qualquer sobrecarga pontual.</p>
       <p>Motivos para a escolha técnica:</p><ul><li>Alta Capacidade de Carga: Homologado para suportar até 75 kg, garantindo total margem de segurança para aparelhos robustos.</li><li>Ampla Compatibilidade: Projetado para TVs de 55" a 100", atendendo com excelência a painéis de home theater avançados.</li><li>Ajuste de Inclinação Preciso: Permite inclinar a tela em ângulos estratégicos, melhorando o conforto visual e bloqueando reflexos indesejados de janelas e luminárias.</li></ul>
       <p>👉 <a href="https://mercadolivre.com/sec/2fRM7Tf">Compre agora com oferta exclusiva no Mercado Livre</a></p><p>👉 <a href="https://amzn.to/3IV0M0U">Comprar na Amazon</a>
-      <h3>Suporte Fixo ELG E600 - Robusto e Ultra Fino</h3><img src="../../assets/img/ELG-E600.jpg" alt="Suporte fixo ELG E600 para TV"><p><a class="product-buy-button" href="https://mercadolivre.com/sec/14NKfhv">Compre no Mercado Livre</a></p>
+      <h3>Suporte Fixo ELG E600 - Robusto e Ultra Fino</h3><img src="../../assets/img/suporte-elg-e600-tv43.jpg" alt="Embalagem do suporte fixo ELG E600 para TV de 32 a 75 polegadas"><p><a class="product-buy-button" href="https://mercadolivre.com/sec/14NKfhv">Compre no Mercado Livre</a></p>
       <p>Esse é um suporte fixo robusto, com excelente custo benefício.</p><p>Produzido em aço-carbono com tratamento anticorrosão e pintura epóxi eletrostática, tem um perfil slim que deixa a TV bem próxima da parede.</p>
-      <p>Motivos para comprar:</p><ul><li>Para TVs de 32 até 75 polegadas</li><li>Suporte peso até 50 kg</li><li>Deixa a TV à 3 cm de distância da parede</li></ul>
+      <p>Motivos para comprar:</p><ul><li>Para TVs de 32 até 75 polegadas</li><li>Suporte peso até 50 kg</li><li>Deixa a TV a 3 cm de distância da parede</li></ul>
       <p>👉 <a href="https://mercadolivre.com/sec/14NKfhv">Compre agora com oferta exclusiva no Mercado Livre</a></p><p>👉 <a href="https://amzn.to/4oeD4M0">Comprar na Amazon</a>
     </section>
     <section>
       <h2>Quais Buchas e Parafusos Usar Para Fixar TV no Drywall?</h2>
-      <p>Vamos voltar a falar sobre as buchas e parafusos pois elas são essencial para uma instalação segura.</p><p>Para instalação em drywall, os modelos mais indicados são:</p>
+      <p>Vamos voltar a falar sobre as buchas e parafusos pois elas são essenciais para uma instalação segura.</p><p>Para instalação em drywall, os modelos mais indicados são:</p>
       <h3>Buchas Fly (buchas “asa de borboleta”)</h3><img src="../../assets/img/bucha-fly-drywall.jpg" alt="Bucha Fly para drywall">
       <p>Bucha Fly em parede drywall</p><p>E o motivo para a recomendação:</p>
       <ul><li>Essas buchas possuem 'abas' que se expandem atrás da placa de drywall, proporcionando uma fixação segura.</li><li>São recomendadas para objetos mais leves.</li><li>Instalação é feita através de um furo no drywall, inserindo a bucha e fixando o objeto usando um parafuso.</li></ul>
       <p>Veja as medidas e peso suportado pelas buchas fly:</p><img src="../../assets/img/bucha-fly-drywall.jpg" alt="Detalhe de uma bucha Fly para drywall">
       <p>Bucha Fly com parafuso</p><p>Bucha Fly Nº2 (10x35mm):</p><ul><li>Compatível com parafusos de 55 mm de comprimento x 4,5 mm de diâmetro.</li><li>Suporta uma carga de até 10 kg em tijolos ocos e até 7 kg em gesso.</li><li>Especialmente indicada para paredes de drywall com espessuras entre 4 e 13 mm.</li></ul>
-      <p>Bucha Fly Nº 4</p><p>Bucha Fly 3 (10x40mm):</p><ul><li>Compatível com parafusos de 55 mm de comprimento x 4,5 mm de diâmetro.</li><li>Suporta uma carga total de até 12 kg em tijolos ocos e até 7 kg em gesso.</li><li>Indicada para paredes de drywall com espessuras entre 15 a 23 mm.</li></ul>
+      <p>Bucha Fly Nº 3</p><p>Bucha Fly 3 (10x40mm):</p><ul><li>Compatível com parafusos de 55 mm de comprimento x 4,5 mm de diâmetro.</li><li>Suporta uma carga total de até 12 kg em tijolos ocos e até 7 kg em gesso.</li><li>Indicada para paredes de drywall com espessuras entre 15 a 23 mm.</li></ul>
       <p>Bucha Fly 4 (10x50mm):</p><ul><li>Compatível com parafusos de 55 mm de comprimento x 4,5 mm de diâmetro.</li><li>Indicada para gesso e suporta uma carga de peso de até 10 kg.</li><li>Pode ser utilizada em paredes duplas de 24 a 32 mm.</li></ul>
       <h3>Buchas FU</h3><p>Bucha Fu</p><p>Semelhantes às buchas do tipo “asa de borboleta”, as buchas FU também são versáteis.</p><p>Suas características são:</p><ul><li>Feitas de nylon, são indicadas para placas de gesso e materiais com mais de 6 mm de espessura.</li><li>Suportam cargas de até 30 kg.</li></ul>
     </section>
-    <section><h2>Comparação Entre os Tipos de Fixação</h2></section>
+    <section><h2>Comparação Entre os Tipos de Fixação</h2>
+      <table>
+        <thead><tr><th>Tipo de fixação</th><th>Como funciona</th><th>Carga suportada</th></tr></thead>
+        <tbody>
+          <tr><td>Reforço na estrutura</td><td>Feito durante a montagem da parede; o suporte é aparafusado por cima da placa no local do reforço.</td><td>—</td></tr>
+          <tr><td>Placa de alta resistência (Performa)</td><td>Não é feito reforço na estrutura; utilizam-se buchas especiais para drywall que distribuem o peso em cada ponto.</td><td>Até 50 kg</td></tr>
+          <tr><td>Bucha Fly Nº 2 (10x35 mm)</td><td>Abas que se expandem atrás da placa de drywall; indicada para paredes de drywall com espessuras entre 4 e 13 mm.</td><td>Até 7 kg em gesso (10 kg em tijolos ocos)</td></tr>
+          <tr><td>Bucha Fly Nº 3 (10x40 mm)</td><td>Abas que se expandem atrás da placa de drywall; indicada para paredes de drywall com espessuras entre 15 a 23 mm.</td><td>Até 7 kg em gesso (12 kg em tijolos ocos)</td></tr>
+          <tr><td>Bucha Fly 4 (10x50 mm)</td><td>Abas que se expandem atrás da placa de drywall; pode ser utilizada em paredes duplas de 24 a 32 mm.</td><td>Até 10 kg</td></tr>
+          <tr><td>Bucha FU</td><td>Feita de nylon; indicada para placas de gesso e materiais com mais de 6 mm de espessura.</td><td>Até 30 kg</td></tr>
+        </tbody>
+      </table>
+    </section>
     <section>
       <h2>Perguntas Frequentes Sobre Instalação de TV em Parede Drywall</h2>
       <h3>1. Posso colocar TV direto no drywall sem reforço estrutural?</h3><p>Sim. É totalmente viável fixar a televisão diretamente na placa de gesso, desde que você utilize buchas de expansão adequadas (como os modelos Fly ou Sforbolt) ou realize a fixação diretamente nos montantes metálicos internos.</p>
@@ -87,8 +194,8 @@
       <h3>3. Posso usar um suporte articulado em parede de drywall?</h3><p>Sim. O uso de suportes articulados é permitido e seguro, contanto que o modelo seja compatível com o peso do aparelho e que a instalação utilize o kit de fixação adequado para distribuir o torque exercido pelo braço extensor.</p>
       <h3>4. Posso fazer a instalação da TV sozinho?</h3><p>Embora seja tecnicamente possível realizar o serviço por conta própria, recomenda-se a contratação de um técnico especializado para garantir a segurança estrutural, o prumo correto e evitar danos à instalação elétrica embutida.</p>
     </section>
-    <section><h2>Instale Sua TV no Drywall Sem Medo (Fazendo as Escolhas Certas!)</h2><p>Instalar TV em parede de drywall é totalmente possível e seguro quando feito da forma correta.</p><p>Com os suportes certos, como os modelos da ELG, atenção aos detalhes e, se necessário, ajuda profissional, você transforma seu ambiente com praticidade, segurança e muito estilo.</p><p>Escolha <a href="suporte-de-tv-para-drywall.html">o suporte adequado</a>, use as buchas compatíveis com o tipo de gesso e, se necessário, faça um reforço estrutural.</p><p>Fazendo isso você vai garantir uma instalação tranquila e evitar dor de cabeça!</p><p>🔗 Leia Também:</p><ul><li><a href="suporte-de-tv-para-drywall.html">Suporte de TV para Drywall: Veja os 5 modelos mais indicados</a></li><li><a href="suporte-de-tv-para-painel-de-madeira.html">Suporte de TV para Painel de Madeira: Qual o melhor modelo?</a></li></ul></section>
-    <section class="author-section"><div class="author-card"><div class="author-card-content"><div class="author-bio"><h2>Sobre o autor</h2><p>Milton é técnico especializado em instalação de suportes de TV, áudio e vídeo com mais de 20 anos de experiência em Santos-SP.</p><p>Sua expertise abrange a fixação segura de suportes articulados, fixos e inclináveis em superfícies como alvenaria, drywall (gesso) e painéis de madeira, além da organização discreta de cabos e configuração de Smart TVs e soundbars.</p><p>Os serviços seguem rigorosamente a norma técnica brasileira ABNT NBR 5410 para garantir máxima segurança eletrotécnica e durabilidade nas instalações residenciais da região.</p></div></div></div></section>
+    <section><h2>Instale Sua TV no Drywall Sem Medo (Fazendo as Escolhas Certas!)</h2><p>Instalar TV em parede de drywall é totalmente possível e seguro quando feito da forma correta.</p><p>Com os suportes certos, como os modelos da ELG, atenção aos detalhes e, se necessário, ajuda profissional, você transforma seu ambiente com praticidade, segurança e muito estilo.</p><p>Escolha <a href="suporte-de-tv-para-drywall.html">o suporte adequado</a>, use as buchas compatíveis com o tipo de gesso e, se necessário, faça um reforço estrutural.</p><p>Fazendo isso você vai garantir uma instalação tranquila e evitar dor de cabeça!</p><p>🔗 Leia Também:</p><ul><li><a href="suporte-de-tv-para-drywall.html">Suporte de TV para Drywall: Veja os 5 modelos mais indicados</a></li><li><a href="suporte-de-tv-para-painel-de-madeira.html">Suporte de TV para Painel de Madeira: Qual o melhor modelo?</a></li><li><a href="tv-em-painel-de-madeira.html">Como Instalar Suporte de TV em Painel de Madeira?</a></li></ul></section>
+    <section class="author-section"><div class="author-card"><div class="author-card-content"><img class="author-photo" src="../../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos"><div class="author-bio"><h2>Sobre o autor</h2><p>Milton Santos é técnico especializado em instalação de suportes de TV, áudio e vídeo com mais de 20 anos de experiência em Santos-SP.</p><p>Sua expertise abrange a fixação segura de suportes articulados, fixos e inclináveis em superfícies como alvenaria, drywall (gesso) e painéis de madeira, além da organização discreta de cabos e configuração de Smart TVs e soundbars.</p><p>Os serviços seguem rigorosamente a norma técnica brasileira ABNT NBR 5410 para garantir máxima segurança eletrotécnica e durabilidade nas instalações residenciais da região.</p></div></div></div></section>
   </article></main>
   <footer class="site-footer">
     <div class="footer-grid">

@@ -17,32 +17,135 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": "https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-suporte/pedestal-para-tv#webpage",
-    "url": "https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-suporte/pedestal-para-tv",
-    "name": "Pedestal para TV | Melhores Suporte para TV",
-    "description": "Conheça opções de pedestal para TV, compare capacidade e tamanho compatível e veja como escolher um modelo estável para seu ambiente.",
-    "inLanguage": "pt-BR"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-suporte/pedestal-para-tv#webpage",
+        "url": "https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-suporte/pedestal-para-tv",
+        "name": "Pedestal para TV | Melhores Suporte para TV",
+        "description": "Conheça opções de pedestal para TV, compare capacidade e tamanho compatível e veja como escolher um modelo estável para seu ambiente.",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-suporte/pedestal-para-tv#article",
+        "url": "https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-suporte/pedestal-para-tv",
+        "headline": "Instalador de TV em Santos - Pedestal para TV | Melhores Suporte para TV",
+        "description": "Conheça opções de pedestal para TV, compare capacidade e tamanho compatível e veja como escolher um modelo estável para seu ambiente.",
+        "inLanguage": "pt-BR",
+        "author": {"@type": "Person", "name": "Milton Santos"},
+        "datePublished": "2026-06-16"
+      }
+    ]
   }
   </script>
 </head>
 <body class="page-blog">
-  <header>
-    <nav aria-label="Navegação">
-      <a href="#conteudo-principal">Pular para o conteúdo principal</a>
-      <a href="#navegacao">Pular para a navegação</a>
-      <div id="navegacao"><a href="../../index.html">Instalador de TV em Santos</a></div>
-    </nav>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+<a class="skip-link" href="#navegacao">Pular para a navegação</a>
+  <header class="site-header" id="navegacao">
+    <div class="header-inner">
+      <a href="../../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../../institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
   </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
 
   <main id="conteudo-principal">
     <article>
       <header>
         <h1>Pedestal para TV | Melhores Suporte para TV</h1>
-        <p><strong>Atualizado em:</strong> <time datetime="2026-06-16">16 de junho de 2026</time> | <strong>Por:</strong> <a href="../../institucional/quem-somos.html">Milton R.</a></p>
+        <p><strong>Atualizado em:</strong> <time datetime="2026-06-16">16 de junho de 2026</time> | <strong>Por:</strong> <a href="../../institucional/quem-somos.html">Milton Santos</a></p>
         <p>Procurando pedestal para TV?</p>
         <p>Se você não pode instalar a TV na parede, um pedestal para TV é uma ótima solução.</p>
-        <p>Meu nome é Milton, sou Especialista Técnico em Instalação de TVs e nessa página você vai encontrar recomendações dos melhores modelos de pedestal para TV, os mais seguros, resistentes e que entregam ótimo custo-benefício.</p>
+        <p>Meu nome é Milton Santos, sou Especialista Técnico em Instalação de TVs e nessa página você vai encontrar recomendações dos melhores modelos de pedestal para TV, os mais seguros, resistentes e que entregam ótimo custo-benefício.</p>
       </header>
 
       <section>
@@ -158,18 +261,18 @@
         <ul>
           <li><a href="suporte-base-tv.html">Pés para TV | Melhores Suporte Base para TV</a></li>
           <li><a href="suporte-tv-teto.html">Suporte de TV para Teto: Conheça os Mais Resistentes</a></li>
-        </ul>
+        <li><a href="suporte-tv-articulado.html">Suporte de TV Articulado: Conheça os Melhores Modelos</a></li></ul>
       </section>
 
       <section class="author-section">
         <div class="author-card">
           <div class="author-card-content">
-            <img class="author-photo" src="../../assets/img/autor-instalacao-tv-pedestal.jpg" alt="Técnico instalando um suporte de TV">
+            <img class="author-photo" src="../../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos">
             <div class="author-bio">
               <h2>Sobre o autor</h2>
-              <p>Milton R. é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 25 anos de experiência atendendo residências e clientes da Baixada Santista.</p>
+              <p>Milton Santos é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 20 anos de experiência atendendo residências e clientes da Baixada Santista.</p>
               <p>Formado pela <a href="https://www.treinasse.com.br/" target="_blank" rel="noopener noreferrer">Escola Técnica Treinasse</a>, especializou-se em sistemas elétricos residenciais, sistemas de áudio e vídeo e instalação de TV, sempre priorizando a segurança, a qualidade da execução e o cumprimento das normas ABNT NBR5410 e NBR5419.</p>
-              <p>Além da atuação em campo, Milton compartilha seu conhecimento como colaborador técnico e produtor de conteúdo no site <a href="https://www.eletricistasantos.com/" target="_blank" rel="noopener noreferrer">Eletricista em Santos</a>, onde publica análises detalhadas, recomendações técnicas e orientações valiosas para ajudar o leitor a tomar decisões bem-informadas.</p>
+              <p>Além da atuação em campo, Milton Santos compartilha seu conhecimento como colaborador técnico e produtor de conteúdo no site <a href="https://www.eletricistasantos.com/" target="_blank" rel="noopener noreferrer">Eletricista em Santos</a>, onde publica análises detalhadas, recomendações técnicas e orientações valiosas para ajudar o leitor a tomar decisões bem-informadas.</p>
             </div>
           </div>
         </div>

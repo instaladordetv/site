@@ -4,6 +4,50 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Instalador de TV em Santos - Conversor DTV+ (TV 3.0): O Guia Definitivo e Onde Comprar</title>
+  <meta name="description" content="Conversor DTV+ (TV 3.0): o que você precisa para ter a TV 3.0 em casa — kit com antena digital UHF e conversor DTV+, como Intelbras RDA 300 e Century Evolution.">
+  <link rel="canonical" href="https://www.instaladortv.com/antena-digital/como-ter-tv-3-0-dtv-plus">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.instaladortv.com/antena-digital/como-ter-tv-3-0-dtv-plus">
+  <meta property="og:title" content="Instalador de TV em Santos - Conversor DTV+ (TV 3.0): O Guia Definitivo e Onde Comprar">
+  <meta property="og:description" content="Conversor DTV+ (TV 3.0): o que você precisa para ter a TV 3.0 em casa — kit com antena digital UHF e conversor DTV+, como Intelbras RDA 300 e Century Evolution.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.instaladortv.com/antena-digital/como-ter-tv-3-0-dtv-plus",
+      "url": "https://www.instaladortv.com/antena-digital/como-ter-tv-3-0-dtv-plus",
+      "name": "Instalador de TV em Santos - Conversor DTV+ (TV 3.0): O Guia Definitivo e Onde Comprar",
+      "description": "Conversor DTV+ (TV 3.0): o que você precisa para ter a TV 3.0 em casa — kit com antena digital UHF e conversor DTV+, como Intelbras RDA 300 e Century Evolution.",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Milton Santos",
+        "url": "https://www.instaladortv.com/institucional/quem-somos"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Conversor DTV+ (TV 3.0): Tudo o que Você Precisa Saber Antes de Comprar",
+      "description": "Conversor DTV+ (TV 3.0): o que você precisa para ter a TV 3.0 em casa — kit com antena digital UHF e conversor DTV+, como Intelbras RDA 300 e Century Evolution.",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Milton Santos",
+        "url": "https://www.instaladortv.com/institucional/quem-somos"
+      },
+      "datePublished": "2026-11-10",
+      "dateModified": "2026-11-10",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.instaladortv.com/antena-digital/como-ter-tv-3-0-dtv-plus"
+      }
+    }
+  ]
+}
+  </script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -11,23 +55,110 @@
 </head>
 <body class="page-blog page-antenna">
 
-  <header>
-    <nav>
-      <a href="#conteudo-principal">Pular para o conteúdo principal</a>
-      <a href="#navegacao">Pular para a navegação</a>
-      <div id="navegacao">
-        <a href="https://www.instaladortv.com/inicio">Instalador de TV em Santos</a>
+  <a href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <a href="#main-nav">Pular para a navegação</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
       </div>
-    </nav>
+    </div>
   </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
 
   <main id="conteudo-principal">
     <article>
       <header>
         <h1>Conversor DTV+ (TV 3.0): Tudo o que Você Precisa Saber Antes de Comprar</h1>
-        <p><strong>Atualizado em:</strong> <em>10 de novembro de 2026</em> | <strong>Por:</strong> <em>Milton</em></p>
+        <p><strong>Atualizado em:</strong> <em>10 de novembro de 2026</em> | <strong>Por:</strong> <em>Milton Santos</em></p>
         <p><em>A</em> <strong>TV 3.0 (DTV+) já é uma realidade</strong> <em>nas transmissões abertas em São Paulo, Rio de Janeiro e Brasília. Se você quer ter</em> <strong>acesso à nova geração da TV digital</strong><em>, você precisará de um kit com</em> <strong>antena digital UHF e conversor DTV+</strong> <em>como os</em> <a href="https://meli.la/19K1SgG">Intelbras RDA300</a> <em>ou</em> <a href="https://meli.la/19K1SgG">Proeletronic DTV+ 3.0</a><em>.</em></p>
-        <p><em>Como técnico instalador de TV com 20 anos de experiência, explico neste guia o que você precisa para ter a TV 3.0 em sua casa.</em></p>
+        <p><em>Como técnico instalador de TV com mais de 20 anos de experiência, explico neste guia o que você precisa para ter a TV 3.0 em sua casa.</em></p>
       </header>
 
       <section>
@@ -178,15 +309,17 @@
       <aside>
         <p><em>🔗</em> <strong>Leia Também:</strong></p>
         <ul>
-          <li><a href="https://www.instaladortv.com/antena-digital/como-instalar-antena-digital">Veja Como Ter Sinal Digital Grátis na Sua TV</a></li>
-          <li><a href="https://www.instaladortv.com/antena-digital/melhor-antena-interna-para-smartv">Melhor Antena para TV Smart | Marcas Mais Recomendadas</a></li>
+          <li><a href="como-instalar-antena-digital.html">Veja Como Ter Sinal Digital Grátis na Sua TV</a></li>
+          <li><a href="melhor-antena-interna-para-smartv.html">Melhor Antena para TV Smart | Marcas Mais Recomendadas</a></li>
+          <li><a href="tv-sem-sinal.html">TV Sem Sinal - Veja como resolver de forma simples</a></li>
+          <li><a href="tv-smart-precisa-antena.html">Antena Digital para TV Smart | TV Smart Precisa de Antena?</a></li>
         </ul>
       </aside>
 
       <section>
         <p><em>Sobre o autor</em></p>
         <img src="../assets/img/instalador-tv-em-santos.jpg" alt="O especialista em instalação de TV">
-        <p><a href="https://www.instaladortv.com/institucional/quem-somos">Milton</a> <em>é</em> <strong>técnico especializado</strong> <em>em instalação de suportes de TV, áudio e vídeo com</em> <strong>mais de 20 anos de experiência</strong> <em>em Santos-SP.</em></p>
+        <p><a href="https://www.instaladortv.com/institucional/quem-somos">Milton Santos</a> <em>é</em> <strong>técnico especializado</strong> <em>em instalação de suportes de TV, áudio e vídeo com</em> <strong>mais de 20 anos de experiência</strong> <em>em Santos-SP.</em></p>
         <p><em>Sua expertise abrange a</em> <strong>fixação segura de suportes articulados, fixos e inclináveis</strong> <em>em superfícies como alvenaria, drywall (gesso) e painéis de madeira, além da organização discreta de cabos e configuração de Smart TVs e soundbars.</em></p>
         <p><em>Os serviços seguem rigorosamente a norma técnica brasileira</em> <strong>ABNT NBR 5410 e NBR 15604</strong> <em>para garantir máxima segurança eletrotécnica e durabilidade nas instalações residenciais da região.</em></p>
       </section>

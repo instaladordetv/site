@@ -4,6 +4,50 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Instalador de TV em Santos - Antena Digital para TV Smart | TV Smart Precisa de Antena?</title>
+  <meta name="description" content="TV Smart precisa de antena? Entenda quando a antena digital é necessária para assistir aos canais abertos e qual modelo escolher.">
+  <link rel="canonical" href="https://www.instaladortv.com/antena-digital/tv-smart-precisa-antena">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.instaladortv.com/antena-digital/tv-smart-precisa-antena">
+  <meta property="og:title" content="Instalador de TV em Santos - Antena Digital para TV Smart | TV Smart Precisa de Antena?">
+  <meta property="og:description" content="TV Smart precisa de antena? Entenda quando a antena digital é necessária para assistir aos canais abertos e qual modelo escolher.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.instaladortv.com/antena-digital/tv-smart-precisa-antena",
+      "url": "https://www.instaladortv.com/antena-digital/tv-smart-precisa-antena",
+      "name": "Instalador de TV em Santos - Antena Digital para TV Smart | TV Smart Precisa de Antena?",
+      "description": "TV Smart precisa de antena? Entenda quando a antena digital é necessária para assistir aos canais abertos e qual modelo escolher.",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Milton Santos",
+        "url": "https://www.instaladortv.com/institucional/quem-somos"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Antena Digital para TV Smart | TV Smart Precisa de Antena?",
+      "description": "TV Smart precisa de antena? Entenda quando a antena digital é necessária para assistir aos canais abertos e qual modelo escolher.",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Milton Santos",
+        "url": "https://www.instaladortv.com/institucional/quem-somos"
+      },
+      "datePublished": "2026-10-23",
+      "dateModified": "2026-10-23",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.instaladortv.com/antena-digital/tv-smart-precisa-antena"
+      }
+    }
+  ]
+}
+  </script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -11,25 +55,112 @@
 </head>
 <body class="page-blog page-antenna">
 
-  <header>
-    <nav>
-      <a href="#conteudo-principal">Pular para o conteúdo principal</a>
-      <a href="#navegacao">Pular para a navegação</a>
-      <div id="navegacao">
-        <a href="https://www.instaladortv.com/inicio">Instalador de TV em Santos</a>
+  <a href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <a href="#main-nav">Pular para a navegação</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
       </div>
-    </nav>
+    </div>
   </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
 
   <main id="conteudo-principal">
     <article>
       <header>
         <h1>Antena Digital para TV Smart | TV Smart Precisa de Antena?</h1>
-        <p><strong>Atualizado em:</strong> <em>23 de outubro de 2026</em> | <strong>Por:</strong> <em>Milton</em></p>
+        <p><strong>Atualizado em:</strong> <em>23 de outubro de 2026</em> | <strong>Por:</strong> <em>Milton Santos</em></p>
         <p><strong>Sim, a TV Smart precisa de uma antena digital</strong> <em>se você deseja assistir aos canais abertos (como Globo, SBT, Record e Band) de forma gratuita. Embora sejam conectadas à internet, as Smart TVs</em> <strong>não possuem receptor ou antena interna</strong> <em>para captar o sinal digital terrestre (DTV).</em></p>
-        <p><em>Todos os dias pelo menos um cliente me pergunta sobre isso durante a visita técnica. Meu nome é Milton,</em> <strong>sou técnico instalador de TV</strong> <em>em Santos com mais de 20 anos de experiência, e neste guia prático explico o que você realmente precisa para equipar sua televisão.</em></p>
+        <p><em>Todos os dias pelo menos um cliente me pergunta sobre isso durante a visita técnica. Meu nome é Milton Santos,</em> <strong>sou técnico instalador de TV</strong> <em>em Santos com mais de 20 anos de experiência, e neste guia prático explico o que você realmente precisa para equipar sua televisão.</em></p>
         <figure>
-          <img src="../assets/img/antena-digital-intelbras.jpg" alt="foto: antena amplificada Intelbras">
+          <img src="../assets/img/intelbras-ai-3101.jpg" alt="foto: antena amplificada Intelbras">
           <figcaption>foto: antena digital Intelbras</figcaption>
         </figure>
       </header>
@@ -148,11 +279,6 @@
 
       <section>
         <h2>Comparativo de Antenas HDTV Internas</h2>
-        <div>
-          <iframe src="https://www.gstatic.com/atari/embeds/bbbac824948cd11ec13ee1bf92d30354/intermediate-frame-minified.html?jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.pt_BR.DwzKOgr-J1g.O%2Fd%3D1%2Frs%3DAHpOoo9z4rWPbKzVetcLdxo0mDiQHAcP9Q%2Fm%3D__features__&r=207601102"></iframe>
-          <iframe src="https://1902071744-atari-embeds.googleusercontent.com/embeds/928209f300890cc864ba5f6dbbfbf517/inner-frame-minified.html?jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.pt_BR.DwzKOgr-J1g.O%2Fd%3D1%2Frs%3DAHpOoo9z4rWPbKzVetcLdxo0mDiQHAcP9Q%2Fm%3D__features__"></iframe>
-          <iframe src="about:blank"></iframe>
-        </div>
         <div class="table-wrap" role="region" aria-label="Tabela comparativa de antenas digitais" tabindex="0"><table class="content-table">
           <thead>
             <tr>
@@ -216,7 +342,7 @@
         <h2>Como sintonizar os canais digitais na sua Smart TV após instalar a antena</h2>
         <p><em>Depois de plugar a antena digital na entrada coaxial (Ant In ou Air/Cable) da sua TV, o próximo passo fundamental para começar a assistir aos canais abertos é realizar a</em> <strong>varredura automática</strong><em>. Como a TV vem de fábrica sem os canais memorizados, é preciso indicar ao sistema que uma nova antena foi acoplada.</em></p>
         <figure>
-          <img src="../assets/img/tv-smart-instalada-na-parede.jpg" alt="foto: TV Samsung instala da parede">
+          <img src="../assets/img/tv-smart-instalada-na-parede.jpg" alt="foto: TV Samsung instalada na parede">
           <figcaption>TV Smart instalada na parede</figcaption>
         </figure>
         <p><em>Passo a passo para fazer a busca automática de canais</em></p>
@@ -235,7 +361,7 @@
         <p><em>Escolher entre uma antena interna (como os modelos</em> <strong>Intelbras AI 3101</strong> <em>ou</em> <strong>Aquário DTV-2600</strong> <em>citados anteriormente) e uma antena externa depende diretamente da distância da sua casa em relação às torres de transmissão das emissoras e dos obstáculos físicos ao redor.</em></p>
         <p><em>Enquanto as antenas internas ganham pontos pela praticidade e facilidade de instalação na sala, as externas oferecem uma captação de sinal muito mais robusta.</em></p>
         <figure>
-          <img src="../assets/img/antena-digital-ultrafina-aquario.jpg" alt="foto: antena digital ultrafina Aquário">
+          <img src="../assets/img/aquario-slim-dtv-250.jpg.jpg" alt="foto: antena digital ultrafina Aquário">
           <figcaption>Antena digital ultrafina Aquário</figcaption>
         </figure>
         <p><em>Na minha rotina de instalações aqui em Santos, costumo alertar os clientes que a antena interna pode não funcionar satisfatoriamente nas seguintes situações:</em></p>
@@ -284,15 +410,17 @@
       <aside>
         <p><em>🔗</em> <strong>Leia Também:</strong></p>
         <ul>
-          <li><a href="https://www.instaladortv.com/antena-digital/melhor-antena-interna-para-smartv">Melhor Antena para TV Smart | Marcas Mais Recomendadas</a></li>
-          <li><a href="https://www.instaladortv.com/antena-digital/como-instalar-antena-digital">Como Instalar uma Antena Digital Passo a Passo</a></li>
+          <li><a href="melhor-antena-interna-para-smartv.html">Melhor Antena para TV Smart | Marcas Mais Recomendadas</a></li>
+          <li><a href="como-instalar-antena-digital.html">Como Instalar uma Antena Digital Passo a Passo</a></li>
+          <li><a href="como-ter-tv-3-0-dtv-plus.html">Conversor DTV+ (TV 3.0): O Guia Definitivo e Onde Comprar</a></li>
+          <li><a href="tv-sem-sinal.html">TV Sem Sinal - Veja como resolver de forma simples</a></li>
         </ul>
       </aside>
 
       <section>
         <p><em>Sobre o autor</em></p>
         <img src="../assets/img/instalador-tv-em-santos.jpg" alt="O especialista em instalação de TV">
-        <p><a href="https://www.instaladortv.com/institucional/quem-somos">Milton</a> <em>é</em> <strong>técnico especializado</strong> <em>em instalação de suportes de TV, áudio e vídeo com</em> <strong>mais de 20 anos de experiência</strong> <em>em Santos-SP.</em></p>
+        <p><a href="https://www.instaladortv.com/institucional/quem-somos">Milton Santos</a> <em>é</em> <strong>técnico especializado</strong> <em>em instalação de suportes de TV, áudio e vídeo com</em> <strong>mais de 20 anos de experiência</strong> <em>em Santos-SP.</em></p>
         <p><em>Sua expertise abrange a</em> <strong>fixação segura de suportes articulados, fixos e inclináveis</strong> <em>em superfícies como alvenaria, drywall (gesso) e painéis de madeira, além da organização discreta de cabos e configuração de Smart TVs e soundbars.</em></p>
         <p><em>Os serviços seguem rigorosamente a norma técnica brasileira</em> <strong>ABNT NBR 5410</strong> <strong>e NBR 15604</strong> <em>para garantir máxima segurança eletrotécnica e durabilidade nas instalações residenciais da região.</em></p>
       </section>

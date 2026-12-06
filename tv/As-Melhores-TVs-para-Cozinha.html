@@ -7,16 +7,111 @@
 <link rel="canonical" href="https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha">
 <meta property="og:type" content="article"><meta property="og:title" content="TV para Cozinha | Veja as Melhores e no Tamanho Certo!"><meta property="og:description" content="Conheça modelos de TV para cozinha, compare opções de 32 e 43 polegadas e veja dicas de tamanho, altura e cuidados com calor e gordura."><meta property="og:url" content="https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha#webpage","url":"https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha","name":"TV para Cozinha | Veja as Melhores e no Tamanho Certo!","description":"Conheça modelos de TV para cozinha, compare opções de 32 e 43 polegadas e veja dicas de tamanho, altura e cuidados com calor e gordura.","inLanguage":"pt-BR"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha#webpage","url":"https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha","name":"TV para Cozinha | Veja as Melhores e no Tamanho Certo!","description":"Conheça modelos de TV para cozinha, compare opções de 32 e 43 polegadas e veja dicas de tamanho, altura e cuidados com calor e gordura.","inLanguage":"pt-BR"},{"@type":"Article","@id":"https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha#article","url":"https://www.instaladortv.com/tv/As-Melhores-TVs-para-Cozinha","headline":"TV para Cozinha | Veja as Melhores e no Tamanho Certo!","description":"Conheça modelos de TV para cozinha, compare opções de 32 e 43 polegadas e veja dicas de tamanho, altura e cuidados com calor e gordura.","inLanguage":"pt-BR","author":{"@type":"Person","name":"Milton Santos"},"datePublished":"2025-12-29"}]}</script>
 </head>
 <body class="page-blog">
-<header><nav aria-label="Navegação"><a href="#conteudo-principal">Pular para o conteúdo principal</a><a href="#navegacao">Pular para a navegação</a><div id="navegacao"><a href="../index.html">Instalador de TV em Santos</a></div></nav></header>
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+<a class="skip-link" href="#navegacao">Pular para a navegação</a>
+  <header class="site-header" id="navegacao">
+    <div class="header-inner">
+      <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
 <main id="conteudo-principal"><article>
-<header><h1>Descubra as Melhores TVs para Cozinha que Vão Transformar Seu Dia a Dia</h1><p><strong>Atualizado em:</strong> <time datetime="2025-12-29">29 de dezembro de 2025</time> ◾ <strong>Por:</strong> Milton R.</p><p>Está pensando em ter uma TV na sua cozinha?</p><p>Você não imagina o quanto uma TV Smart compacta pode deixar o ambiente mais prático e moderno!</p><p>Seja para acompanhar receitas no YouTube, maratonar séries enquanto cozinha ou simplesmente dar um toque tech ao espaço, uma boa TV faz toda a diferença.</p><p>Selecionamos as melhores TVs para cozinha em 2025, com modelos que combinam design compacto, ótima qualidade de imagem e funcionalidades inteligentes.</p><p>E o melhor: todas com ofertas exclusivas para você comprar agora!</p></header>
+<header><h1>Descubra as Melhores TVs para Cozinha que Vão Transformar Seu Dia a Dia</h1><p><strong>Atualizado em:</strong> <time datetime="2025-12-29">29 de dezembro de 2025</time> ◾ <strong>Por:</strong> Milton Santos</p><p>Está pensando em ter uma TV na sua cozinha?</p><p>Você não imagina o quanto uma TV Smart compacta pode deixar o ambiente mais prático e moderno!</p><p>Seja para acompanhar receitas no YouTube, maratonar séries enquanto cozinha ou simplesmente dar um toque tech ao espaço, uma boa TV faz toda a diferença.</p><p>Selecionamos as melhores TVs para cozinha em 2025, com modelos que combinam design compacto, ótima qualidade de imagem e funcionalidades inteligentes.</p><p>E o melhor: todas com ofertas exclusivas para você comprar agora!</p></header>
 <section><h2>Onde Comprar TV Smart para Cozinha com Melhor Preço?</h2>
 <div class="product-card"><h3>TV Samsung Led 32 polegadas</h3><a href="https://mercadolivre.com/sec/2VeLwss"><img src="../assets/img/tv-samsung-led-32-cozinha.jpg" alt="Smart TV Samsung de 32 polegadas"></a><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2VeLwss">COMPRAR NO MERCADO LIVRE</a></p><p>A TV Samsung LED 32 polegadas é perfeita para quem busca uma experiência completa com acesso direto a apps como Netflix, Globoplay e Disney+.</p><p>Com resolução HD, tecnologia HDR e sistema operacional Tizen, você tem cores vibrantes e navegação fluida.</p><p>Detalhes importantes sobre este produto:</p><ul><li>Tecnologia HDR para melhor qualidade de imagem.</li><li>Sistema operacional Tizen.</li><li>Dimensões: 73,7.4mm de largura, 150.5mm de altura, 465.4mm de profundidade.</li></ul><p><a href="https://mercadolivre.com/sec/2VeLwss">👉 Compre agora com oferta exclusiva no Mercado Livre</a></p></div>
 <div class="product-card"><h3>Smart Tv LG 32 polegadas</h3><a href="https://mercadolivre.com/sec/1vF32LN"><img src="../assets/img/tv-lg-32-cozinha.jpg" alt="Smart TV LG de 32 polegadas"></a><p><a class="product-buy-button" href="https://mercadolivre.com/sec/1vF32LN">COMPRAR NO MERCADO LIVRE</a></p><p>Com resolução HD e um design leve, essa TV LG 32 polegadas se encaixa com facilidade em qualquer cantinho da cozinha.</p><p>Destaque para a eficiência energética e fácil integração com dispositivos inteligentes.</p><p>Detalhes importantes sobre este produto:</p><ul><li>Tecnologia HDR (High Dynamic Range).</li><li>Conecta-se facilmente a dispositivos inteligentes.</li><li>Dimensões: 72cm de largura, 43cm de altura e 6cm de profundidade.</li></ul><p><a href="https://mercadolivre.com/sec/1vF32LN">👉 Compre agora com oferta exclusiva no Mercado Livre</a></p></div>
-<div class="product-card"><h3>Tv Samsung The Frame 32 polegadas</h3><a href="https://mercadolivre.com/sec/2uDNxmn"><img src="../assets/img/tv-samsung-the-frame-32-cozinha.jpg" alt="Samsung The Frame de 32 polegadas exibindo uma obra de arte"></a><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2uDNxmn">COMPRAR NO MERCADO LIVRE</a></p><p>Quer um visual elegante e minimalista? A Samsung The Frame 32&quot; simula uma obra de arte na parede quando não está em uso.</p><p>Com tecnologia QLED, som imersivo e espessura fina, ela une estilo e funcionalidade.</p><p>Detalhes importantes sobre este produto:</p><ul><li>Tecnologia QLED com imagem de alta qualidade.</li><li>Modo de som: Dolby Digital, Som em movimento, Som adaptativo, Sincronia sonora.</li><li>Dimensões: 96,5 cm de largura, 55.8 cm de altura, 24.9cm de profundidade.</li></ul><p><a href="https://mercadolivre.com/sec/2uDNxmn">👉 Compre agora com oferta exclusiva no Mercado Livre</a></p></div>
+<div class="product-card"><h3>Tv Samsung The Frame 32 polegadas</h3><a href="https://mercadolivre.com/sec/2uDNxmn"><img src="../assets/img/tv-samsung-the-frame-43-art.jpg" alt="Samsung The Frame exibindo uma obra de arte"></a><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2uDNxmn">COMPRAR NO MERCADO LIVRE</a></p><p>Quer um visual elegante e minimalista? A Samsung The Frame 32&quot; simula uma obra de arte na parede quando não está em uso.</p><p>Com tecnologia QLED, som imersivo e espessura fina, ela une estilo e funcionalidade.</p><p>Detalhes importantes sobre este produto:</p><ul><li>Tecnologia QLED com imagem de alta qualidade.</li><li>Modo de som: Dolby Digital, Som em movimento, Som adaptativo, Sincronia sonora.</li><li>Dimensões: 96,5 cm de largura, 55.8 cm de altura, 24.9cm de profundidade.</li></ul><p><a href="https://mercadolivre.com/sec/2uDNxmn">👉 Compre agora com oferta exclusiva no Mercado Livre</a></p></div>
 <div class="product-card"><h3>Smart Tv LG 43 polegadas</h3><a href="https://mercadolivre.com/sec/1y7ahog"><img src="../assets/img/tv-lg-43-cozinha.jpg" alt="Smart TV LG de 43 polegadas"></a><p><a class="product-buy-button" href="https://mercadolivre.com/sec/1y7ahog">COMPRAR NO MERCADO LIVRE</a></p><p>A TV LG 43&quot; Full HD é a escolha ideal para quem busca qualidade de imagem, som imersivo e conectividade inteligente.</p><p>Design compacto, leve e eficiência energética com consumo em stand by abaixo de 0,5W.</p><p>Detalhes importantes sobre este produto:</p><ul><li>Tecnologia HDR (High Dynamic Range).</li><li>Conecta-se facilmente a dispositivos inteligentes.</li><li>Dimensões: 0.73cm de largura, 0.43cm de altura e 0.06cm de profundidade.</li></ul><p><a href="https://mercadolivre.com/sec/1y7ahog">👉 Compre agora com oferta exclusiva no Mercado Livre</a></p></div>
 <div class="product-card"><h3>TV Samsung Led 43 polegadas</h3><a href="https://mercadolivre.com/sec/2Mc9QR4"><img src="../assets/img/tv-samsung-led-43-cozinha.jpg" alt="Smart TV Samsung LED de 43 polegadas"></a><p><a class="product-buy-button" href="https://mercadolivre.com/sec/2Mc9QR4">COMPRAR NO MERCADO LIVRE</a></p><p>A Smart TV Samsung 43' polegadas é ideal para quem busca qualidade e lazer.</p><p>A tela com resolução HD apresenta imagens com grande detalhe e alta definição, dando vida com brilho e cores mais reais.</p><p>Detalhes importantes sobre este produto:</p><ul><li>Sua resolução é Full HD.</li><li>Sistema operacional Tizen.</li><li>Dimensões: 979.9mm de largura, 571.9mm de alto, 77.3mm de profundidade.</li></ul><p><a href="https://mercadolivre.com/sec/2Mc9QR4">👉 Compre agora com oferta exclusiva no Mercado Livre</a></p></div>
 <div class="product-card"><h3>Tv Samsung The Frame 43 polegadas</h3><a href="https://mercadolivre.com/sec/1HBipXp"><img src="../assets/img/tv-samsung-the-frame-43-cozinha.jpg" alt="Samsung The Frame de 43 polegadas em modo de arte"></a><p><a class="product-buy-button" href="https://mercadolivre.com/sec/1HBipXp">COMPRAR NO MERCADO LIVRE</a></p><p>A Samsung The Frame imita um quadro com uma obra de arte quando você não está assistindo TV.</p><p>Ideal para cozinha pois sua tela Matte antirreflexo permite ver com clareza e sem reflexos.</p><p>Detalhes importantes sobre este produto:</p><ul><li>Tecnologia QLED com imagem de alta qualidade.</li><li>Modo de som: Dolby Digital, Som em movimento, Som adaptativo, Sincronia sonora.</li><li>Dimensões: 0.73cm de largura, 0.43cm de altura e 0.06cm de profundidade.</li></ul><p><a href="https://mercadolivre.com/sec/2uDNxmn">👉 Compre agora com oferta exclusiva no Mercado Livre</a></p></div>
@@ -24,10 +119,10 @@
 </section>
 <section><h2>Qual o Tamanho Ideal para TV da Cozinha?</h2><p>Uma TV de 32 polegadas é um ótimo ponto de partida para a maioria das cozinhas, mas pode ser até 43 polegadas para cozinhas maiores, dependendo da distância do ponto de visualização; o segredo é medir o espaço e garantir uma boa visibilidade sem sobrecarregar o ambiente.</p><p>Distância de Visualização da TV:</p><ul><li>Até 1,2 metros: TVs de 24 a 26 polegadas são ideais para espaços compactos, como em cima de bancadas ou nichos pequenos.</li><li>Entre 1,2 e 1,5 metros: O tamanho de 32 polegadas é o mais recomendado para garantir conforto visual a essa distância.</li><li>Acima de 1,8 metros: Se você tem uma cozinha gourmet ou integrada com mesa de jantar, modelos de 43 polegadas vão atender melhor.</li></ul><p>Se você ainda está em dúvida, uma sugestão que dou é usar fita crepe para marcar o tamanho da TV na parede, isso vai te ajudar a ter uma ideia real do espaço que ela ocupará.</p></section>
 <section><h2>Qual a Altura Ideal para a TV da cozinha?</h2><p>Diferente da sala, na cozinha a TV costuma ser instalada em uma posição mais alta (cerca de 1,60m do chão) para que possa ser vista enquanto você está em pé cozinhando.</p><p>A melhor maneira de garantir o conforto é medir a altura dos seus olhos (ou da pessoa que mais usa a cozinha) do chão até o centro da TV e instalar a TV nessa altura.</p><p>Um <a href="https://www.instaladortv.com/melhores-suportes-de-tv/tipo-de-suporte/suporte-tv-articulado">suporte articulado</a> pode ser muito útil, permitindo ajustar o ângulo e a inclinação da TV para a melhor visualização de diferentes pontos da cozinha (como da bancada, da pia ou da mesa de jantar), prevenindo o desconforto visual.</p></section>
-<section><h2>Fique Atento aos Detalhes!</h2><ul><li><strong>Calor e Vapor:</strong> Evite instalar a TV diretamente acima do fogão ou pia para protegê-la de calor excessivo, vapor, respingos de água e gordura, o que poderia danificar o aparelho.</li><li><strong>Gordura:</strong> A limpeza da TV da cozinha será mais frequente. Por isso use apenas panos de microfibra levemente umedecidos com <a href="https://www.instaladortv.com/limpeza-da-tv/produto-para-limpar-tela">sprays específicos para telas</a>. Evite produtos multiuso químicos que podem remover a camada antirreflexo.</li><li><strong>Tecnologia de Tela:</strong> Cozinhas costumam ser ambientes muito iluminados. Modelos com tecnologia QLED são adequados por oferecerem maior brilho e melhor visibilidade em locais com muita luz natural ou lâmpadas fortes.</li></ul></section>
+<section><h2>Fique Atento aos Detalhes!</h2><ul><li><strong>Calor e Vapor:</strong> Evite instalar a TV diretamente acima do fogão ou pia para protegê-la de calor excessivo, vapor, respingos de água e gordura, o que poderia danificar o aparelho.</li><li><strong>Gordura:</strong> A limpeza da TV da cozinha será mais frequente. Por isso use apenas panos de microfibra levemente umedecidos com <a href="https://www.instaladortv.com/limpeza-da-tv/limpar-tela-de-tv">sprays específicos para telas</a>. Evite produtos multiuso químicos que podem remover a camada antirreflexo.</li><li><strong>Tecnologia de Tela:</strong> Cozinhas costumam ser ambientes muito iluminados. Modelos com tecnologia QLED são adequados por oferecerem maior brilho e melhor visibilidade em locais com muita luz natural ou lâmpadas fortes.</li></ul></section>
 <section><h2>Qual a Melhor TV para Cozinha?</h2><p>Se quer algo sofisticado, que contribua para a decoração da cozinha, vá de Samsung The Frame. Sua aparência semelhante a um quadro vai dar um charme especial ao ambiente.</p><p>Se você não quer gastar muito, opte por um modelo custo-benefício, como a TV Semp 32&quot; ou a TV LG Smart 32&quot;. Elas são excelentes escolhas e vão atingir suas expectativas.</p><p>Confira as recomendações acima e transforme sua cozinha hoje mesmo com uma TV que combina com o seu estilo de vida!</p></section>
-<section><p>Leia Também:</p><ul><li><a href="https://www.instaladortv.com/tv/instalar-samsung-the-frame">Como Instalar a Samsung The Frame de Forma Fácil e Rápida</a></li><li><a href="https://www.instaladortv.com/tv/led-ou-qled-qual-a-melhor">LED ou QLED: Entenda as Diferenças e Faça a Escolha Certa!</a></li></ul></section>
-<section class="author-section"><div class="author-card"><div class="author-card-content"><img class="author-photo" src="../assets/img/instalador-tv-em-santos.jpg" alt="Milton R., especialista em instalação de TV"><div class="author-bio"><h2>Sobre o autor</h2><p>Milton R. é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 25 anos de experiência no atendimento a residências da região.</p><p>Formado pela Escola Técnica Treinasse, especializou-se em sistemas elétricos residenciais com foco em soluções sob medida, seguras e alinhadas às normas técnicas.</p><p>Além da atuação em campo, Milton compartilha seu conhecimento como colaborador técnico e produtor de conteúdo no site <a href="https://www.eletricistasantos.com/">Eletricista em Santos</a>, onde publica análises detalhadas, recomendações técnicas e orientações valiosas para ajudar o leitor a tomar decisões bem-informadas.</p></div></div></div></section>
+<section><p>Leia Também:</p><ul><li><a href="configurar-tv-samsung.html">Como Configurar a TV Samsung? Solução Rápida e Fácil</a></li><li><a href="instalar-samsung-the-frame.html">Como Instalar a Samsung The Frame de Forma Fácil e Rápida</a></li><li><a href="led-ou-qled-qual-a-melhor.html">LED ou QLED: Entenda as Diferenças e Faça a Escolha Certa!</a></li><li><a href="tv-aiwa.html">TV Aiwa é Boa? Análise Sincera com Prós e Contras</a></li><li><a href="tv-britania-e-boa-o-que-esperar-da-marca.html">TV Britânia é boa? Veja a avaliação completa da marca</a></li><li><a href="tv-hisense.html">TV Hisense é boa? Descubra antes de comprar!</a></li><li><a href="tv-hq.html">TV HQ é boa? Avaliação completa da marca</a></li><li><a href="tv-tcl-é-boa-veja-o-que-esperar-da-marca.html">TV TCL é boa? Veja o que esperar da marca</a></li><li><a href="tv-toshiba-e-boa.html">TV Toshiba é boa? Descubra antes de comprar!</a></li></ul></section>
+<section class="author-section"><div class="author-card"><div class="author-card-content"><img class="author-photo" src="../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos"><div class="author-bio"><h2>Sobre o autor</h2><p>Milton Santos é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 20 anos de experiência no atendimento a residências da região.</p><p>Formado pela Escola Técnica Treinasse, especializou-se em sistemas elétricos residenciais com foco em soluções sob medida, seguras e alinhadas às normas técnicas.</p><p>Além da atuação em campo, Milton Santos compartilha seu conhecimento como colaborador técnico e produtor de conteúdo no site <a href="https://www.eletricistasantos.com/">Eletricista em Santos</a>, onde publica análises detalhadas, recomendações técnicas e orientações valiosas para ajudar o leitor a tomar decisões bem-informadas.</p></div></div></div></section>
 </article></main>
 <footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><p class="footer-heading">INSTALADOR DE TV EM SANTOS — MILTON SANTOS</p><p>Técnico especializado em instalação e configuração de TVs. Atendimento em Santos - SP, de segunda a sábado, das 08:00 às 17:00.</p></div><nav aria-label="Menu do rodapé" class="footer-nav"><p class="footer-heading">MENU</p><ul><li><a href="../institucional/quem-somos.html">Quem Somos</a></li><li><a href="../institucional/transparencia.html">Transparência</a></li><li><a href="../institucional/politica-privacidade.html">Política de Privacidade</a></li><li><a href="../institucional/termos.html">Termos de Uso</a></li></ul></nav><div class="footer-social"><p class="footer-heading">ATENDIMENTO</p><div class="social-links"><a href="https://api.whatsapp.com/send?phone=5513991171478">WhatsApp (13) 99117-1478</a></div></div></div><p class="footer-copy">© 2026 InstaladorTV.com - Referência em tecnologia e instalação.</p></footer>
 </body></html>
