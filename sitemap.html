@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa do site | Instalador de TV em Santos</title>
+  <meta name="description" content="Mapa do site Instalador de TV em Santos: todas as páginas de guias, análises e serviços de instalação de TV, suportes, TV Box, antenas, cabos HDMI, limpeza e áudio.">
+  <link rel="canonical" href="https://www.instaladortv.com/sitemap.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mapa do site | Instalador de TV em Santos">
+  <meta property="og:description" content="Mapa do site Instalador de TV em Santos: todas as páginas de guias, análises e serviços de instalação de TV, suportes, TV Box, antenas, cabos HDMI, limpeza e áudio.">
+  <meta property="og:url" content="https://www.instaladortv.com/sitemap.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.instaladortv.com/sitemap.html#webpage", "url": "https://www.instaladortv.com/sitemap.html", "name": "Mapa do site | Instalador de TV em Santos", "description": "Mapa do site Instalador de TV em Santos: todas as páginas de guias, análises e serviços de instalação de TV, suportes, TV Box, antenas, cabos HDMI, limpeza e áudio.", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "@id": "https://www.instaladortv.com/#website", "url": "https://www.instaladortv.com/", "name": "Instalador de TV em Santos", "inLanguage": "pt-BR"}}</script>
+</head>
+<body class="page-blog">
+  <a href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <a href="#main-nav">Pular para a navegação</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="indexblog.html">Blog</a></li>
+            <li><a href="institucional/contatos.html">Contatos</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerRight = document.getElementById('header-right');
+    const submenuToggle = document.querySelector('.submenu-toggle');
+    const submenu = document.getElementById('submenu-servicos');
+
+    if (menuToggle && headerRight && submenuToggle && submenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+        headerRight.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenuToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
+        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        submenu.classList.toggle('is-open', !isExpanded);
+      });
+
+      submenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          headerRight.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+        }
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.has-submenu')) {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+        }
+        if (!event.target.closest('.site-header')) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          submenuToggle.setAttribute('aria-expanded', 'false');
+          submenu.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          headerRight.classList.remove('is-open');
+          menuToggle.focus();
+        }
+      });
+    }
+  </script>
+
+  <main id="conteudo-principal">
+    <article>
+      <h1 id="sitemap-title">Mapa do site</h1>
+      <p>Todas as páginas do site Instalador de TV em Santos, organizadas por assunto. São 61 páginas no total.</p>
+    <section aria-labelledby="sec-Página inicial">
+      <h2 id="sec-Página inicial">Página inicial</h2>
+      <ul>
+        <li><a href="index.html">Instalador de TV em Santos</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Antena digital">
+      <h2 id="sec-Antena digital">Antena digital</h2>
+      <ul>
+        <li><a href="antena-digital/como-instalar-antena-digital.html">Como Instalar uma Antena Digital?</a></li>
+        <li><a href="antena-digital/como-ter-tv-3-0-dtv-plus.html">Conversor DTV+ (TV 3.0): Tudo o que Você Precisa Saber Antes de Comprar</a></li>
+        <li><a href="antena-digital/melhor-antena-interna-para-smartv.html">Melhor Antena Digital Interna: Top 5 Modelos Testados</a></li>
+        <li><a href="antena-digital/tv-sem-sinal.html">TV sem sinal? Descubra o que pode estar acontecendo e como resolver</a></li>
+        <li><a href="antena-digital/tv-smart-precisa-antena.html">Antena Digital para TV Smart | TV Smart Precisa de Antena?</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Cabos HDMI">
+      <h2 id="sec-Cabos HDMI">Cabos HDMI</h2>
+      <ul>
+        <li><a href="cabos/cabo-hdmi-sem-sinal.html">O que fazer quando cabo HDMI não dá sinal?</a></li>
+        <li><a href="cabos/como-conectar-cabo-hdmi-na-tv.html">Como conectar cabo HDMI na TV?</a></li>
+        <li><a href="cabos/melhor-cabo-hdmi.html">Qual o melhor cabo HDMI para TV 4K?</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Dispositivos">
+      <h2 id="sec-Dispositivos">Dispositivos</h2>
+      <ul>
+        <li><a href="dispositivos/melhor-projetor-4k.html">Melhor Projetor 4K: Os Top 5 com Melhor Custo-Benefício</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Especialidades">
+      <h2 id="sec-Especialidades">Especialidades</h2>
+      <ul>
+        <li><a href="especialidades/instalar-configurar.html">Configuração de Smart TV em Santos: Atendimento em Domicílio</a></li>
+        <li><a href="especialidades/instalar-suporte.html">Quanto Custa Instalar uma TV?</a></li>
+        <li><a href="especialidades/instalar-suporte-tv.html">Instalação de Suporte de TV em Santos</a></li>
+        <li><a href="especialidades/servico-instalar-tv.html">Instalador de TV em Santos: Instalação na Parede e Painel no Mesmo Dia</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Filtro de linha">
+      <h2 id="sec-Filtro de linha">Filtro de linha</h2>
+      <ul>
+        <li><a href="filtro-de-linha/marca-de-tv-que-mais-da-defeito.html">Marca de TV Que Mais Dá Defeito | A Verdade que Ninguém Conta!</a></li>
+        <li><a href="filtro-de-linha/os-melhores-filtros-de-linha-para-tv.html">O Melhor Filtro de Linha para TV | Marcas Mais Recomendadas</a></li>
+        <li><a href="filtro-de-linha/Por-que-as-TVs-duram-pouco.html">Por que as TVs Estão Durando Tão Pouco?</a></li>
+        <li><a href="filtro-de-linha/tv-samsung-desligando.html">TV Samsung desligando sozinha? Guia prático de solução</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Institucional">
+      <h2 id="sec-Institucional">Institucional</h2>
+      <ul>
+        <li><a href="institucional/politica-privacidade.html">Política de Privacidade</a></li>
+        <li><a href="institucional/quem-somos.html">Quem Somos</a></li>
+        <li><a href="institucional/termos.html">Termos de Uso</a></li>
+        <li><a href="institucional/transparencia.html">Política de Transparência</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Limpeza da TV">
+      <h2 id="sec-Limpeza da TV">Limpeza da TV</h2>
+      <ul>
+        <li><a href="limpeza-da-tv/como-limpar-a-tela-da-tv-oled.html">Como Limpar a Tela da TV OLED do Jeito Certo (E o Que Nunca Usar!)</a></li>
+        <li><a href="limpeza-da-tv/limpar-tela-de-tv.html">Como Limpar a Tela de TV: Remova Manchas e Riscos</a></li>
+        <li><a href="limpeza-da-tv/limpar-tv-samsung-the-frame.html">Como limpar a tela da TV Samsung The Frame?</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Melhores suportes de TV — por tamanho de TV">
+      <h2 id="sec-Melhores suportes de TV — por tamanho de TV">Melhores suportes de TV — por tamanho de TV</h2>
+      <ul>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/altura-tv-75-polegadas.html">Descubra Altura Ideal para Instalar Sua TV de 75&quot; na Parede (Sem Medo de Errar)</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/altura-tv-85-polegadas.html">Descubra Agora a Altura Ideal para Instalar Sua TV de 85” na Parede</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-43-polegadas.html">Suporte TV 43 polegadas: Qual o melhor?</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-50-polegadas.html">Suporte TV 50 polegadas: Qual o melhor?</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-55-polegadas.html">Suporte TV 55 polegadas: Qual o melhor?</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-60-polegadas.html">Suporte TV 60 polegadas | Top 5 Mais Resistente</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-65-polegadas.html">Qual o Melhor Suporte para TV de 65 polegadas? Veja os Mais Resistentes</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-70-polegadas.html">Suporte Para TV 70 polegadas: Qual o melhor?</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-75-polegadas.html">Suporte TV para 75 Polegadas? Veja o Mais Resistente</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-85-polegadas.html">Suporte TV 85 polegadas | Top 5 Mais Resistentes</a></li>
+        <li><a href="melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-86-polegadas.html">Suporte para TV de 86 Polegadas: Como Escolher o Modelo Ideal com Segurança</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Melhores suportes de TV — por tipo de superfície">
+      <h2 id="sec-Melhores suportes de TV — por tipo de superfície">Melhores suportes de TV — por tipo de superfície</h2>
+      <ul>
+        <li><a href="melhores-suportes-de-tv/tipo-de-superficie/instalar-tv-em-parede-drywall.html">Pode Instalar TV em Drywall? Descubra Agora o Que Funciona (E o Que Evitar!)</a></li>
+        <li><a href="melhores-suportes-de-tv/tipo-de-superficie/suporte-de-tv-para-drywall.html">Procurando suporte de tv para drywall?</a></li>
+        <li><a href="melhores-suportes-de-tv/tipo-de-superficie/suporte-de-tv-para-painel-de-madeira.html">Os Melhores Suportes de TV para Painel de Madeira</a></li>
+        <li><a href="melhores-suportes-de-tv/tipo-de-superficie/tv-em-painel-de-madeira.html">Como Instalar Suporte de TV em Painel de Madeira?</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Melhores suportes de TV — por tipo de suporte">
+      <h2 id="sec-Melhores suportes de TV — por tipo de suporte">Melhores suportes de TV — por tipo de suporte</h2>
+      <ul>
+        <li><a href="melhores-suportes-de-tv/tipo-de-suporte/pedestal-para-tv.html">Pedestal para TV | Melhores Suporte para TV</a></li>
+        <li><a href="melhores-suportes-de-tv/tipo-de-suporte/suporte-base-tv.html">Pés para TV | Melhores Suporte Base para TV</a></li>
+        <li><a href="melhores-suportes-de-tv/tipo-de-suporte/suporte-tv-articulado.html">Suporte de TV Articulado: Os Melhores e Mais Resistentes</a></li>
+        <li><a href="melhores-suportes-de-tv/tipo-de-suporte/suporte-tv-teto.html">Suporte de TV para Teto: Conheça os Mais Resistentes</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-Soundbar">
+      <h2 id="sec-Soundbar">Soundbar</h2>
+      <ul>
+        <li><a href="soundbar/onde-instalar-soundbar.html">Onde Instalar o Soundbar? 5 Dicas para Ter um Som Espetacular</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-TV">
+      <h2 id="sec-TV">TV</h2>
+      <ul>
+        <li><a href="tv/As-Melhores-TVs-para-Cozinha.html">Descubra as Melhores TVs para Cozinha que Vão Transformar Seu Dia a Dia</a></li>
+        <li><a href="tv/configurar-tv-samsung.html">Como Configurar a TV Samsung? Solução Rápida e Fácil</a></li>
+        <li><a href="tv/instalar-samsung-the-frame.html">Como Instalar TV Samsung The Frame?</a></li>
+        <li><a href="tv/led-ou-qled-qual-a-melhor.html">LED ou QLED: Entenda as Diferenças e Faça a Escolha Certa!</a></li>
+        <li><a href="tv/tv-aiwa.html">TV Aiwa é Boa? Veja o que dizem os consumidores</a></li>
+        <li><a href="tv/tv-britania-e-boa-o-que-esperar-da-marca.html">TV Britânia é Boa? Veja o que esperar da marca</a></li>
+        <li><a href="tv/tv-hisense.html">TV Hisense é Boa? Veja Tudo Que Você Precisa Saber Antes de Comprar</a></li>
+        <li><a href="tv/tv-hq.html">TV HQ é Boa? Veja a Resposta Que Vai Mudar Sua Escolha de Compra!</a></li>
+        <li><a href="tv/tv-tcl-é-boa-veja-o-que-esperar-da-marca.html">TV TCL é boa? Descubra se vale a pena apostar na marca</a></li>
+        <li><a href="tv/tv-toshiba-e-boa.html">TV Toshiba é boa? Entenda se compensa comprar</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-TV Box">
+      <h2 id="sec-TV Box">TV Box</h2>
+      <ul>
+        <li><a href="tv-box/assistir-netflix-tv-antiga.html">Como Assistir Netflix na TV Antiga?</a></li>
+        <li><a href="tv-box/como-instalar-tv-box.html">Como instalar TV Box? Veja o passo a passo</a></li>
+        <li><a href="tv-box/melhor-tv-box.html">Qual é a melhor TV Box de 2026? Veja os modelos recomendados</a></li>
+        <li><a href="tv-box/tv-box-4k.html">A Verdade Que Ninguém Conta: Qual é a Melhor TV Box Homologado pela Anatel?</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="sec-extras">
+      <h2 id="sec-extras">Outras páginas (fora do stmap)</h2>
+      <p>Estas páginas existem no site, mas não fazem parte da lista do stmap.</p>
+      <ul>
+        <li><a href="indexblog.html">Informação clara para escolher, instalar e cuidar da sua TV</a></li>
+        <li><a href="institucional/contatos.html">Vamos instalar sua TV hoje?</a></li>
+      </ul>
+    </section>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><p class="footer-heading">INSTALADOR DE TV EM SANTOS — MILTON SANTOS</p><p>Técnico especializado na instalação de suportes de TV em paredes e painéis. Configuração completa de Smart TVs.</p><p>Atendemos em Santos<br>Segunda a Sábado: 08:00 às 17:00</p></div><nav aria-label="Menu do rodapé" class="footer-nav"><p class="footer-heading">Links Rápidos</p><ul><li><a href="institucional/quem-somos.html">Quem Somos</a></li><li><a href="institucional/transparencia.html">Transparência</a></li><li><a href="institucional/politica-privacidade.html">Política de Privacidade</a></li><li><a href="institucional/termos.html">Termos de Uso</a></li></ul></nav><div class="footer-social"><p class="footer-heading">ATENDIMENTO</p><div class="social-links"><a href="https://api.whatsapp.com/send?phone=5513991171478">WhatsApp (13) 99117-1478</a></div></div></div><p class="footer-copy">© 2026 InstaladorTV.com - Referência em tecnologia e instalação.</p></footer>
+</body>
+</html>
