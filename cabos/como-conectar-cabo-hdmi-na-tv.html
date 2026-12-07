@@ -85,61 +85,7 @@
     </div>
   </header>
 
-  <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const headerRight = document.getElementById('header-right');
-    const submenuToggle = document.querySelector('.submenu-toggle');
-    const submenu = document.getElementById('submenu-servicos');
-
-    if (menuToggle && headerRight && submenuToggle && submenu) {
-      menuToggle.addEventListener('click', () => {
-        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
-        headerRight.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenuToggle.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
-        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        submenu.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenu.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          headerRight.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-        }
-      });
-
-      document.addEventListener('click', (event) => {
-        if (!event.target.closest('.has-submenu')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-        }
-        if (!event.target.closest('.site-header')) {
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-        }
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-          menuToggle.focus();
-        }
-      });
-    }
-  </script>
+  
 
   <main id="conteudo-principal">
     <article>
@@ -183,7 +129,7 @@
         <h2>Os Melhores Cabos HDMI para TV</h2>
 
         <h3>Cabo Hdmi 2.1 ELG Gold</h3>
-        <img src="../assets/img/cabo-hdmi-elg-gold.jpg" alt="Cabo HDMI 2.1 ELG Gold">
+        <picture><source srcset="../assets/img/cabo-hdmi-elg-gold.webp" type="image/webp"><img src="../assets/img/cabo-hdmi-elg-gold.jpg" alt="Cabo HDMI 2.1 ELG Gold" decoding="async" width="720" height="720"></picture>
         <a class="product-buy-button" href="https://mercadolivre.com/sec/2rUB6M2" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>Certificado para transmissão de áudio Dolby Atmos e vídeo em 4K/8K esse é o cabo ideal para quem deseja <strong>o máximo de qualidade</strong>.</p>
         <p>Motivos para comprar:</p>
@@ -195,7 +141,7 @@
         <p>👉 <a href="https://mercadolivre.com/sec/2rUB6M2" target="_blank" rel="noopener noreferrer">Compre agora com oferta exclusiva no Mercado Livre</a></p>
 
         <h3>Cabo HDMI 2.1 Encore</h3>
-        <img src="../assets/img/cabo-hdmi-encore.jpg" alt="Cabo HDMI 2.1 Encore">
+        <picture><source srcset="../assets/img/cabo-hdmi-encore.webp" type="image/webp"><img src="../assets/img/cabo-hdmi-encore.jpg" alt="Cabo HDMI 2.1 Encore" decoding="async" loading="lazy" width="720" height="720"></picture>
         <a class="product-buy-button" href="https://mercadolivre.com/sec/2iP42aE" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>Com <strong>Certificado Ultra High Speed</strong> esse cabo <strong>garante altíssima qualidade</strong> para um áudio e imagens com maior nitidez.</p>
         <p>Motivos para comprar:</p>
@@ -207,7 +153,7 @@
         <p>👉 <a href="https://mercadolivre.com/sec/2iP42aE" target="_blank" rel="noopener noreferrer">Compre agora com oferta exclusiva no Mercado Livre</a></p>
 
         <h3>Cabo HDMI 2.1 Ugreen</h3>
-        <img src="../assets/img/cabo-hdmi-ugreen.jpg" alt="Cabo HDMI 2.1 Ugreen">
+        <picture><source srcset="../assets/img/cabo-hdmi-ugreen.webp" type="image/webp"><img src="../assets/img/cabo-hdmi-ugreen.jpg" alt="Cabo HDMI 2.1 Ugreen" decoding="async" loading="lazy" width="720" height="720"></picture>
         <a class="product-buy-button" href="https://mercadolivre.com/sec/23pFFZU" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>Projetado para atender a um alto nível de exigência, possui <strong>conectores banhados a ouro</strong> e suporte para resoluções <strong>4K, 8K, eARC e VRR</strong>.</p>
         <p>Motivos para comprar:</p>
@@ -219,7 +165,7 @@
         <p>👉 <a href="https://mercadolivre.com/sec/23pFFZU" target="_blank" rel="noopener noreferrer">Compre agora com oferta exclusiva no Mercado Livre</a></p>
 
         <h3>Cabo HDMI 2.1 Aquário</h3>
-        <img src="../assets/img/cabo-hdmi-aquario.jpg" alt="Cabo HDMI 2.1 Aquário">
+        <picture><source srcset="../assets/img/cabo-hdmi-aquario.webp" type="image/webp"><img src="../assets/img/cabo-hdmi-aquario.jpg" alt="Cabo HDMI 2.1 Aquário" decoding="async" loading="lazy" width="720" height="720"></picture>
         <a class="product-buy-button" href="https://mercadolivre.com/sec/21yVk89" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>O cabo HDMI Aquário é <strong>robusto e fácil de instalar</strong>.</p>
         <p>Tem <strong>suporte completo a HDR</strong>, Dolby Atmos e 4K/8K, sendo ideal para uso em Smart TVs de marcas como LG, Samsung e TCL.</p>
@@ -232,7 +178,7 @@
         <p><a href="https://mercadolivre.com/sec/21yVk89" target="_blank" rel="noopener noreferrer">👉 Comprar Agora no Mercado Livre com Desconto Exclusivo</a></p>
 
         <h3>Cabo HDMI 2.1 Brasforma</h3>
-        <img src="../assets/img/cabo-hdmi-brasforma.jpg" alt="Cabo HDMI 2.1 Brasforma">
+        <picture><source srcset="../assets/img/cabo-hdmi-brasforma.webp" type="image/webp"><img src="../assets/img/cabo-hdmi-brasforma.jpg" alt="Cabo HDMI 2.1 Brasforma" decoding="async" loading="lazy" width="720" height="720"></picture>
         <a class="product-buy-button" href="https://mercadolivre.com/sec/32WbPMb" target="_blank" rel="noopener noreferrer">Comprar no Mercado Livre</a>
         <p>A Brasforma é conhecida pelos seus acessórios de áudio e vídeo, e seu <strong>cabo HDMI 2.1 não decepciona</strong>.</p>
         <p>Ele tem <strong>boa performance com receivers</strong>, soundbars e sistemas de home theater mais complexos.</p>
@@ -257,7 +203,7 @@
 
       <section>
         <h3>Use cabos de alta qualidade</h3>
-        <img src="../assets/img/hdmi-conectar-cabo-tv.jpg" alt="Mulher jovem olhando o conector do cabo HDMI">
+        <picture><source srcset="../assets/img/hdmi-conectar-cabo-tv.webp" type="image/webp"><img src="../assets/img/hdmi-conectar-cabo-tv.jpg" alt="Mulher jovem olhando o conector do cabo HDMI" decoding="async" loading="lazy" width="720" height="720"></picture>
         <p>Recomendo investir em <a href="melhor-cabo-hdmi.html">cabos HDMI de boa qualidade</a>, como os das marcas ELG, Ugreen e Encore, que oferecem <strong>maior durabilidade e melhor desempenho</strong>.</p>
         <p>Esses cabos são construídos com materiais de alta qualidade e passam por rigorosos testes de segurança.</p>
       </section>
@@ -291,7 +237,7 @@
       <section class="author-section">
         <div class="author-card">
           <div class="author-card-content">
-            <img class="author-photo" src="../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos">
+            <picture><source srcset="../assets/img/instalador-tv-em-santos.webp" type="image/webp"><img class="author-photo" src="../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos" decoding="async" loading="lazy" width="1600" height="1600"></picture>
             <div class="author-bio">
               <h2>Sobre o autor</h2>
               <p>Milton Santos é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 20 anos de experiência atendendo residências e clientes da Baixada Santista.</p>
@@ -328,6 +274,7 @@
     </div>
     <p class="footer-copy">© 2025 InstaladorTV.com - Referência em tecnologia e instalação.</p>
   </footer>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>
 

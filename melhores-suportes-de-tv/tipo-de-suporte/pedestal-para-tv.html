@@ -84,61 +84,7 @@
     </div>
   </header>
 
-  <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const headerRight = document.getElementById('header-right');
-    const submenuToggle = document.querySelector('.submenu-toggle');
-    const submenu = document.getElementById('submenu-servicos');
-
-    if (menuToggle && headerRight && submenuToggle && submenu) {
-      menuToggle.addEventListener('click', () => {
-        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
-        headerRight.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenuToggle.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
-        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        submenu.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenu.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          headerRight.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-        }
-      });
-
-      document.addEventListener('click', (event) => {
-        if (!event.target.closest('.has-submenu')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-        }
-        if (!event.target.closest('.site-header')) {
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-        }
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-          menuToggle.focus();
-        }
-      });
-    }
-  </script>
+  
 
   <main id="conteudo-principal">
     <article>
@@ -154,7 +100,7 @@
         <h2>Recomendação dos Melhores Pedestal para TV</h2>
         <h3>Suporte Pedestal para TV ELG</h3>
         <figure>
-          <img src="../../assets/img/pedestal-elg.jpg" alt="Pedestal para TV ELG">
+          <picture><source srcset="../../assets/img/pedestal-elg.webp" type="image/webp"><img src="../../assets/img/pedestal-elg.jpg" alt="Pedestal para TV ELG" decoding="async" width="720" height="720"></picture>
         </figure>
         <p><a class="product-buy-button" href="https://mercadolivre.com/sec/33kYUNL">Comprar no Mercado Livre</a></p>
         <p>O Suporte Pedestal para TV ELG é um dos <strong>modelos mais versáteis do mercado</strong>.</p>
@@ -183,7 +129,7 @@
 
         <h3>Suporte Pedestal para TV SuportAço Ped-05</h3>
         <figure>
-          <img src="../../assets/img/pedestal-suportaco-ped-05.jpg" alt="Pedestal SuportAço modelo Ped-05 para TV">
+          <picture><source srcset="../../assets/img/pedestal-suportaco-ped-05.webp" type="image/webp"><img src="../../assets/img/pedestal-suportaco-ped-05.jpg" alt="Pedestal SuportAço modelo Ped-05 para TV" decoding="async" loading="lazy" width="720" height="720"></picture>
         </figure>
         <p><a class="product-buy-button" href="https://mercadolivre.com/sec/2yXqZ3X">Comprar no Mercado Livre</a></p>
         <p>O Suporte Pedestal para TV SuportAço Ped-05 <strong>destaca-se pela robustez</strong> típica da marca SuportAço.</p>
@@ -198,7 +144,7 @@
 
         <h3>Suporte Pedestal para TV SuportAço Ped-03.2</h3>
         <figure>
-          <img src="../../assets/img/pedestal-suportaco-ped-03-2.jpg" alt="Pedestal SuportAço modelo Ped-03.2 para TV">
+          <picture><source srcset="../../assets/img/pedestal-suportaco-ped-03-2.webp" type="image/webp"><img src="../../assets/img/pedestal-suportaco-ped-03-2.jpg" alt="Pedestal SuportAço modelo Ped-03.2 para TV" decoding="async" loading="lazy" width="720" height="720"></picture>
         </figure>
         <p><a class="product-buy-button" href="https://mercadolivre.com/sec/1Uz1GcS">Comprar no Mercado Livre</a></p>
         <p>O Suporte Pedestal para TV SuportAço Ped-03.2 combina um <strong>visual moderno com alta eficiência</strong>.</p>
@@ -269,7 +215,7 @@
       <section class="author-section">
         <div class="author-card">
           <div class="author-card-content">
-            <img class="author-photo" src="../../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos">
+            <picture><source srcset="../../assets/img/instalador-tv-em-santos.webp" type="image/webp"><img class="author-photo" src="../../assets/img/instalador-tv-em-santos.jpg" alt="Milton Santos, instalador de TV em Santos" decoding="async" loading="lazy" width="1600" height="1600"></picture>
             <div class="author-bio">
               <h2>Sobre o autor</h2>
               <p>Milton Santos é natural de Santos - São Paulo, eletricista profissional e técnico instalador de TV com mais de 20 anos de experiência atendendo residências e clientes da Baixada Santista.</p>
@@ -305,5 +251,6 @@
     </div>
     <p class="footer-copy">© 2026 InstaladorTV.com - Referência em instalação de TV · Santos - SP</p>
   </footer>
+<script src="../../assets/js/main.js" defer></script>
 </body>
 </html>
