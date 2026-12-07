@@ -62,61 +62,7 @@
     </div>
   </header>
 
-    <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const headerRight = document.getElementById('header-right');
-    const submenuToggle = document.querySelector('.submenu-toggle');
-    const submenu = document.getElementById('submenu-servicos');
-
-    if (menuToggle && headerRight && submenuToggle && submenu) {
-      menuToggle.addEventListener('click', () => {
-        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
-        headerRight.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenuToggle.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
-        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        submenu.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenu.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          headerRight.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-        }
-      });
-
-      document.addEventListener('click', (event) => {
-        if (!event.target.closest('.has-submenu')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-        }
-        if (!event.target.closest('.site-header')) {
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-        }
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-          menuToggle.focus();
-        }
-      });
-    }
-  </script>
+    
   <main id="main-content">
 
 <!-- SEÇÃO 1: PRIMEIRA DOBRA (HERO) -->
@@ -137,11 +83,10 @@
         </div>
 
         <figure class="hero-photo-wrap">
-          <img
+          <picture><source srcset="../assets/img/instalador-tv-em-santos.webp" type="image/webp"><img
             src="../assets/img/instalador-tv-em-santos.jpg"
             alt="Milton Santos, instalador de TV em Santos"
-            class="hero-photo"
-          />
+            class="hero-photo" decoding="async" width="1600" height="1600"></picture>
         </figure>
       </div>
     </section>
@@ -184,7 +129,7 @@
 
         <ul class="incluso-list">
           <li>
-            <img src="../assets/img/instalacao-tv-24-85.jpg" alt="TV instalada na parede com suporte articulado" />
+            <picture><source srcset="../assets/img/instalacao-tv-24-85.webp" type="image/webp"><img src="../assets/img/instalacao-tv-24-85.jpg" alt="TV instalada na parede com suporte articulado" decoding="async" loading="lazy" width="720" height="720"></picture>
             <strong>Instalação de TVs de 24" a 85"</strong>
             <p>
               Usando suporte de TV fixo ou articulado, em parede de alvenaria,
@@ -192,21 +137,21 @@
             </p>
           </li>
           <li>
-            <img src="../assets/img/organizacao-cabos.jpg" alt="TV instalada na parede com acabamento limpo e sem cabos aparentes" />
+            <picture><source srcset="../assets/img/organizacao-cabos.webp" type="image/webp"><img src="../assets/img/organizacao-cabos.jpg" alt="TV instalada na parede com acabamento limpo e sem cabos aparentes" decoding="async" loading="lazy" width="720" height="720"></picture>
             <strong>Organização de Cabos</strong>
             <p>
               TV nivelada e com cabos organizados para um ambiente limpo e elegante.
             </p>
           </li>
           <li>
-            <img src="../assets/img/configuracao-smart-tv.jpg" alt="TV Samsung instalada em painel de madeira ripado exibindo a tela de configuração de Wi-Fi" />
+            <picture><source srcset="../assets/img/configuracao-smart-tv.webp" type="image/webp"><img src="../assets/img/configuracao-smart-tv.jpg" alt="TV Samsung instalada em painel de madeira ripado exibindo a tela de configuração de Wi-Fi" decoding="async" loading="lazy" width="720" height="720"></picture>
             <strong>Configuração da Smart TV</strong>
             <p>
               Conexão à internet, ajustes de imagem e login em apps como Netflix e Globoplay.
             </p>
           </li>
           <li>
-            <img src="../assets/img/orientacao-pos-instalacao.jpg" alt="Técnico orientando o cliente diante da TV instalada na parede" />
+            <picture><source srcset="../assets/img/orientacao-pos-instalacao.webp" type="image/webp"><img src="../assets/img/orientacao-pos-instalacao.jpg" alt="Técnico orientando o cliente diante da TV instalada na parede" decoding="async" loading="lazy" width="720" height="720"></picture>
             <strong>Orientação Pós-Instalação</strong>
             <p>
               Explicamos o funcionamento e deixamos tudo pronto para uso.
@@ -244,7 +189,7 @@
             </ul>
           </div>
           <div class="service-media">
-            <img src="../assets/img/instalar-tv.jpg" alt="Técnico instalando TV na parede da sala" />
+            <picture><source srcset="../assets/img/instalar-tv.webp" type="image/webp"><img src="../assets/img/instalar-tv.jpg" alt="Técnico instalando TV na parede da sala" decoding="async" loading="lazy" width="720" height="720"></picture>
           </div>
         </article>
 
@@ -270,7 +215,7 @@
             </ul>
           </div>
           <div class="service-media">
-            <img src="../assets/img/configurar-tv.jpg" alt="Técnico configurando a Smart TV instalada em painel de madeira" />
+            <picture><source srcset="../assets/img/configurar-tv.webp" type="image/webp"><img src="../assets/img/configurar-tv.jpg" alt="Técnico configurando a Smart TV instalada em painel de madeira" decoding="async" loading="lazy" width="1200" height="1600"></picture>
           </div>
         </article>
       </div>
@@ -741,5 +686,6 @@
   ]
 }
 </script>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

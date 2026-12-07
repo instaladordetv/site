@@ -98,61 +98,7 @@
     </div>
   </header>
 
-  <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const headerRight = document.getElementById('header-right');
-    const submenuToggle = document.querySelector('.submenu-toggle');
-    const submenu = document.getElementById('submenu-servicos');
-
-    if (menuToggle && headerRight && submenuToggle && submenu) {
-      menuToggle.addEventListener('click', () => {
-        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
-        headerRight.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenuToggle.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
-        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        submenu.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenu.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          headerRight.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-        }
-      });
-
-      document.addEventListener('click', (event) => {
-        if (!event.target.closest('.has-submenu')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-        }
-        if (!event.target.closest('.site-header')) {
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-        }
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-          menuToggle.focus();
-        }
-      });
-    }
-  </script>
+  
 
   <main id="conteudo-principal">
     <article>
@@ -162,7 +108,7 @@
         <p><em>Sua TV está sem sinal e você não sabe o que fazer? Como</em> <strong>especialista técnico</strong> <em>com mais de 20 anos de experiência em instalação de TVs em Santos, preparei este guia para te ajudar a resolver o problema em minutos.</em></p>
         <p><em>O primeiro passo e mais rápido é</em> <em>verificar se o cabo coaxial está firmemente encaixado na entrada da TV.</em> <em>Se o cabo estiver ok e o canal continuar fora do ar,</em> <strong>veja abaixo as principais causas e como solucioná-las</strong><em>.</em></p>
         <figure>
-          <img src="../assets/img/sala-com-tv-ligada.jpg" alt="foto: sala com tv ligada">
+          <picture><source srcset="../assets/img/sala-com-tv-ligada.webp" type="image/webp"><img src="../assets/img/sala-com-tv-ligada.jpg" alt="foto: sala com tv ligada" decoding="async" width="1600" height="900"></picture>
           <figcaption>Uma antena digital de qualidade faz toda a diferença!</figcaption>
         </figure>
       </header>
@@ -184,7 +130,7 @@
       <section>
         <h2>Antena Interna Digital Intelbras Ai 3101</h2>
         <div>
-          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1c8hoxg&sa=D&sntz=1&usg=AOvVaw1st0JCEskFLtIMLXZsEWxE"><img src="../assets/img/intelbras-ai-3101.jpg" alt="Antena digital Intelbras Ai 3101"></a>
+          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1c8hoxg&sa=D&sntz=1&usg=AOvVaw1st0JCEskFLtIMLXZsEWxE"><picture><source srcset="../assets/img/intelbras-ai-3101.webp" type="image/webp"><img src="../assets/img/intelbras-ai-3101.jpg" alt="Antena digital Intelbras Ai 3101" decoding="async" loading="lazy" width="720" height="720"></picture></a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1c8hoxg&sa=D&sntz=1&usg=AOvVaw1st0JCEskFLtIMLXZsEWxE">Ver no Mercado Livre</a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F4p3ZAIR&sa=D&sntz=1&usg=AOvVaw2V45V1jGOsdr28-klqptrI">Ver na Amazon</a>
         </div>
@@ -202,7 +148,7 @@
       <section>
         <h2>Antena Digital Amplificada Aquário DTV-2600</h2>
         <div>
-          <img src="../assets/img/aquario-dtv-2600.jpg" alt="foto: Antena Digital Amplificada Aquário DTV-2600">
+          <picture><source srcset="../assets/img/aquario-dtv-2600.webp" type="image/webp"><img src="../assets/img/aquario-dtv-2600.jpg" alt="foto: Antena Digital Amplificada Aquário DTV-2600" decoding="async" loading="lazy" width="720" height="720"></picture>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F45NOgZF&sa=D&sntz=1&usg=AOvVaw3QR5Sx5nUPWNtFpxHI1Kn-">Ver na Amazon</a>
         </div>
         <p><em>Se você procura um modelo que una um visual moderno e limpo a uma</em> <strong>potência de captação superior</strong><em>, a</em> <strong>Aquário DTV-2600</strong> <em>é uma excelente escolha.</em></p>
@@ -219,7 +165,7 @@
       <section>
         <h2>Antena Interna Digital Intelbras Ai2031</h2>
         <div>
-          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1tW8XqG&sa=D&sntz=1&usg=AOvVaw0EkOWgoaKsBthoMsmAeir9"><img src="../assets/img/intelbras-ai-2031.jpg" alt="Antena Interna Digital Intelbras Ai2031"></a>
+          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1tW8XqG&sa=D&sntz=1&usg=AOvVaw0EkOWgoaKsBthoMsmAeir9"><picture><source srcset="../assets/img/intelbras-ai-2031.webp" type="image/webp"><img src="../assets/img/intelbras-ai-2031.jpg" alt="Antena Interna Digital Intelbras Ai2031" decoding="async" loading="lazy" width="720" height="720"></picture></a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmeli.la%2F11ukcVz&sa=D&sntz=1&usg=AOvVaw3u0VE4OOMujYHAC6duAOtL">Ver no Mercado Livre</a>
         </div>
         <p><em>A</em> <strong>Intelbras Ai2031</strong> <em>re</em> <em>cebe</em> <strong>sinal em todas as direções</strong><em>, com um cabo de 5 metros que permite maior flexibilidade na instalação.</em></p>
@@ -237,7 +183,7 @@
       <section>
         <h2>Antena Interna Digital Aquário Slim Dtv-250</h2>
         <div>
-          <img src="../assets/img/aquario-slim-dtv-250.jpg.jpg" alt="Antena Aquário DTV-250">
+          <picture><source srcset="../assets/img/aquario-slim-dtv-250.jpg.webp" type="image/webp"><img src="../assets/img/aquario-slim-dtv-250.jpg.jpg" alt="Antena Aquário DTV-250" decoding="async" loading="lazy" width="720" height="720"></picture>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmeli.la%2F2MWekxr&sa=D&sntz=1&usg=AOvVaw1fs2PQvM_ACI66ngyA3RHI">Ver no Mercado Livre</a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F3I1Ktij&sa=D&sntz=1&usg=AOvVaw0WCyNRTnvyLSTi-2D4vuf9">Ver na Amazon</a>
         </div>
@@ -256,7 +202,7 @@
       <section>
         <h2>Antena Interna Digital Aquário DTV-100</h2>
         <div>
-          <img src="../assets/img/aquario-dtv-100.jpg" alt="Antena Aquário DTV-100">
+          <picture><source srcset="../assets/img/aquario-dtv-100.webp" type="image/webp"><img src="../assets/img/aquario-dtv-100.jpg" alt="Antena Aquário DTV-100" decoding="async" loading="lazy" width="720" height="720"></picture>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmeli.la%2F2E6jdYZ&sa=D&sntz=1&usg=AOvVaw1t1J80RK5iZr7ezttAFF_k">Ver no Mercado Livre</a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F3VyPcuR&sa=D&sntz=1&usg=AOvVaw0EPnHL63_XXG9lOlP87Vp8">Ver na Amazon</a>
         </div>
@@ -341,7 +287,7 @@
       <section>
         <h2>Erros comuns na hora de fazer a busca automática de canais</h2>
         <p><em>Mesmo com a antena e os cabos perfeitamente instalados, pequenos detalhes na configuração da Smart TV podem fazer com que nenhum canal seja encontrado. Confira os erros mais frequentes que vejo em campo e como evitá-los:</em></p>
-        <img src="../assets/img/tv-sem-sinal.jpg" alt="foto: tv sem sinal">
+        <picture><source srcset="../assets/img/tv-sem-sinal.webp" type="image/webp"><img src="../assets/img/tv-sem-sinal.jpg" alt="foto: tv sem sinal" decoding="async" loading="lazy" width="1600" height="900"></picture>
         <ul>
           <li><strong>Manter o modo de sintonia incorreto:</strong> <em>Muitas TVs perguntam se o sinal desejado é "Cabo" ou "Antena / Ar". Se você estiver usando uma antena interna ou externa comum, certifique-se de selecionar Antena (Air) e nunca Cabo.</em></li>
           <li><strong>Não refazer a busca após reposicionar a antena:</strong> <em>A cada milímetro que você move a antena de lugar, o sintonizador da TV precisa atualizar os dados. Nunca mude a antena de posição sem apagar os canais antigos e rodar uma nova busca completa.</em></li>
@@ -384,7 +330,7 @@
 
       <section>
         <p><em>Sobre o autor</em></p>
-        <img src="../assets/img/instalador-tv-em-santos.jpg" alt="O especialista em instalação de TV">
+        <picture><source srcset="../assets/img/instalador-tv-em-santos.webp" type="image/webp"><img src="../assets/img/instalador-tv-em-santos.jpg" alt="O especialista em instalação de TV" decoding="async" loading="lazy" width="1600" height="1600"></picture>
         <p><a href="https://www.instaladortv.com/institucional/quem-somos">Milton Santos</a> <em>é</em> <strong>técnico especializado</strong> <em>em instalação de suportes de TV, áudio e vídeo com</em> <strong>mais de 20 anos de experiência</strong> <em>em Santos-SP.</em></p>
         <p><em>Sua expertise abrange a</em> <strong>fixação segura de suportes articulados, fixos e inclináveis</strong> <em>em superfícies como alvenaria, drywall (gesso) e painéis de madeira, além da organização discreta de cabos e configuração de Smart TVs e soundbars.</em></p>
         <p><em>Os serviços seguem rigorosamente a norma técnica brasileira</em> <strong>ABNT NBR 5410</strong> <strong>e NBR 15604</strong> <em>para garantir máxima segurança eletrotécnica e durabilidade nas instalações residenciais da região.</em></p>
@@ -433,5 +379,6 @@
     </p>
   </footer>
 
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

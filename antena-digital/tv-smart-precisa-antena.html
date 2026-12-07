@@ -98,61 +98,7 @@
     </div>
   </header>
 
-  <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const headerRight = document.getElementById('header-right');
-    const submenuToggle = document.querySelector('.submenu-toggle');
-    const submenu = document.getElementById('submenu-servicos');
-
-    if (menuToggle && headerRight && submenuToggle && submenu) {
-      menuToggle.addEventListener('click', () => {
-        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
-        headerRight.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenuToggle.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
-        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        submenu.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenu.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          headerRight.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-        }
-      });
-
-      document.addEventListener('click', (event) => {
-        if (!event.target.closest('.has-submenu')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-        }
-        if (!event.target.closest('.site-header')) {
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-        }
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-          menuToggle.focus();
-        }
-      });
-    }
-  </script>
+  
 
   <main id="conteudo-principal">
     <article>
@@ -162,7 +108,7 @@
         <p><strong>Sim, a TV Smart precisa de uma antena digital</strong> <em>se você deseja assistir aos canais abertos (como Globo, SBT, Record e Band) de forma gratuita. Embora sejam conectadas à internet, as Smart TVs</em> <strong>não possuem receptor ou antena interna</strong> <em>para captar o sinal digital terrestre (DTV).</em></p>
         <p><em>Todos os dias pelo menos um cliente me pergunta sobre isso durante a visita técnica. Meu nome é Milton Santos,</em> <strong>sou técnico instalador de TV</strong> <em>em Santos com mais de 20 anos de experiência, e neste guia prático explico o que você realmente precisa para equipar sua televisão.</em></p>
         <figure>
-          <img src="../assets/img/intelbras-ai-3101.jpg" alt="foto: antena amplificada Intelbras">
+          <picture><source srcset="../assets/img/intelbras-ai-3101.webp" type="image/webp"><img src="../assets/img/intelbras-ai-3101.jpg" alt="foto: antena amplificada Intelbras" decoding="async" width="720" height="720"></picture>
           <figcaption>foto: antena digital Intelbras</figcaption>
         </figure>
       </header>
@@ -188,7 +134,7 @@
       <section>
         <h2>Antena Interna Digital Intelbras Ai 3101</h2>
         <div>
-          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1c8hoxg&sa=D&sntz=1&usg=AOvVaw1st0JCEskFLtIMLXZsEWxE"><img src="../assets/img/intelbras-ai-3101.jpg" alt="Antena digital Intelbras Ai 3101"></a>
+          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1c8hoxg&sa=D&sntz=1&usg=AOvVaw1st0JCEskFLtIMLXZsEWxE"><picture><source srcset="../assets/img/intelbras-ai-3101.webp" type="image/webp"><img src="../assets/img/intelbras-ai-3101.jpg" alt="Antena digital Intelbras Ai 3101" decoding="async" loading="lazy" width="720" height="720"></picture></a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1c8hoxg&sa=D&sntz=1&usg=AOvVaw1st0JCEskFLtIMLXZsEWxE">Ver no Mercado Livre</a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F4p3ZAIR&sa=D&sntz=1&usg=AOvVaw2V45V1jGOsdr28-klqptrI">Ver na Amazon</a>
         </div>
@@ -208,7 +154,7 @@
       <section>
         <h2>Antena Digital Amplificada Aquário DTV-2600</h2>
         <div>
-          <img src="../assets/img/aquario-dtv-2600.jpg" alt="foto: Antena Digital Amplificada Aquário DTV-2600">
+          <picture><source srcset="../assets/img/aquario-dtv-2600.webp" type="image/webp"><img src="../assets/img/aquario-dtv-2600.jpg" alt="foto: Antena Digital Amplificada Aquário DTV-2600" decoding="async" loading="lazy" width="720" height="720"></picture>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F45NOgZF&sa=D&sntz=1&usg=AOvVaw3QR5Sx5nUPWNtFpxHI1Kn-">Ver na Amazon</a>
         </div>
         <p><em>Se você procura um modelo que una um visual moderno e limpo a uma</em> <strong>potência de captação superior</strong><em>, a</em> <strong>Aquário DTV-2600</strong> <em>é uma excelente escolha.</em></p>
@@ -225,7 +171,7 @@
       <section>
         <h2>Antena Interna Digital Intelbras Ai2031</h2>
         <div>
-          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1tW8XqG&sa=D&sntz=1&usg=AOvVaw0EkOWgoaKsBthoMsmAeir9"><img src="../assets/img/intelbras-ai-2031.jpg" alt="Antena Interna Digital Intelbras Ai2031"></a>
+          <a href="https://www.google.com/url?q=https%3A%2F%2Fmercadolivre.com%2Fsec%2F1tW8XqG&sa=D&sntz=1&usg=AOvVaw0EkOWgoaKsBthoMsmAeir9"><picture><source srcset="../assets/img/intelbras-ai-2031.webp" type="image/webp"><img src="../assets/img/intelbras-ai-2031.jpg" alt="Antena Interna Digital Intelbras Ai2031" decoding="async" loading="lazy" width="720" height="720"></picture></a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmeli.la%2F11ukcVz&sa=D&sntz=1&usg=AOvVaw3u0VE4OOMujYHAC6duAOtL">Comprar no Mercado Livre</a>
         </div>
         <p><em>A</em> <strong>Intelbras Ai2031</strong> <em>é um modelo passivo com captação omnidirecional (em todas as direções) e eu recomendo para clientes que moram em</em> <strong>áreas urbanas com boa recepção</strong><em>, onde o sinal entra limpo.</em></p>
@@ -242,7 +188,7 @@
       <section>
         <h2>Antena Interna Digital Aquário Slim Dtv-250</h2>
         <div>
-          <img src="../assets/img/aquario-slim-dtv-250.jpg.jpg" alt="Antena Aquário DTV-250">
+          <picture><source srcset="../assets/img/aquario-slim-dtv-250.jpg.webp" type="image/webp"><img src="../assets/img/aquario-slim-dtv-250.jpg.jpg" alt="Antena Aquário DTV-250" decoding="async" loading="lazy" width="720" height="720"></picture>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmeli.la%2F2MWekxr&sa=D&sntz=1&usg=AOvVaw1fs2PQvM_ACI66ngyA3RHI">Comprar no Mercado Livre</a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F3I1Ktij&sa=D&sntz=1&usg=AOvVaw0WCyNRTnvyLSTi-2D4vuf9">Comprar na Amazon</a>
         </div>
@@ -261,7 +207,7 @@
       <section>
         <h2>Antena Interna Digital Aquário DTV-100</h2>
         <div>
-          <img src="../assets/img/aquario-dtv-100.jpg" alt="Antena Aquário DTV-100">
+          <picture><source srcset="../assets/img/aquario-dtv-100.webp" type="image/webp"><img src="../assets/img/aquario-dtv-100.jpg" alt="Antena Aquário DTV-100" decoding="async" loading="lazy" width="720" height="720"></picture>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Fmeli.la%2F2E6jdYZ&sa=D&sntz=1&usg=AOvVaw1t1J80RK5iZr7ezttAFF_k">Comprar no Mercado Livre</a>
           <a class="product-buy-button" href="https://www.google.com/url?q=https%3A%2F%2Famzn.to%2F3VyPcuR&sa=D&sntz=1&usg=AOvVaw0EPnHL63_XXG9lOlP87Vp8">Comprar na Amazon</a>
         </div>
@@ -344,7 +290,7 @@
         <h2>Como sintonizar os canais digitais na sua Smart TV após instalar a antena</h2>
         <p><em>Depois de plugar a antena digital na entrada coaxial (Ant In ou Air/Cable) da sua TV, o próximo passo fundamental para começar a assistir aos canais abertos é realizar a</em> <strong>varredura automática</strong><em>. Como a TV vem de fábrica sem os canais memorizados, é preciso indicar ao sistema que uma nova antena foi acoplada.</em></p>
         <figure>
-          <img src="../assets/img/tv-smart-instalada-na-parede.jpg" alt="foto: TV Samsung instalada na parede">
+          <picture><source srcset="../assets/img/tv-smart-instalada-na-parede.webp" type="image/webp"><img src="../assets/img/tv-smart-instalada-na-parede.jpg" alt="foto: TV Samsung instalada na parede" decoding="async" loading="lazy" width="720" height="720"></picture>
           <figcaption>TV Smart instalada na parede</figcaption>
         </figure>
         <p><em>Passo a passo para fazer a busca automática de canais</em></p>
@@ -363,7 +309,7 @@
         <p><em>Escolher entre uma antena interna (como os modelos</em> <strong>Intelbras AI 3101</strong> <em>ou</em> <strong>Aquário DTV-2600</strong> <em>citados anteriormente) e uma antena externa depende diretamente da distância da sua casa em relação às torres de transmissão das emissoras e dos obstáculos físicos ao redor.</em></p>
         <p><em>Enquanto as antenas internas ganham pontos pela praticidade e facilidade de instalação na sala, as externas oferecem uma captação de sinal muito mais robusta.</em></p>
         <figure>
-          <img src="../assets/img/aquario-slim-dtv-250.jpg.jpg" alt="foto: antena digital ultrafina Aquário">
+          <picture><source srcset="../assets/img/aquario-slim-dtv-250.jpg.webp" type="image/webp"><img src="../assets/img/aquario-slim-dtv-250.jpg.jpg" alt="foto: antena digital ultrafina Aquário" decoding="async" loading="lazy" width="720" height="720"></picture>
           <figcaption>Antena digital ultrafina Aquário</figcaption>
         </figure>
         <p><em>Na minha rotina de instalações aqui em Santos, costumo alertar os clientes que a antena interna pode não funcionar satisfatoriamente nas seguintes situações:</em></p>
@@ -421,7 +367,7 @@
 
       <section>
         <p><em>Sobre o autor</em></p>
-        <img src="../assets/img/instalador-tv-em-santos.jpg" alt="O especialista em instalação de TV">
+        <picture><source srcset="../assets/img/instalador-tv-em-santos.webp" type="image/webp"><img src="../assets/img/instalador-tv-em-santos.jpg" alt="O especialista em instalação de TV" decoding="async" loading="lazy" width="1600" height="1600"></picture>
         <p><a href="https://www.instaladortv.com/institucional/quem-somos">Milton Santos</a> <em>é</em> <strong>técnico especializado</strong> <em>em instalação de suportes de TV, áudio e vídeo com</em> <strong>mais de 20 anos de experiência</strong> <em>em Santos-SP.</em></p>
         <p><em>Sua expertise abrange a</em> <strong>fixação segura de suportes articulados, fixos e inclináveis</strong> <em>em superfícies como alvenaria, drywall (gesso) e painéis de madeira, além da organização discreta de cabos e configuração de Smart TVs e soundbars.</em></p>
         <p><em>Os serviços seguem rigorosamente a norma técnica brasileira</em> <strong>ABNT NBR 5410</strong> <strong>e NBR 15604</strong> <em>para garantir máxima segurança eletrotécnica e durabilidade nas instalações residenciais da região.</em></p>
@@ -470,5 +416,6 @@
     </p>
   </footer>
 
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

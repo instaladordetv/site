@@ -61,61 +61,7 @@
     </div>
   </header>
 
-    <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const headerRight = document.getElementById('header-right');
-    const submenuToggle = document.querySelector('.submenu-toggle');
-    const submenu = document.getElementById('submenu-servicos');
-
-    if (menuToggle && headerRight && submenuToggle && submenu) {
-      menuToggle.addEventListener('click', () => {
-        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        menuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
-        headerRight.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenuToggle.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';
-        submenuToggle.setAttribute('aria-expanded', String(!isExpanded));
-        submenu.classList.toggle('is-open', !isExpanded);
-      });
-
-      submenu.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          headerRight.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-        }
-      });
-
-      document.addEventListener('click', (event) => {
-        if (!event.target.closest('.has-submenu')) {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-        }
-        if (!event.target.closest('.site-header')) {
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-        }
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
-          submenuToggle.setAttribute('aria-expanded', 'false');
-          submenu.classList.remove('is-open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
-          headerRight.classList.remove('is-open');
-          menuToggle.focus();
-        }
-      });
-    }
-  </script>
+    
   <main id="main-content">
 
 <!-- SEÇÃO 1: PRIMEIRA DOBRA (HERO) -->
@@ -134,11 +80,10 @@
         </div>
 
         <figure class="hero-photo-wrap">
-          <img
+          <picture><source srcset="assets/img/instalador-tv-em-santos.webp" type="image/webp"><img
             src="assets/img/instalador-tv-em-santos.jpg"
             alt="foto: Milton - técnico instalador de TV em Santos SP"
-            class="hero-photo"
-          />
+            class="hero-photo" decoding="async" width="1600" height="1600"></picture>
         </figure>
       </div>
     </section>
@@ -207,7 +152,7 @@
             </ul>
           </div>
           <div class="service-media">
-            <img src="assets/img/instalar-tv.jpg" alt="Instalação de TV em Santos" />
+            <picture><source srcset="assets/img/instalar-tv.webp" type="image/webp"><img src="assets/img/instalar-tv.jpg" alt="Instalação de TV em Santos" decoding="async" loading="lazy" width="720" height="720"></picture>
           </div>
         </article>
 
@@ -231,7 +176,7 @@
             </ul>
           </div>
           <div class="service-media">
-            <img src="assets/img/configurar-tv.jpg" alt="Configuração de TV em Santos" />
+            <picture><source srcset="assets/img/configurar-tv.webp" type="image/webp"><img src="assets/img/configurar-tv.jpg" alt="Configuração de TV em Santos" decoding="async" loading="lazy" width="1200" height="1600"></picture>
           </div>
         </article>
       </div>
@@ -628,6 +573,7 @@
   ]
 }
 </script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
 
