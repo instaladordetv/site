@@ -1,0 +1,55 @@
+# ==============================================================================
+# _redirects
+# Mapeamento completo das 29 URLs 404 (GSC) x sitemap.xml ativo
+# Revisado em 2026-12-14 (auditoria de cobertura, destinos e intencao de busca)
+#
+# - 23 URLs com redirecionamento 301 (destinos verificados em site-itv/sitemap.xml,
+#   sem www e sem .html, iguais aos canonicals)
+# - 6 URLs descontinuadas sem equivalente (comentadas com # para evitar
+#   Soft 404; retornam o 404.html do site)
+#
+# Arquivo de texto puro (UTF-8, sem BOM), sem extensao, na raiz do build.
+# ==============================================================================
+
+# --- /blog: migracoes 1-para-1 para categorias atuais (10 URLs -> 301) ---
+/blog/tv-smart-precisa-antena /antena-digital/tv-smart-precisa-antena 301
+/blog/limpar-tela-tv /limpeza-da-tv/limpar-tela-de-tv 301
+/blog/qled-ou-uhd /tv/led-ou-qled-qual-a-melhor 301
+/blog/escolher-tv-4k /tv/led-ou-qled-qual-a-melhor 301
+/blog/tela-melhor /tv/led-ou-qled-qual-a-melhor 301
+/blog/qual-tv-da-mais-problema-lg-ou-samsung /filtro-de-linha/marca-de-tv-que-mais-da-defeito 301
+/blog/tv-75-polegadas-na-parede /melhores-suportes-de-tv/tamanho-de-tv/altura-tv-75-polegadas 301
+/blog/seguro-suporte-de-tv-na-parede /especialidades/instalar-suporte-tv 301
+/blog/samsung-the-frame-parede-ou-movel /tv/instalar-samsung-the-frame 301
+/blog/tv-em-painel /melhores-suportes-de-tv/tipo-de-superficie/tv-em-painel-de-madeira 301
+
+# --- /especialidades e /recomendamos (3 URLs -> 301) ---
+/especialidades/instalador-the-frame /tv/instalar-samsung-the-frame 301
+/especialidades/tv-em-painel /melhores-suportes-de-tv/tipo-de-superficie/tv-em-painel-de-madeira 301
+/recomendamos/qual-o-melhor-suporte-para-tv-de-75-polegadas /melhores-suportes-de-tv/tamanho-de-tv/suporte-para-tv-75-polegadas 301
+
+# --- /melhores-suportes-de-tv (2 URLs -> 301) ---
+/melhores-suportes-de-tv/tipo-de-superficie/suporte-de-tv-na-parede /especialidades/instalar-suporte-tv 301
+/melhores-suportes-de-tv/tipo-de-superficie/suporte-de-tv-para-parede /especialidades/instalar-suporte-tv 301
+
+# --- /tv e /limpeza-da-tv (3 URLs -> 301) ---
+/tv/samsung-the-frame /tv/instalar-samsung-the-frame 301
+/tv/qual-a-melhor-marca-de-tv /filtro-de-linha/marca-de-tv-que-mais-da-defeito 301
+/limpeza-da-tv/produto-para-limpar-tela /limpeza-da-tv/limpar-tela-de-tv 301
+
+# --- /cabos (4 URLs -> 301) ---
+/cabos/hdmi-arc /cabos/como-conectar-cabo-hdmi-na-tv 301
+/cabos/o-que-e-o-hdmi-earc /cabos/como-conectar-cabo-hdmi-na-tv 301
+/cabos/esconder-cabos /especialidades/servico-instalar-tv 301
+/cabos/dolby-atmos /soundbar/onde-instalar-soundbar 301
+
+# --- /tv-box (1 URL -> 301) ---
+/tv-box/o-que-e--tv-box /tv-box/melhor-tv-box 301
+
+# --- URLs descontinuadas / tecnicas sem equivalente no sitemap (6 URLs) ---
+# DESCONTINUADO (categoria setup-gamer removida): /setup-gamer/setup-com-tv
+# DESCONTINUADO (categoria setup-gamer removida): /setup-gamer/cadeira-gamer
+# DESCONTINUADO (categoria setup-gamer removida): /setup-gamer/roteador-mesh
+# URL TECNICA (sem equivalente): /_/view
+# DESCONTINUADO (Soft 404 - compra vs. instalacao): /soundbar/os-melhores-soundbar
+# DESCONTINUADO (Soft 404 - compra vs. instalacao): /soundbar/soundbar-para-tv
