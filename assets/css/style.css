@@ -1913,3 +1913,21 @@ body.page-blog:is(.page-filter-line, .page-antenna, .page-cables) main#conteudo-
 svg.svg-inline{display:inline-block;height:1em;width:1em;vertical-align:-.125em;fill:currentColor;overflow:visible}
 svg.svg-inline.fa-lg{font-size:1.3333em}
 svg.svg-inline.fa-2x{font-size:2em}
+
+/* Acessibilidade (2026-12-16): foco visível consistente e movimento reduzido */
+:focus-visible {
+  outline: 3px solid var(--azul-link);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
