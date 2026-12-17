@@ -38,6 +38,14 @@
     ]
   }
   </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCXHV9K6XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SCXHV9K6XB');
+</script>
 </head>
 <body class="page-blog">
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -250,5 +258,13 @@
     <p class="footer-copy">© 2026 InstaladorTV.com - Referência em instalação de TV · Santos - SP</p>
   </footer>
 <script src="../../assets/js/main.js" defer></script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
+  if (a && window.gtag) {
+    gtag('event', 'clique_whatsapp', { link_url: a.href, page_path: location.pathname });
+  }
+});
+</script>
 </body>
 </html>

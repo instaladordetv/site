@@ -23,9 +23,18 @@
     <meta name="twitter:image" content="https://instaladortv.com/assets/img/instalador-tv-hero.jpg" />
      <link rel="preload" as="style" href="assets/css/style.css" />
   <link rel="preload" as="image" imagesrcset="assets/img/instalador-tv-hero-320w.webp 320w, assets/img/instalador-tv-hero-480w.webp 480w, assets/img/instalador-tv-hero-800w.webp 800w" imagesizes="(max-width: 480px) 320px, 340px" fetchpriority="high" />
-  <link rel="stylesheet" href="assets/css/style.css" /></head>
+  <link rel="stylesheet" href="assets/css/style.css" /><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCXHV9K6XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SCXHV9K6XB');
+</script>
+</head>
 
-<body class="page-home"><header class="site-header">
+<body class="page-home">
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a><header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="brand-title">Instalador de TV em Santos</a>
 
@@ -682,6 +691,14 @@
   ]
 }</script>
 <script src="assets/js/main.js" defer></script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
+  if (a && window.gtag) {
+    gtag('event', 'clique_whatsapp', { link_url: a.href, page_path: location.pathname });
+  }
+});
+</script>
 </body>
 </html>
 

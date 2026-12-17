@@ -15,8 +15,17 @@
   <meta property="og:url" content="https://instaladortv.com/indexblog">  <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/blog-index.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","@id":"https://instaladortv.com/indexblog#blog","url":"https://instaladortv.com/indexblog","name":"Blog Instalador de TV em Santos","description":"Artigos e guias organizados por assunto sobre TVs, suportes e dispositivos.","inLanguage":"pt-BR"}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCXHV9K6XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SCXHV9K6XB');
+</script>
 </head>
 <body class="page-home page-blog-index">
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="brand-title">Instalador de TV em Santos</a>
@@ -107,6 +116,14 @@
     </div><p class="footer-copy">© 2026 InstaladorTV.com - Referência em tecnologia e instalação.</p>
   </footer>
 <script src="assets/js/main.js" defer></script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
+  if (a && window.gtag) {
+    gtag('event', 'clique_whatsapp', { link_url: a.href, page_path: location.pathname });
+  }
+});
+</script>
 </body>
 </html>
 

@@ -78,3 +78,19 @@
 # URL TECNICA (sem equivalente): /_/view
 # DESCONTINUADO (Soft 404 - compra vs. instalacao): /soundbar/os-melhores-soundbar
 # DESCONTINUADO (Soft 404 - compra vs. instalacao): /soundbar/soundbar-para-tv
+
+# --- Legadas encontradas no GSC/GA4 em 2026-12-17 (6 URLs -> 301) ---
+/projetor/melhor-projetor-4k /dispositivos/melhor-projetor-4k 301
+/projetor/melhor-projetor-4k/ /dispositivos/melhor-projetor-4k 301
+/limpeza-da-tv/limpar-tela-tv /limpeza-da-tv/limpar-tela-de-tv 301
+/limpeza-da-tv/limpar-tela-tv/ /limpeza-da-tv/limpar-tela-de-tv 301
+/inicio / 301
+/inicio/ / 301
+/blog-us/frame-tv/what-are-the-sizes-of-samsung-the-frame /tv/instalar-samsung-the-frame 301
+/blog-us/frame-tv/what-are-the-sizes-of-samsung-the-frame/ /tv/instalar-samsung-the-frame 301
+/tv/As-Melhores-TVs-Para-Cozinha /tv/As-Melhores-TVs-para-Cozinha 301
+/tv/As-Melhores-TVs-Para-Cozinha/ /tv/As-Melhores-TVs-para-Cozinha 301
+# suporte-para-monitor (37 impressoes): sem pagina de monitor no site;
+# destino de compra de suporte aprovado por Milton em 2026-12-17
+/melhores-suportes-de-tv/tipo-de-suporte/suporte-para-monitor /melhores-suportes-de-tv/tipo-de-suporte/suporte-base-tv 301
+/melhores-suportes-de-tv/tipo-de-suporte/suporte-para-monitor/ /melhores-suportes-de-tv/tipo-de-suporte/suporte-base-tv 301

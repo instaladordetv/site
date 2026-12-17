@@ -365,6 +365,14 @@
       }
     }
   </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCXHV9K6XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SCXHV9K6XB');
+</script>
 </head>
 <body>
 
@@ -489,5 +497,13 @@
     </div>
   </footer>
 
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
+  if (a && window.gtag) {
+    gtag('event', 'clique_whatsapp', { link_url: a.href, page_path: location.pathname });
+  }
+});
+</script>
 </body>
 </html>

@@ -217,9 +217,26 @@ svg.svg-inline.fa-2x{font-size:2em}
             box-shadow: 0 10px 20px rgba(28, 44, 73, 0.25);
         }
         .btn-maps:hover { transform: scale(1.05); }
+    
+    /* Acessibilidade (2026-12-16): skip link, foco visível e movimento reduzido */
+    .skip-link { position: absolute; left: -9999px; top: 0; background: #112d5b; color: #ffffff; padding: 10px 14px; z-index: 400; font-weight: 600; text-decoration: none; }
+    .skip-link:focus { left: 8px; top: 8px; border-radius: 6px; }
+    :focus-visible { outline: 3px solid #f5cf64; outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
     </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCXHV9K6XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SCXHV9K6XB');
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
 <header id="navegacao">
     <div class="nav-container">
       <a href="https://instaladortv.com/" class="brand">
@@ -236,7 +253,7 @@ svg.svg-inline.fa-2x{font-size:2em}
   </header>
 
 
-    <div class="contact-wrapper">
+    <main class="contact-wrapper" id="main-content">
         
         <div class="contact-cta">
             <div class="cta-content">
@@ -292,7 +309,7 @@ svg.svg-inline.fa-2x{font-size:2em}
             <p class="copyright-text">© 2026 InstaladorTV.com - Referência em tecnologia e instalação.</p>
 
         </div>
-    </div>
+    </main>
 
 <script type="application/ld+json">
 {
@@ -425,5 +442,13 @@ svg.svg-inline.fa-2x{font-size:2em}
 }
 </script>
 
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
+  if (a && window.gtag) {
+    gtag('event', 'clique_whatsapp', { link_url: a.href, page_path: location.pathname });
+  }
+});
+</script>
 </body>
 </html>
