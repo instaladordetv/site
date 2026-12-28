@@ -34,7 +34,9 @@
     "name": "InstaladorTV.com"
   }
 }
-  </script>  <style>
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <style>
     :root {
       --primary: #0f172a;
       --accent: #2563eb;
@@ -76,58 +78,6 @@
     }
     .skip-links:focus {
       top: 0;
-    }
-
-    /* Cabeçalho / Navbar */
-    header {
-      background-color: var(--bg-card);
-      border-bottom: 1px solid var(--border-color);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .nav-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 1rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--primary);
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .brand span {
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1.5rem;
-      align-items: center;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--accent);
     }
 
     /* Hero Banner */
@@ -371,24 +321,50 @@
   gtag('config', 'G-SCXHV9K6XB');
 </script>
 </head>
-<body>
+<body class="page-institucional">
 
-  <a href="#conteudo-principal" class="skip-links">Pular para o conteúdo principal</a>
-  <a href="#navegacao" class="skip-links">Pular para a navegação</a>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-  <!-- Cabeçalho -->
-  <header id="navegacao">
-    <div class="nav-container">
-      <a href="https://instaladortv.com/" class="brand">
-        Instalador<span>TV</span>.com
-      </a>
-      <nav class="nav-links" aria-label="Navegação Principal">
-        <a href="quem-somos.html">Quem Somos</a>
-        <a href="transparencia.html">Transparência</a>
-        <a href="politica-privacidade.html">Política de Privacidade</a>
-        <a href="termos.html" class="active">Termos de Uso</a>
-        <a href="contatos.html">Contatos</a>
-      </nav>
+<header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="header-right"
+        aria-expanded="false"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <div id="header-right" class="header-right">
+        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+          <ul class="nav-list">
+            <li><a href="contatos.html">Contatos</a></li>
+            <li><a href="../indexblog.html">Blog</a></li>
+            <li class="has-submenu">
+              <button
+                type="button"
+                class="submenu-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="submenu-servicos"
+              >
+                Serviços <span aria-hidden="true">▾</span>
+              </button>
+              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+                <li><a href="../especialidades/instalar-configurar.html">Configuração de TV</a></li>
+                <li><a href="../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+                <li><a href="../especialidades/instalar-suporte-tv.html">Instalação de suporte</a></li>
+                <li><a href="../especialidades/servico-instalar-tv.html">Serviço de instalação</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
     </div>
   </header>
 
@@ -509,5 +485,6 @@ document.addEventListener('click', function (e) {
   }
 });
 </script>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

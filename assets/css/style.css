@@ -944,7 +944,7 @@ li {
   }
 }
 /* Navegação expansível do site */
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .site-header .header-inner {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .site-header .header-inner {
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
@@ -952,17 +952,21 @@ li {
   padding: 8px 12px;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .brand-title {
+/* Institucionais: marcador azul das listas de conteúdo não entra no menu */
+.page-institucional .main-nav li { padding-left: 0; margin-bottom: 0; }
+.page-institucional .main-nav li::before { content: none; }
+
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .brand-title {
   margin-right: auto;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .header-right {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .header-right {
   display: flex;
   align-items: center;
   gap: 18px;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .main-nav > .nav-list {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .main-nav > .nav-list {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -971,7 +975,7 @@ li {
   padding: 0;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu-toggle {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu-toggle {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -984,11 +988,11 @@ li {
   cursor: pointer;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .has-submenu {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .has-submenu {
   position: relative;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu {
   display: none;
   position: absolute;
   top: calc(100% + 6px);
@@ -1005,11 +1009,11 @@ li {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu.is-open {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu.is-open {
   display: block;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu li a {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu li a {
   display: block;
   padding: 9px 16px;
   color: var(--texto-escuro);
@@ -1017,12 +1021,12 @@ li {
   white-space: nowrap;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu li a:hover,
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu li a:focus-visible {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu li a:hover,
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu li a:focus-visible {
   background: #f3f6fa;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .menu-toggle {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .menu-toggle {
   display: none;
   padding: 7px 10px;
   border: 1px solid currentColor;
@@ -1034,7 +1038,7 @@ li {
   cursor: pointer;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .header-actions {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .header-actions {
   flex: 0 0 auto;
 }
 
@@ -1060,18 +1064,18 @@ li {
     padding-bottom: 5px;
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .site-header .header-inner {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .site-header .header-inner {
     flex-direction: row;
     flex-wrap: wrap;
     padding: 2px 4px;
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .menu-toggle {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .menu-toggle {
     display: inline-flex;
     margin-left: auto;
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .header-right {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .header-right {
     display: none;
     width: 100%;
     flex-direction: column;
@@ -1081,20 +1085,20 @@ li {
     border-top: 1px solid rgba(17, 45, 91, 0.18);
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .header-right.is-open {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .header-right.is-open {
     display: flex;
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .main-nav > .nav-list {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .main-nav > .nav-list {
     align-items: stretch;
     flex-direction: column;
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .has-submenu {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .has-submenu {
   position: relative;
 }
 
-:is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu {
+:is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu {
     position: static;
     min-width: 0;
     padding: 4px 0 4px 12px;
@@ -1104,12 +1108,12 @@ li {
     box-shadow: none;
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .submenu li a {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .submenu li a {
     white-space: normal;
   }
 
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .header-actions,
-  :is(.page-chuveiro, .page-home, .page-service, .page-blog) .header-actions .cta-whatsapp {
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .header-actions,
+  :is(.page-chuveiro, .page-home, .page-service, .page-blog, .page-institucional) .header-actions .cta-whatsapp {
     width: 100%;
   }
 }
