@@ -9,13 +9,13 @@
   <link rel="apple-touch-icon" sizes="192x192" href="assets/img/logo192x192.png" />
 
 <!-- META DESCRIÇÃO: inserida logo abaixo do <title> dentro do <head> --> 
-<meta name="description" content="Instalador de TV em Santos com Milton Santos, instalador de TV profissional com mais de 20 anos de experiência em atendimento residencial." 
+<meta name="description" content="Instalação de TV em Santos com 20+ anos de experiência e nota 4,9 no Google. Monte seu orçamento no site, com desconto para 2+ TVs na primeira visita." 
 /> 
   <link rel="canonical" href="https://instaladortv.com/" />
   <meta property="og:url" content="https://instaladortv.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Instalador de TV em Santos" />
-  <meta property="og:description" content="Instalador de TV em Santos com Milton Santos, instalador de TV profissional com mais de 20 anos de experiência em atendimento residencial." /> <meta property="og:image" content="https://instaladortv.com/assets/img/instalador-tv-hero.jpg" />
+  <meta property="og:description" content="Instalação de TV em Santos com 20+ anos de experiência e nota 4,9 no Google. Monte seu orçamento no site, com desconto para 2+ TVs na primeira visita." /> <meta property="og:image" content="https://instaladortv.com/assets/img/instalador-tv-hero.jpg" />
     <meta property="og:image:width" content="1296" />
     <meta property="og:image:height" content="1616" />
     <meta property="og:image:type" content="image/jpeg" />
@@ -31,57 +31,118 @@
   gtag('js', new Date());
   gtag('config', 'G-SCXHV9K6XB');
 </script>
+<style>
+  .exp-bar{background:#f5cf64;color:#1c2c49;text-align:center;padding:8px 12px;font-size:.85rem;font-weight:700}
+  .exp-hero{background:linear-gradient(90deg,rgba(10,20,37,.94) 55%,rgba(10,20,37,.55)),url('assets/img/instalador-tv-hero.webp') right center/cover no-repeat;color:#fff;padding:24px 20px 30px}
+  .exp-wrap{max-width:1120px;margin:0 auto}
+  .exp-hero-grid{display:grid;gap:28px}
+  @media(min-width:860px){.exp-hero-grid{grid-template-columns:1.1fr .9fr;align-items:center}}
+  .exp-rating{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.95rem}
+  .exp-hero h1{font-size:2.65rem;line-height:1.08;margin:14px 0 12px;letter-spacing:-.01em}
+  .exp-hero p{font-size:1.1rem;opacity:.92}
+  .exp-badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+  .exp-badges span{background:rgba(255,255,255,.12);border-radius:8px;padding:6px 12px;font-size:.9rem;font-weight:600}
+  .exp-cta{display:block;width:100%;text-align:center;background:#f97316;color:#fff;font-weight:800;font-size:1.15rem;padding:18px 24px;border-radius:12px;border:0;cursor:pointer;text-decoration:none}
+  .exp-cta:hover{background:#ea580c}
+  .exp-cta-sub{display:block;margin-top:10px;font-size:.9rem;opacity:.85}
+  .exp-hero img{width:100%;height:auto;border-radius:16px}
+  .exp-section{padding:52px 20px}
+  .exp-section.alt{background:#f3f6fa}
+  .exp-kicker{letter-spacing:.12em;font-size:.8rem;font-weight:800;color:#b45309;text-transform:uppercase}
+  .exp-section h2{font-size:1.9rem;line-height:1.2;margin:8px 0 12px;color:#1c2c49}
+  .exp-lead{font-size:1.05rem;color:#334155;max-width:70ch}
+  .exp-grid{display:grid;gap:16px;margin-top:26px}
+  @media(min-width:760px){.exp-grid.c3{grid-template-columns:repeat(3,1fr)}.exp-grid.c2{grid-template-columns:repeat(2,1fr)}}
+  .exp-card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:22px}
+  .exp-num{font-weight:800;color:#f97316;font-size:1.1rem}
+  .exp-card h3{margin:6px 0 8px;color:#1c2c49;font-size:1.15rem}
+  .exp-card p{color:#475569}
+  .exp-banner{background:#1c2c49;color:#fff;border-radius:16px;padding:32px 26px;text-align:center}.exp-banner .exp-cta{width:auto;display:inline-block}
+  .exp-banner h2{color:#fff}
+  .exp-reviews .exp-card p{font-style:italic}
+  .exp-stars{color:#f59e0b;letter-spacing:2px}
+  details.exp-faq{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px 20px;margin-top:12px}
+  details.exp-faq summary{font-weight:700;color:#1c2c49;cursor:pointer}
+  details.exp-faq p{margin-top:10px;color:#475569}
+  .exp-final{background:linear-gradient(135deg,#1c2c49 0%,#0a1425 100%);color:#fff;text-align:center;padding:56px 20px}
+  .exp-final h2{color:#fff;font-size:2rem}.exp-final .exp-cta{width:auto;display:inline-block}
+  /* Estimador */
+  .est-overlay{position:fixed;inset:0;background:rgba(10,20,37,.72);display:none;align-items:flex-end;justify-content:center;z-index:1000}
+  .est-overlay.open{display:flex}
+  @media(min-width:700px){.est-overlay{align-items:center;padding:20px}}
+  .est-modal{font-size:.9rem;background:#fff;width:100%;max-width:620px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:22px 22px 26px}
+  @media(min-width:700px){.est-modal{border-radius:18px}}
+  .est-head{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:-22px;background:#fff;padding:14px 0 6px;z-index:2}
+  .est-head h2{font-size:1.15rem;color:#1c2c49;margin:0}
+  .est-close{background:none;border:0;font-size:1.6rem;cursor:pointer;color:#475569;line-height:1}
+  .est-progress{height:8px;background:#e2e8f0;border-radius:999px;margin:14px 0 6px;overflow:hidden}
+  .est-progress i{display:block;height:100%;background:#f97316;width:20%;transition:width .25s}
+  .est-step-label{font-size:.85rem;color:#64748b;font-weight:600}
+  .est-q{font-size:1.1rem;font-weight:800;color:#1c2c49;margin:16px 0 6px}
+  .est-help{color:#64748b;font-size:.85rem;margin-bottom:14px}
+  .est-options{display:grid;gap:10px}
+  .est-opt{border:2px solid #e2e8f0;border-radius:12px;padding:14px 16px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;text-align:left;font:inherit;width:100%}
+  .est-opt.sel{border-color:#f97316;background:#fff7ed}
+  .est-opt b{color:#1c2c49}
+  .est-opt .save{color:#15803d;font-weight:800;white-space:nowrap}
+  .est-opt .price{white-space:nowrap;color:#334155}
+  .est-opt s{color:#94a3b8;margin-right:6px}
+  .est-field{margin-top:14px}
+  .est-field label{display:block;font-weight:700;color:#1c2c49;margin-bottom:6px;font-size:.95rem}
+  .est-field input,.est-field select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:10px;font:inherit;background:#fff}
+  .est-check{display:flex;gap:10px;align-items:center;border:2px solid #e2e8f0;border-radius:12px;padding:13px 16px;cursor:pointer}
+  .est-check input{width:20px;height:20px;accent-color:#f97316}
+  .est-nav{display:flex;gap:10px;margin-top:22px}
+  .est-back{flex:0 0 auto;background:#f1f5f9;border:0;border-radius:999px;padding:14px 22px;font-weight:700;cursor:pointer;font:inherit;color:#334155}
+  .est-back:disabled{opacity:.45;cursor:default}
+  .est-next{flex:1;background:#f97316;color:#fff;border:0;border-radius:999px;padding:13px 20px;font-weight:800;cursor:pointer;font:inherit;font-size:.95rem}
+  .est-total{background:#1c2c49;color:#fff;border-radius:14px;padding:22px;text-align:center;margin:16px 0}
+  .est-total .lbl{opacity:.85;font-size:.9rem}
+  .est-total .val{font-size:2rem;font-weight:800}
+  .est-savings{display:inline-block;background:#15803d;color:#fff;border-radius:999px;padding:4px 14px;font-weight:700;font-size:.9rem;margin-top:8px}
+  .est-summary{color:#334155;background:#f3f6fa;border-radius:12px;padding:14px 16px;font-size:.9rem}
+  .est-wa{display:block;text-align:center;background:#25d366;color:#fff;font-weight:800;padding:16px;border-radius:999px;text-decoration:none;margin-top:16px;font-size:1.05rem}
+  .est-note{font-size:.85rem;color:#64748b;margin-top:12px;text-align:center}
+.exp-faq{border:1px solid #dbe4ef;border-radius:12px;padding:14px 18px;margin:10px 0;background:#fff}.exp-faq summary{font-weight:700;cursor:pointer}.exp-faq p{margin:10px 0 2px;color:#334155}
+.service-media{margin-top:26px;margin-bottom:26px}
+.exp-card .exp-num{display:inline-block;margin-right:8px}.exp-card .exp-num+h3{display:inline}
+.site-footer{background:#0a1425}
+main h2{font-family:'Lato','Roboto',Arial,sans-serif;font-size:1.35rem;font-weight:800;line-height:1.28;color:var(--azul-marinho)}
+main .section-navy h2,main .exp-banner h2,main .exp-final h2{color:#fff}
+.section-navy .exp-kicker,.exp-banner .exp-kicker,.exp-final .exp-kicker{color:#fbbf24}
+main .exp-section h2,main .exp-banner h2,main .exp-final h2{font-size:1.35rem}
+.exp-card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:22px;box-shadow:0 1px 3px rgba(15,23,42,.06)}
+.exp-section{padding:48px 20px}
+</style>
 </head>
-
 <body class="page-home">
-<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a><header class="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="brand-title">Instalador de TV em Santos</a>
-
-      <button
-        type="button"
-        class="menu-toggle"
-        aria-controls="header-right"
-        aria-expanded="false"
-        aria-label="Abrir menu de navegação"
-      >
-        ☰
-      </button>
-
-      <div id="header-right" class="header-right">
-        <nav id="main-nav" aria-label="Menu principal" class="main-nav">
-          <ul class="nav-list">
-            <li><a href="indexblog.html">Blog</a></li>
-            <li><a href="institucional/contatos.html">Contatos</a></li>
-            <li class="has-submenu">
-              <button
-                type="button"
-                class="submenu-toggle"
-                aria-expanded="false"
-                aria-haspopup="true"
-                aria-controls="submenu-servicos"
-              >
-                Serviços <span aria-hidden="true">▾</span>
-              </button>
-              <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
-                <li><a href="especialidades/instalar-configurar.html">Configuração de TV</a></li>
-                <li><a href="especialidades/instalar-suporte.html">Valor da Instalação</a></li>
-                <li><a href="especialidades/instalar-suporte-tv.html">Instalação de suporte</a></li>
-                <li><a href="especialidades/servico-instalar-tv.html">Serviço de instalação</a></li>
-              </ul>
-            </li>
-          </ul>
-        </nav>
-
-      </div>
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand-title">Instalador de TV em Santos</a>
+    <button type="button" class="menu-toggle" aria-controls="header-right" aria-expanded="false" aria-label="Abrir menu de navegação">☰</button>
+    <div id="header-right" class="header-right">
+      <nav id="main-nav" aria-label="Menu principal" class="main-nav">
+        <ul class="nav-list">
+          <li><a href="indexblog.html">Blog</a></li>
+          <li><a href="institucional/contatos.html">Contatos</a></li>
+          <li class="has-submenu">
+            <button type="button" class="submenu-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="submenu-servicos">Serviços <span aria-hidden="true">▾</span></button>
+            <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
+              <li><a href="especialidades/instalar-configurar.html">Configuração de TV</a></li>
+              <li><a href="especialidades/instalar-suporte.html">Valor da Instalação</a></li>
+              <li><a href="especialidades/instalar-suporte-tv.html">Instalação de suporte</a></li>
+              <li><a href="especialidades/servico-instalar-tv.html">Serviço de instalação</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
     </div>
-  </header>
+  </div>
+</header>
 
-    
-  <main id="main-content">
-
-<!-- SEÇÃO 1: PRIMEIRA DOBRA (HERO) -->
-    <section aria-labelledby="hero-title" class="section-band section-navy hero-section">
+<main id="main-content">
+<section aria-labelledby="hero-title" class="section-band section-navy hero-section">
       <div class="container hero-grid">
         <div class="hero-copy">
           <h1 id="hero-title">Instalador de TV em Santos</h1>
@@ -97,7 +158,7 @@
 
         <figure class="hero-photo-wrap">
           <picture><source srcset="assets/img/instalador-tv-hero-320w.webp 320w, assets/img/instalador-tv-hero-480w.webp 480w, assets/img/instalador-tv-hero-800w.webp 800w" sizes="(max-width: 480px) 320px, 340px" type="image/webp"><img
-            src="assets/img/instalador-tv-hero.jpg"
+            src="assets/img/instalador-tv-hero.webp"
             alt="foto: Milton - técnico instalador de TV em Santos SP"
             class="hero-photo" decoding="async" loading="eager" fetchpriority="high" width="1296" height="1616"></picture>
         </figure>
@@ -107,6 +168,7 @@
 <!-- SEÇÃO 2: RECONHECIMENTO DO PROBLEMA -->
     <section aria-labelledby="urgencia-title" class="section-band section-white">
       <div class="container">
+        <span class="exp-kicker">Instalação segura</span>
         <h2 id="urgencia-title">
           Não Arrisque Sua TV Nova com Instalações Improvisadas
         </h2>
@@ -123,30 +185,22 @@
 
     
 <!-- SEÇÃO 3: A SOLUÇÃO E ESCOPO -->
-    <section aria-labelledby="manutencao-title" class="section-band section-navy">
-      <div class="container">
-        <h2 id="manutencao-title">Instalação e Manutenção Técnica em Santos</h2>
-        <p>
-          Sob responsabilidade do técnico
-          especialista <strong>Milton Santos</strong>, o
-          atendimento reúne <strong>mais de 20 anos de experiência</strong>,
-          <strong>+2.000 TVs instaladas</strong> e <strong>+170 avaliações no Google</strong>.
-        </p>
-        <p>
-          O serviço segue normas técnicas de segurança elétrica e estrutural
-          (<strong>NBR 5410</strong> e <strong>NR-10</strong>), com nivelamento a laser, <strong>acabamento sem fios aparentes</strong> e garantia formal de 3 meses sobre a fixação e o nivelamento.
-        </p>
-        <p id="area-cobertura" class="bairros-box">
-          <strong>Bairros atendidos em Santos:</strong>
-          <a href="especialidades/instalador-tv-gonzaga.html">Gonzaga</a>,
-          <a href="especialidades/instalador-tv-ponta-da-praia-embare.html">Ponta da Praia e Embaré</a>,
-          Boqueirão, Marapé, Campo Grande, José Menino, Estuário e Pompeia.
-        </p>
+    <section class="exp-section">
+    <div class="exp-wrap">
+      <span class="exp-kicker">Do orçamento à entrega</span>
+      <h2>Uma Instalação Clara, do Começo ao Fim</h2>
+      <p class="exp-lead">Orçamento e horário confirmados antes. Na sua casa, conferimos tudo com você.</p>
+      <div class="exp-grid c3">
+        <div class="exp-card"><h3>Orçamento conhecido</h3><p>Parede, TV, suporte e fios combinados antes. Veja a <a href="especialidades/servico-instalar-tv.html">instalação de TV</a>.</p></div>
+        <div class="exp-card"><h3>Horário combinado</h3><p>Seg a sáb, 8h às 17h, em Santos.</p></div>
+        <div class="exp-card"><h3>Serviço conferido</h3><p>Nivelamento, teste e área limpa ao final.</p></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section aria-labelledby="servicos-title" class="section-band section-white">
+  <section aria-labelledby="servicos-title" class="section-band section-white">
       <div class="container">
+        <span class="exp-kicker">Serviços</span>
         <h2 id="servicos-title">Serviços Especializados de Instalação de TV em Santos</h2>
 
         <article class="service-item">
@@ -171,11 +225,7 @@
             <p>
               Se você ainda está decidindo onde a TV vai ficar, veja em detalhes como funciona a
               <a href="especialidades/servico-instalar-tv.html">instalação de TV na parede, painel e drywall</a>
-              em Santos: avaliação da superfície, escolha do suporte conforme tamanho e peso do
-              aparelho, marcação nivelada, organização dos cabos e orientação de uso ao final do
-              serviço, tudo feito em domicílio, com orçamento gratuito pelo WhatsApp antes do
-              agendamento e sem taxa de deslocamento nos bairros atendidos da cidade, em horário
-              combinado de segunda a sábado.
+              em Santos.
             </p>
           </div>
           <div class="service-media">
@@ -207,14 +257,13 @@
           </div>
         </article>
 
-        <h3>Bairros Atendidos e Valores da Instalação em Santos</h3>
+        <article class="service-item">
+          <div class="service-body">
+            <h3>Bairros Atendidos e Valores da Instalação em Santos</h3>
         <p>
-          O atendimento é feito em domicílio nos principais bairros de Santos, com
-          orçamento gratuito pelo WhatsApp e
-          sem taxa de deslocamento na área atendida. Veja como funciona a
-          instalação no <a href="especialidades/instalador-tv-gonzaga.html">Gonzaga</a> e na
+          O atendimento é feito em domicílio nos principais bairros de Santos: <a href="especialidades/instalador-tv-gonzaga.html">Gonzaga</a> e na
           <a href="especialidades/instalador-tv-ponta-da-praia-embare.html">Ponta da Praia e no Embaré</a>;
-          Boqueirão, Marapé, Campo Grande, José Menino, Estuário e Pompeia também são atendidos,
+          Boqueirão, Marapé, Campo Grande, José Menino, Estuário e Pompeia também são atendidos — veja <a href="especialidades/instalar-configurar.html">instalação e configuração</a> —,
           de <strong>segunda a sábado, das 8h às 17h</strong>.
         </p>
         <p>
@@ -232,15 +281,38 @@
           Informe o <strong>tamanho da sua TV</strong> e o bairro e receba o
           <strong>orçamento fechado na hora</strong>, com ou sem o suporte incluso.
         </p>
-        <p>
-          <a class="cta-whatsapp" href="https://api.whatsapp.com/send?phone=5513991171478&amp;text=Ol%C3%A1!%20Achei%20seu%20site%20no%20Google%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20instala%C3%A7%C3%A3o%20de%20TV.">Pedir orçamento no WhatsApp</a>
-        </p>
+          </div>
+        </article>
       </div>
     </section>
 
 <!-- SEÇÃO 4: AUTORIDADE E PROVA SOCIAL -->
-    <section aria-labelledby="avaliacoes-title" class="section-band section-navy">
+    <section class="exp-section">
+    <div class="exp-wrap">
+      <div class="exp-banner">
+        <span class="exp-kicker">Várias TVs</span>
+        <h2>Instale Várias TVs numa Visita Só e Economize</h2>
+        <p>Uma visita, mais ambientes prontos. O desconto entra sozinho na estimativa.</p>
+        <p style="margin-top:18px"><button class="exp-cta" data-open-est>Obtenha um desconto</button></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="exp-section alt">
+    <div class="exp-wrap">
+      <span class="exp-kicker">Os detalhes fazem a diferença</span>
+      <h2>Por Que Chamar o Instalador de TV em Santos?</h2>
+      <div class="exp-grid c3">
+        <div class="exp-card"><h3>Instalação cuidadosa</h3><p>Posição confirmada com você antes de furar, em <a href="especialidades/instalar-suporte-tv.html">parede, painel ou drywall</a>.</p></div>
+        <div class="exp-card"><h3>Preço claro, combinado antes</h3><p>Valor estimado antes da visita, sem taxa escondida. Confira a <a href="especialidades/instalar-suporte.html">tabela de preços</a>.</p></div>
+        <div class="exp-card"><h3>Quem atende é o Milton</h3><p>20+ anos, +2.000 TVs, nota 4,9 no Google.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="avaliacoes-title" class="section-band section-navy">
       <div class="container">
+        <span class="exp-kicker">Avaliações de clientes</span>
         <h2 id="avaliacoes-title">O Que Dizem Nossos Clientes</h2>
         <p class="rating-summary">⭐⭐⭐⭐⭐ 4,9/5 no Google</p>
         <p>
@@ -320,137 +392,25 @@
         </div>
     </section>
 
-<!-- SEÇÃO 5: COMO FUNCIONA (PASSO A PASSO) -->
-    <section aria-labelledby="contratar-title" class="section-band section-white">
-      <div class="container contratar-grid">
-        <div class="contratar-steps">
-          <h2 id="contratar-title">Como Agendar a Instalação da sua TV em Santos (4 passos simples):</h2>
-          <ol>
-            <li>
-              <strong>Contato Rápido:</strong> Clique no botão do WhatsApp e informe o tamanho da sua
-              TV.
-            </li>
-            <li>
-              <strong>Orçamento na Hora:</strong> Receba um orçamento transparente (com ou sem suporte
-              incluso).
-            </li>
-            <li>
-              <strong>Agendamento Flexível:</strong> Escolha o melhor horário de segunda a sábado,
-              das 8h às 17h.
-            </li>
-            <li>
-              <strong>Instalação Limpa e Garantida:</strong> Execução em cerca de 1h30 com
-              nivelamento a laser, organização de cabos e configuração dos seus apps.
-            </li>
-          </ol>
-        </div>
-
-        <aside class="card-container" aria-label="Solicite um orçamento de instalação de TV em Santos">
-          <!-- SVG de Linhas Decorativas de Fundo -->
-          <svg class="bg-lines" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="450" cy="250" r="200" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" />
-            <circle cx="450" cy="250" r="320" stroke="#ffffff" stroke-width="1" />
-          </svg>
-
-          <!-- Ícone de TV Decorativo de Fundo -->
-          <div class="bg-tv-icon" aria-hidden="true">
-            <svg class="svg-inline" width="180" height="180" viewBox="0 0 640 512" aria-hidden="true"><path fill="currentColor" d="M64 64l0 288 512 0 0-288L64 64zM0 64C0 28.7 28.7 0 64 0L576 0c35.3 0 64 28.7 64 64l0 288c0 35.3-28.7 64-64 64L64 416c-35.3 0-64-28.7-64-64L0 64zM128 448l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-384 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg>
-            <svg class="svg-inline check-overlay" width="70" height="70" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg>
-          </div>
-
-          <!-- Conteúdo Principal -->
-          <div class="content">
-            <h3 class="title">Solicite um Orçamento de Instalação de TV</h3>
-
-            <p class="description">
-              Orçamento gratuito!
-            </p>
-
-            <div class="buttons-wrapper">
-              <a
-                href="https://api.whatsapp.com/send?phone=5513991171478&text=Ol%C3%A1!%20Achei%20seu%20contato%20no%20Google%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20instala%C3%A7%C3%A3o%20de%20TV."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-whatsapp"
-              >
-                <svg class="svg-inline fa-lg" width="20" height="20" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
-                Chamar no WhatsApp
-              </a>
-
-              <a href="tel:13991171478" class="btn btn-phone">
-                <svg class="svg-inline" width="15" height="15" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
-                Falar com o técnico
-              </a>
-            </div>
-
-            <div class="footer-info">
-              <svg class="svg-inline" width="14" height="14" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"/></svg>
-              <span>Seg à Sáb · 8h às 17h · resposta rápida no horário comercial</span>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>   
-
-<!-- SEÇÃO 6: QUEBRA DE OBJEÇÕES E FAQ -->
-    <section aria-labelledby="faq-title" class="section-band section-navy">
-      <div class="container">
-        <h2 id="faq-title">Perguntas Frequentes (FAQ)</h2>
-
-        <article class="faq-item">
-          <h3><em>1. Preciso comprar o suporte antes de chamar?</em></h3>
-          <p>
-            Não necessariamente. Você pode informar pelo WhatsApp se já possui o suporte ou
+<section class="exp-section"><div class="exp-wrap">
+<span class="exp-kicker">Dúvidas frequentes</span><h2>Perguntas Frequentes</h2>
+<details class="exp-faq"><summary><em>Preciso comprar o suporte antes de chamar?</em></summary><p>Não necessariamente. Você pode informar pelo WhatsApp se já possui o suporte ou
             solicitar a consultoria e o fornecimento de um <strong>suporte certificado compatível</strong> com o
-            padrão VESA e o peso da sua TV.
-          </p>
-        </article>
-
-        <article class="faq-item">
-          <h3><em>2. Como funciona o orçamento e o agendamento?</em></h3>
-          <p>
-            O orçamento é feito previamente pelo WhatsApp (13) 99117-1478 com base no
+            padrão VESA e o peso da sua TV.</p></details>
+<details class="exp-faq"><summary><em>Como funciona o orçamento e o agendamento?</em></summary><p>O orçamento é feito previamente pelo WhatsApp (13) 99117-1478 com base no
             tamanho/modelo da TV e no tipo de superfície. O atendimento acontece de segunda a
             sábado, das 8h às 17h, com possibilidade de agendamento para o mesmo dia conforme
-            disponibilidade.
-          </p>
-        </article>
-
-        <article class="faq-item">
-          <h3><em>3. Quais são as formas de pagamento?</em></h3>
-          <p>
-            O pagamento pode ser feito por Pix, dinheiro ou cartão de crédito.
-          </p>
-        </article>
-
-        <article class="faq-item">
-          <h3><em>4. Quanto tempo demora o serviço de instalação de uma TV?</em></h3>
-          <p>
-            Em média, uma instalação padrão — incluindo a marcação a laser, a fixação segura do
-            suporte na parede e a organização básica dos cabos — leva entre 1 hora e 1 hora e meia.
-          </p>
-        </article>
-
-        <article class="faq-item">
-          <h3><em>5. O serviço tem garantia e emissão de Nota Fiscal?</em></h3>
-          <p>
-            Sim. Oferecemos <strong>garantia formal de 3 meses</strong> sobre a fixação e o nivelamento, com emissão
-            de recibo de prestação de serviço (mediante solicitação prévia no orçamento).
-          </p>
-        </article>
-
-        <article class="faq-item">
-          <h3><em>6. Existe cobrança de taxa de visita?</em></h3>
-          <p>
-            Não cobramos taxa de deslocamento para atendimentos nos bairros de cobertura em Santos.
-            O orçamento é 100% gratuito via WhatsApp.
-          </p>
-        </article>
-      </div>
-    </section>
-
-<!-- SEÇÃO 7: CTA FINAL E RODAPÉ DE CONFIANÇA -->
-    <section aria-labelledby="chamada-final-title" class="section-band section-white">
+            disponibilidade.</p></details>
+<details class="exp-faq"><summary><em>Quais são as formas de pagamento?</em></summary><p>O pagamento pode ser feito por Pix, dinheiro ou cartão de crédito.</p></details>
+<details class="exp-faq"><summary><em>Quanto tempo demora o serviço de instalação de uma TV?</em></summary><p>Em média, uma instalação padrão — incluindo a marcação a laser, a fixação segura do
+            suporte na parede e a organização básica dos cabos — leva entre 1 hora e 1 hora e meia.</p></details>
+<details class="exp-faq"><summary><em>O serviço tem garantia e emissão de Nota Fiscal?</em></summary><p>Sim. Oferecemos <strong>garantia formal de 3 meses</strong> sobre a fixação e o nivelamento, com emissão
+            de recibo de prestação de serviço (mediante solicitação prévia no orçamento).</p></details>
+<details class="exp-faq"><summary><em>Existe cobrança de taxa de visita?</em></summary><p>Não cobramos taxa de deslocamento para atendimentos nos bairros de cobertura em Santos.
+            O orçamento é 100% gratuito via WhatsApp.</p></details>
+<details class="exp-faq"><summary>Como funciona o desconto de várias TVs?</summary><p>Na primeira visita, o desconto é aplicado automaticamente no estimador: R$ 20 para 2 TVs, R$ 45 para 3 TVs e R$ 75 para 4 ou mais TVs. Confirmamos o valor final com o orçamento completo.</p></details>
+</div></section>
+<section aria-labelledby="chamada-final-title" class="section-band section-white">
       <div class="container">
         <h2 id="chamada-final-title">Instalador de TV em Santos</h2>
         <p><strong>Sua TV instalada com segurança</strong>, sem fios aparentes e pronta para usar.</p>
@@ -461,8 +421,16 @@
         </div>
       </div>
     </section>
-  </main>
+<section class="exp-final">
+    <div class="exp-wrap">
+      <span class="exp-kicker">Peça seu orçamento</span>
+      <h2>Peça Sua Estimativa de Instalação</h2>
+      <p>Responda ao breve questionário e envie o resumo para o nosso WhatsApp.</p>
+      <p style="margin-top:20px"><button class="exp-cta" data-open-est>Obtenha um desconto</button></p>
+    </div>
+  </section>
 
+</main>
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-brand">
@@ -504,7 +472,148 @@
     </p>
   </footer>
 
-<script type="application/ld+json">{
+
+<div class="est-overlay" id="estOverlay" role="dialog" aria-modal="true" aria-labelledby="estTitle">
+  <div class="est-modal">
+    <div class="est-head">
+      <h2 id="estTitle">Construtor de estimativas</h2>
+      <button class="est-close" id="estClose" aria-label="Fechar">×</button>
+    </div>
+    <div class="est-progress"><i id="estBar"></i></div>
+    <div class="est-step-label" id="estStepLabel">Etapa 1 de 5</div>
+    <div id="estBody"></div>
+    <div class="est-nav">
+      <button class="est-back" id="estBack">Voltar</button>
+      <button class="est-next" id="estNext">Continuar</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+<script>
+(function(){
+  var DESC_4MAIS = 75; // desconto 4+ TVs na primeira visita
+  var SUPORTES = {'Já tenho o suporte':0,'Incluir suporte fixo':65,'Incluir suporte articulado':270};
+  var EXTRAS = {'Instalar soundbar':100,'Retirar TV antiga do suporte':50};
+  var DESC_MULTI = {2:20, 3:45}; // desconto 2+ TVs na primeira visita
+  var FAIXAS = [
+    {label:'32 a 43 polegadas', preco:160, cartao:170, max:43},
+    {label:'50 a 55 polegadas', preco:170, cartao:180, max:55},
+    {label:'60 a 65 polegadas', preco:185, cartao:200, max:65},
+    {label:'70 a 75 polegadas', preco:330, cartao:360, max:75},
+    {label:'80 a 85 polegadas', preco:480, cartao:500, max:999}
+  ];
+  var state = {step:1, qtd:1, tamanhos:[55], parede:'Alvenaria', suporte:'Já tenho o suporte', extras:[], apenasTV:false, nome:'', bairro:''};
+  var overlay=document.getElementById('estOverlay'), body=document.getElementById('estBody'),
+      bar=document.getElementById('estBar'), label=document.getElementById('estStepLabel'),
+      back=document.getElementById('estBack'), next=document.getElementById('estNext');
+  function brl(v){return 'R$ '+v.toFixed(2).replace('.',',');}
+  function faixaDe(pol){for(var i=0;i<FAIXAS.length;i++){if(pol<=FAIXAS[i].max)return FAIXAS[i];}return FAIXAS[FAIXAS.length-1];}
+  function calc(){
+    var base=0, descPix=0; for(var i=0;i<state.qtd;i++){var f=faixaDe(state.tamanhos[i]||55);base+=f.preco;descPix+=f.cartao-f.preco;}
+    var descMulti=state.qtd>=4?DESC_4MAIS:(DESC_MULTI[state.qtd]||0);
+    var extrasTotal=(SUPORTES[state.suporte]||0);
+    state.extras.forEach(function(e){extrasTotal+=EXTRAS[e]||0;});
+    return {base:base, descPix:descPix, descMulti:descMulti, extrasTotal:extrasTotal, total:base+extrasTotal-descMulti};
+  }
+  function optBtn(sel, main, right, attrs){
+    return '<button type="button" class="est-opt'+(sel?' sel':'')+'" '+attrs+'><span>'+main+'</span>'+(right?'<span class="save">'+right+'</span>':'')+'</button>';
+  }
+  function render(){
+    bar.style.width=(state.step*20)+'%';
+    label.textContent='Etapa '+state.step+' de 5';
+    back.disabled = state.step===1;
+    next.style.display = state.step===5 ? 'none' : '';
+    var h='';
+    if(state.step===1){
+      h='<div class="est-q">Quantas TVs vamos instalar?</div><div class="est-help">Na primeira visita, 2 ou mais TVs têm desconto automático.</div><div class="est-options">'
+        +optBtn(state.qtd===1,'<b>1 TV</b> — um ambiente','','data-qtd="1"')
+        +optBtn(state.qtd===2,'<b>2 TVs</b>','Economize R$ 20 na 1ª visita','data-qtd="2"')
+        +optBtn(state.qtd===3,'<b>3 TVs</b>','Economize R$ 45 na 1ª visita','data-qtd="3"')
+        +optBtn(state.qtd>=4,'<b>4 ou mais TVs</b>','Economize R$ 75 na 1ª visita','data-qtd="4"')
+        +'</div><div class="est-field"><label for="estQtd">Quantidade exata de TVs</label><input id="estQtd" type="number" min="1" max="10" value="'+state.qtd+'"></div>';
+    } else if(state.step===2){
+      h='<div class="est-q">Qual o tamanho de cada TV?</div><div class="est-help">Informe o tamanho de cada TV. O desconto de 2+ TVs na primeira visita entra no total final.</div>';
+      while(state.tamanhos.length<state.qtd)state.tamanhos.push(55);
+      for(var i=0;i<state.qtd;i++){
+        var v=state.tamanhos[i]||55;
+        h+='<div class="est-field"><label for="estTam'+i+'">TV '+(i+1)+' — tamanho (polegadas) · faixa '+faixaDe(v).label+'</label><input id="estTam'+i+'" data-tam="'+i+'" type="number" min="24" max="98" value="'+v+'"></div>';
+      }
+    } else if(state.step===3){
+      var paredes=['Alvenaria','Drywall (gesso)','Painel de madeira','Não sei'];
+      var suportes=['Já tenho o suporte','Incluir suporte fixo','Incluir suporte articulado'];
+      h='<div class="est-q">Parede e suporte</div><div class="est-help">Escolha o tipo de parede e se devemos levar o suporte. </div>'
+        +'<div class="est-field"><label for="estParede">Tipo de parede</label><select id="estParede">'
+        +paredes.map(function(p){return '<option'+(p===state.parede?' selected':'')+'>'+p+'</option>';}).join('')+'</select></div>'
+        +'<div class="est-field"><label for="estSuporte">Suporte</label><select id="estSuporte">'
+        +suportes.map(function(p){return '<option value="'+p+'"'+(p===state.suporte?' selected':'')+'>'+p+(SUPORTES[p]?' (+ '+brl(SUPORTES[p])+')':'')+'</option>';}).join('')+'</select></div>';
+    } else if(state.step===4){
+      var extras=['Instalar soundbar','Retirar TV antiga do suporte'];
+      var apenasTV='<label class="est-check"><input type="checkbox" data-apenas-tv'+(state.apenasTV?' checked':'')+'> Vou instalar apenas a TV</label>';
+      h='<div class="est-q">Extras</div><div class="est-help">Adicione o que mais precisar na visita. </div>'
+        +'<div class="est-field"><label>Extras</label><div class="est-options">'
+        +extras.map(function(e){return '<label class="est-check"><input type="checkbox" data-extra="'+e+'"'+(state.extras.indexOf(e)>=0?' checked':'')+'> '+e+' <strong>(+ '+brl(EXTRAS[e])+')</strong></label>';}).join('')
+        +apenasTV+'</div></div>';
+    } else {
+      var c=calc();
+      var resumo=state.qtd+(state.qtd===1?' TV':' TVs')+' ('+state.tamanhos.slice(0,state.qtd).map(function(p){return p+'"';}).join(', ')+'), parede: '+state.parede+', '+state.suporte.toLowerCase()+(state.extras.length?'; extras: '+state.extras.join(', ').toLowerCase():'');
+      h='<div class="est-q">Sua estimativa</div>'
+        +'<div class="est-total"><div class="lbl">Total no pagamento Pix/dinheiro</div><div class="val">'+brl(c.total)+'</div>'
+        +'<span class="est-savings">Você economiza '+brl(c.descPix+c.descMulti)+' no Pix/dinheiro'+(c.descMulti?' (inclui desconto de '+brl(c.descMulti)+' de 2+ TVs na 1ª visita)':'')+'</span>'
+        +'</div>'
+        +'<div class="est-summary">'+resumo+'</div>'
+        +'<div class="est-field"><label for="estNome">Seu nome</label><input id="estNome" type="text" autocomplete="name" value="'+state.nome+'"></div>'
+        +'<div class="est-field"><label for="estBairro">Bairro em Santos</label><input id="estBairro" type="text" value="'+state.bairro+'"></div>'
+        +'<a class="est-wa" id="estWa" href="#" target="_blank" rel="noopener noreferrer">Enviar estimativa no WhatsApp</a>'
+        +'<div class="est-note">Sem pagamento aqui. Confirmamos valor, bairro e horário na conversa.</div>';
+    }
+    body.innerHTML=h;
+    bind();
+  }
+  function bind(){
+    body.querySelectorAll('[data-qtd]').forEach(function(b){b.addEventListener('click',function(){state.qtd=parseInt(b.dataset.qtd,10);render();});});
+    var q=document.getElementById('estQtd');
+    if(q)q.addEventListener('change',function(){state.qtd=Math.max(1,Math.min(10,parseInt(q.value,10)||1));render();});
+    body.querySelectorAll('[data-tam]').forEach(function(inp){inp.addEventListener('change',function(){state.tamanhos[parseInt(inp.dataset.tam,10)]=parseInt(inp.value,10)||55;render();});});
+    var p=document.getElementById('estParede'); if(p)p.addEventListener('change',function(){state.parede=p.value;});
+    var s=document.getElementById('estSuporte'); if(s)s.addEventListener('change',function(){state.suporte=s.value;});
+    body.querySelectorAll('[data-extra]').forEach(function(ch){ch.addEventListener('change',function(){
+      if(ch.checked){state.extras.push(ch.dataset.extra);state.apenasTV=false;render();}
+      else state.extras=state.extras.filter(function(e){return e!==ch.dataset.extra;});
+    });});
+    var at=document.querySelector('[data-apenas-tv]');
+    if(at)at.addEventListener('change',function(){state.apenasTV=at.checked;if(at.checked)state.extras=[];render();});
+    var wa=document.getElementById('estWa');
+    if(wa)wa.addEventListener('click',function(){
+      state.nome=(document.getElementById('estNome')||{}).value||'';
+      state.bairro=(document.getElementById('estBairro')||{}).value||'';
+      var c=calc();
+      var tams=state.tamanhos.slice(0,state.qtd).map(function(p){return p+'"';});
+      var listaTams=tams.length>1?tams.slice(0,-1).join(', ')+' e '+tams[tams.length-1]:tams[0];
+      var suporteMsg=state.suporte==='Já tenho o suporte'?'Já tenho':state.suporte;
+      var msg='Olá! Montei meu orçamento no site.\n'
+        +'TVs: '+String(state.qtd).padStart(2,'0')+' ('+listaTams+')\n'
+        +'Parede: '+state.parede+'\n'
+        +'Suporte: '+suporteMsg+'\n'
+        +(state.extras.length?'Extras: '+state.extras.join(', ')+'\n':'')
+        +'Total no pagamento Pix/dinheiro: '+brl(c.total)
+        +(state.nome?'\nNome: '+state.nome:'')+(state.bairro?'\nBairro: '+state.bairro:'');
+      if(window.gtag)gtag('event','estimador_enviou_whatsapp',{value:c.total,currency:'BRL'});wa.href='https://api.whatsapp.com/send?phone=5513991171478&text='+encodeURIComponent(msg);
+    });
+  }
+  var lastFocus=null;
+  function open(){lastFocus=document.activeElement;overlay.classList.add('open');state.step=1;render();var c=document.getElementById('estClose');if(c)c.focus();if(window.gtag)gtag('event','estimador_abriu');}
+  function close(){overlay.classList.remove('open');if(lastFocus)lastFocus.focus();}
+  document.querySelectorAll('[data-open-est]').forEach(function(b){b.addEventListener('click',open);});
+  document.getElementById('estClose').addEventListener('click',close);
+  overlay.addEventListener('click',function(e){if(e.target===overlay)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  back.addEventListener('click',function(){if(state.step>1){state.step--;render();}});
+  next.addEventListener('click',function(){if(state.step<5){state.step++;render();if(state.step===5&&window.gtag)gtag('event','estimador_concluiu');}});
+})();
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -694,12 +803,20 @@
             "@type": "Answer",
             "text": "Não cobramos taxa de deslocamento para atendimentos nos bairros de cobertura em Santos. O orçamento é 100% gratuito via WhatsApp."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o desconto de várias TVs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na primeira visita, o desconto é aplicado automaticamente no estimador: R$ 20 para 2 TVs, R$ 45 para 3 TVs e R$ 75 para 4 ou mais TVs. Confirmamos o valor final com o orçamento completo."
+          }
         }
       ]
     }
   ]
-}</script>
-<script src="assets/js/main.js" defer></script>
+}
+</script>
 <script>
 document.addEventListener('click', function (e) {
   var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
@@ -710,4 +827,3 @@ document.addEventListener('click', function (e) {
 </script>
 </body>
 </html>
-
