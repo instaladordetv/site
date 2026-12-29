@@ -57,7 +57,8 @@
   .exp-num{font-weight:800;color:#f97316;font-size:1.1rem}
   .exp-card h3{margin:6px 0 8px;color:#1c2c49;font-size:1.15rem}
   .exp-card p{color:#475569}
-  .exp-banner{background:#1c2c49;color:#fff;border-radius:16px;padding:32px 26px;text-align:center}.exp-banner .exp-cta{width:auto;display:inline-block}
+  .exp-table-wrap{overflow-x:auto;margin:18px 0}.exp-table{width:100%;border-collapse:collapse;font-size:.95rem}.exp-table th{background:#112d5b;color:#fff;text-align:left;padding:10px 12px}.exp-table td{padding:10px 12px;border-bottom:1px solid #dbe2ef}.exp-table tbody tr:nth-child(even){background:#f2f5fa}
+.exp-banner{background:#1c2c49;color:#fff;border-radius:16px;padding:32px 26px;text-align:center}.exp-banner .exp-cta{width:auto;display:inline-block}
   .exp-banner h2{color:#fff}
   .exp-reviews .exp-card p{font-style:italic}
   .exp-stars{color:#f59e0b;letter-spacing:2px}
@@ -198,6 +199,17 @@ main .exp-section h2,main .exp-banner h2,main .exp-final h2{font-size:1.35rem}
     </div>
   </section>
 
+    <section class="exp-section">
+    <div class="exp-wrap">
+      <div class="exp-banner">
+        <span class="exp-kicker">Várias TVs</span>
+        <h2>Instale Várias TVs numa Visita Só e Economize</h2>
+        <p>Uma visita, mais ambientes prontos. O desconto entra sozinho na estimativa.</p>
+        <p style="margin-top:18px"><button class="exp-cta" data-open-est>Obtenha um desconto</button></p>
+      </div>
+    </div>
+  </section>
+
   <section aria-labelledby="servicos-title" class="section-band section-white">
       <div class="container">
         <span class="exp-kicker">Serviços</span>
@@ -259,24 +271,37 @@ main .exp-section h2,main .exp-banner h2,main .exp-final h2{font-size:1.35rem}
 
         <article class="service-item">
           <div class="service-body">
-            <h3>Bairros Atendidos e Valores da Instalação em Santos</h3>
+            <h3>Bairros Atendidos em Santos</h3>
         <p>
           O atendimento é feito em domicílio nos principais bairros de Santos: <a href="especialidades/instalador-tv-gonzaga.html">Gonzaga</a> e na
           <a href="especialidades/instalador-tv-ponta-da-praia-embare.html">Ponta da Praia e no Embaré</a>;
           Boqueirão, Marapé, Campo Grande, José Menino, Estuário e Pompeia também são atendidos — veja <a href="especialidades/instalar-configurar.html">instalação e configuração</a> —,
           de <strong>segunda a sábado, das 8h às 17h</strong>.
         </p>
+          </div>
+        </article>
+
+        <article class="service-item">
+          <div class="service-body">
+            <h3>Valores da Instalação em Santos</h3>
         <p>
           Valores da <strong>instalação padrão de TV na parede</strong>, conforme a
           <a href="especialidades/instalar-suporte.html">tabela de preços completa</a>:
         </p>
-        <ul>
-          <li>TVs de 32" a 43": <strong>a partir de R$ 160,00</strong> no Pix/dinheiro (R$ 170,00 no cartão 1x);</li>
-          <li>TVs de 50" a 55": <strong>R$ 170,00</strong> no Pix/dinheiro (R$ 180,00 no cartão 1x);</li>
-          <li>TVs de 60" a 65": <strong>R$ 185,00</strong> no Pix/dinheiro (R$ 200,00 no cartão 1x);</li>
-          <li>TVs de 70" a 75": <strong>R$ 330,00</strong> no Pix/dinheiro (R$ 360,00 no cartão 1x);</li>
-          <li>TVs de 80" a 85": <strong>R$ 480,00</strong> no Pix/dinheiro (R$ 500,00 no cartão 1x).</li>
-        </ul>
+        <div class="exp-table-wrap"><table class="exp-table">
+          <thead><tr><th>Serviço</th><th>Pix/dinheiro</th><th>Cartão 1x</th></tr></thead>
+          <tbody>
+            <tr><td>Instalação de TV de 32" a 43"</td><td><strong>a partir de R$ 160,00</strong></td><td>R$ 170,00</td></tr>
+            <tr><td>Instalação de TV de 50" a 55"</td><td><strong>R$ 170,00</strong></td><td>R$ 180,00</td></tr>
+            <tr><td>Instalação de TV de 60" a 65"</td><td><strong>R$ 185,00</strong></td><td>R$ 200,00</td></tr>
+            <tr><td>Instalação de TV de 70" a 75"</td><td><strong>R$ 330,00</strong></td><td>R$ 360,00</td></tr>
+            <tr><td>Instalação de TV de 80" a 85"</td><td><strong>R$ 480,00</strong></td><td>R$ 500,00</td></tr>
+            <tr><td>Suporte fixo</td><td><strong>R$ 65,00</strong></td><td>—</td></tr>
+            <tr><td>Suporte articulado</td><td><strong>R$ 270,00</strong></td><td>—</td></tr>
+            <tr><td>Instalação de soundbar</td><td><strong>R$ 100,00</strong></td><td>—</td></tr>
+            <tr><td>Retirada de TV antiga</td><td><strong>R$ 50,00</strong></td><td>—</td></tr>
+          </tbody>
+        </table></div>
         <p>
           Informe o <strong>tamanho da sua TV</strong> e o bairro e receba o
           <strong>orçamento fechado na hora</strong>, com ou sem o suporte incluso.
@@ -290,10 +315,10 @@ main .exp-section h2,main .exp-banner h2,main .exp-final h2{font-size:1.35rem}
     <section class="exp-section">
     <div class="exp-wrap">
       <div class="exp-banner">
-        <span class="exp-kicker">Várias TVs</span>
-        <h2>Instale Várias TVs numa Visita Só e Economize</h2>
-        <p>Uma visita, mais ambientes prontos. O desconto entra sozinho na estimativa.</p>
-        <p style="margin-top:18px"><button class="exp-cta" data-open-est>Obtenha um desconto</button></p>
+        <span class="exp-kicker">1 TV</span>
+        <h2>Calcule Meu Orçamento para 1 TV</h2>
+        <p>Responda ao breve questionário e veja a estimativa na hora.</p>
+        <p style="margin-top:18px"><button class="exp-cta" data-open-est>Calcular Estimativa</button></p>
       </div>
     </div>
   </section>
