@@ -634,7 +634,7 @@ main .exp-section h2,main .exp-banner h2,main .exp-final h2{font-size:1.35rem}
   var lastFocus=null;
   function open(){lastFocus=document.activeElement;overlay.classList.add('open');state.step=1;render();var c=document.getElementById('estClose');if(c)c.focus();if(window.gtag)gtag('event','estimador_abriu');}
   function close(){overlay.classList.remove('open');if(lastFocus)lastFocus.focus();}
-  document.querySelectorAll('[data-open-est]').forEach(function(b){b.addEventListener('click',open);});
+  if(location.hash==='#estimador')open();document.querySelectorAll('[data-open-est]').forEach(function(b){b.addEventListener('click',open);});
   document.getElementById('estClose').addEventListener('click',close);
   overlay.addEventListener('click',function(e){if(e.target===overlay)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
