@@ -429,12 +429,15 @@
       "@id": "https://instaladortv.com/#business",
       "name": "Instalador de TV em Santos",
       "url": "https://instaladortv.com/",
+      "image": "https://instaladortv.com/assets/img/instalador-tv-hero.jpg",
       "telephone": "+55-13-99117-1478",
       "priceRange": "$$",
-      "description": "Instalador de TV na Ponta da Praia e no Embaré, Santos: fixação em alvenaria e drywall, painel ripado, configuração de Smart TV e garantia de 3 meses.",
+      "description": "Instalação segura de TV em parede, painel ou drywall com nivelamento a laser e acabamento sem fios aparentes. Agendamento conforme disponibilidade em Santos.",
       "founder": {
         "@type": "Person",
+        "@id": "https://instaladortv.com/#milton-santos",
         "name": "Milton Santos",
+        "url": "https://instaladortv.com/institucional/quem-somos",
         "jobTitle": "Técnico Especialista em Instalação de TV"
       },
       "address": {
@@ -443,28 +446,18 @@
         "addressLocality": "Santos",
         "addressRegion": "SP",
         "postalCode": "11045-050",
-        "addressCountry": "BR"
+        "addressCountry": "BR",
+        "addressNeighborhood": "Boqueirão"
       },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -23.96612982,
-        "longitude": -46.32258521
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "178"
-      },
-      "sameAs": [
-        "https://maps.app.goo.gl/m4Hk9V1aQcHLCVRU8",
-        "https://www.instagram.com/instaladordetvemsantos",
-        "https://www.instagram.com/instalador_tv",
-        "https://www.facebook.com/tvinstalador"
-      ],
       "areaServed": [
         {
           "@type": "City",
-          "name": "Santos"
+          "name": "Santos",
+          "sameAs": "https://www.wikidata.org/wiki/Q81823"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Gonzaga"
         },
         {
           "@type": "Neighborhood",
@@ -473,6 +466,38 @@
         {
           "@type": "Neighborhood",
           "name": "Embaré"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Boqueirão"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Marapé"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Campo Grande"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "José Menino"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Estuário"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Pompeia"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Aparecida"
+        },
+        {
+          "@type": "Neighborhood",
+          "name": "Vila Belmiro"
         }
       ],
       "openingHoursSpecification": [
@@ -493,14 +518,14 @@
       "paymentAccepted": "Pix, Dinheiro, Cartão de Crédito",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Serviços de Instalação de TV",
+        "name": "Serviços de Instalação e Configuração de TV",
         "itemListElement": [
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
               "name": "Instalação de Suporte de TV",
-              "description": "Instalação de suporte fixo, inclinável ou articulado para TV em parede de alvenaria, painel de madeira e drywall com nivelamento a laser."
+              "description": "Instalação de suporte fixo, inclinável ou articulado para TV em parede, painel de madeira e drywall com nivelamento a laser."
             }
           },
           {
@@ -508,11 +533,91 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Configuração de Smart TV",
-              "description": "Conexão à internet (Wi-Fi ou cabo), instalação de aplicativos de streaming e orientação de uso."
+              "description": "Conexão à internet (Wi-Fi ou cabo), instalação de aplicativos de streaming (Netflix, Prime Video, Disney+) e orientação de uso."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Integração de Dispositivos e Organização de Cabos",
+              "description": "Instalação de Soundbars, Home Theaters, consoles de videogame, TV Box, Fire Stick e ocultação/gerenciamento de cabos."
             }
           }
         ]
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -23.96612982,
+        "longitude": -46.32258521
+      },
+      "sameAs": [
+        "https://maps.app.goo.gl/m4Hk9V1aQcHLCVRU8",
+        "https://www.instagram.com/instaladordetvemsantos/",
+        "https://www.instagram.com/instalador_tv/",
+        "https://www.facebook.com/tvinstalador",
+        "https://br.pinterest.com/instalador_tv/"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "178"
+      },
+      "email": "contato@instaladortv.com",
+      "logo": "https://instaladortv.com/assets/img/logo192x192.png",
+      "currenciesAccepted": "BRL",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55-13-99117-1478",
+        "email": "contato@instaladortv.com",
+        "contactType": "customer service",
+        "availableLanguage": "Portuguese",
+        "areaServed": {
+          "@type": "City",
+          "name": "Santos"
+        },
+        "hoursAvailable": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "08:00",
+            "closes": "17:00"
+          }
+        ]
       }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://instaladortv.com/especialidades/instalador-tv-ponta-da-praia-embare#catalogo",
+      "name": "Serviços de Instalação de TV",
+      "provider": {
+        "@id": "https://instaladortv.com/#business"
+      },
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Instalação de Suporte de TV",
+            "description": "Instalação de suporte fixo, inclinável ou articulado para TV em parede de alvenaria, painel de madeira e drywall com nivelamento a laser."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Configuração de Smart TV",
+            "description": "Conexão à internet (Wi-Fi ou cabo), instalação de aplicativos de streaming e orientação de uso."
+          }
+        }
+      ]
     },
     {
       "@type": "HowTo",
