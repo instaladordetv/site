@@ -194,7 +194,7 @@ svg.svg-inline.fa-2x{font-size:2em}
 <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
 <header class="site-header">
     <div class="header-inner">
-      <a href="../index.html" class="brand-title">Instalador de TV em Santos</a>
+      <a href="../index" class="brand-title">Instalador de TV em Santos</a>
 
       <button
         type="button"
@@ -209,8 +209,8 @@ svg.svg-inline.fa-2x{font-size:2em}
       <div id="header-right" class="header-right">
         <nav id="main-nav" aria-label="Menu principal" class="main-nav">
           <ul class="nav-list">
-            <li><a href="contatos.html" aria-current="page">Contatos</a></li>
-            <li><a href="../indexblog.html">Blog</a></li>
+            <li><a href="contatos" aria-current="page">Contatos</a></li>
+            <li><a href="../indexblog">Blog</a></li>
             <li class="has-submenu">
               <button
                 type="button"
@@ -222,10 +222,10 @@ svg.svg-inline.fa-2x{font-size:2em}
                 Serviços <span aria-hidden="true">▾</span>
               </button>
               <ul id="submenu-servicos" class="submenu" aria-label="Submenu de serviços">
-                <li><a href="../especialidades/instalar-configurar.html">Configuração de TV</a></li>
-                <li><a href="../especialidades/instalar-suporte.html">Valor da Instalação</a></li>
-                <li><a href="../especialidades/instalar-suporte-tv.html">Instalação de suporte</a></li>
-                <li><a href="../especialidades/servico-instalar-tv.html">Serviço de instalação</a></li>
+                <li><a href="../especialidades/instalar-configurar">Configuração de TV</a></li>
+                <li><a href="../especialidades/instalar-suporte">Valor da Instalação</a></li>
+                <li><a href="../especialidades/instalar-suporte-tv">Instalação de suporte</a></li>
+                <li><a href="../especialidades/servico-instalar-tv">Serviço de instalação</a></li>
               </ul>
             </li>
           </ul>
@@ -312,26 +312,31 @@ svg.svg-inline.fa-2x{font-size:2em}
         "@id": "https://instaladortv.com/#website",
         "url": "https://instaladortv.com/",
         "name": "InstaladorTV.com"
-      },
-      "about": {
-        "@id": "https://instaladortv.com/#business"
       }
     },
     {
-      "@type": "HomeAndConstructionBusiness",
+      "@type": [
+        "LocalBusiness",
+        "HomeAndConstructionBusiness"
+      ],
       "@id": "https://instaladortv.com/#business",
       "name": "Instalador de TV em Santos",
       "url": "https://instaladortv.com/",
-      "image": "https://instaladortv.com/assets/img/instalador-tv-hero.jpg",
       "telephone": "+55-13-99117-1478",
+      "email": "contato@instaladortv.com",
+      "sameAs": [
+        "https://maps.app.goo.gl/m4Hk9V1aQcHLCVRU8",
+        "https://www.instagram.com/instalador_tv/",
+        "https://www.facebook.com/tvinstalador",
+        "https://br.pinterest.com/instalador_tv/"
+      ],
       "priceRange": "$$",
-      "description": "Instalação segura de TV em parede, painel ou drywall com nivelamento a laser e acabamento sem fios aparentes. Agendamento conforme disponibilidade em Santos.",
+      "paymentAccepted": "Pix, Dinheiro, Cartão de Crédito",
+      "currenciesAccepted": "BRL",
       "founder": {
         "@type": "Person",
-        "@id": "https://instaladortv.com/#milton-santos",
         "name": "Milton Santos",
-        "url": "https://instaladortv.com/institucional/quem-somos",
-        "jobTitle": "Técnico Especialista em Instalação de TV"
+        "jobTitle": "Técnico Instalador de TV"
       },
       "address": {
         "@type": "PostalAddress",
@@ -339,136 +344,21 @@ svg.svg-inline.fa-2x{font-size:2em}
         "addressLocality": "Santos",
         "addressRegion": "SP",
         "postalCode": "11045-050",
-        "addressCountry": "BR",
-        "addressNeighborhood": "Boqueirão"
+        "addressNeighborhood": "Boqueirão",
+        "addressCountry": "BR"
       },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Santos",
-          "sameAs": "https://www.wikidata.org/wiki/Q81823"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Gonzaga"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Ponta da Praia"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Embaré"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Boqueirão"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Marapé"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Campo Grande"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "José Menino"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Estuário"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Pompeia"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Aparecida"
-        },
-        {
-          "@type": "Neighborhood",
-          "name": "Vila Belmiro"
-        }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday"
-          ],
-          "opens": "08:00",
-          "closes": "17:00"
-        }
-      ],
-      "paymentAccepted": "Pix, Dinheiro, Cartão de Crédito",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Serviços de Instalação e Configuração de TV",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Instalação de Suporte de TV",
-              "description": "Instalação de suporte fixo, inclinável ou articulado para TV em parede, painel de madeira e drywall com nivelamento a laser."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Configuração de Smart TV",
-              "description": "Conexão à internet (Wi-Fi ou cabo), instalação de aplicativos de streaming (Netflix, Prime Video, Disney+) e orientação de uso."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Integração de Dispositivos e Organização de Cabos",
-              "description": "Instalação de Soundbars, Home Theaters, consoles de videogame, TV Box, Fire Stick e ocultação/gerenciamento de cabos."
-            }
-          }
-        ]
+      "areaServed": {
+        "@type": "City",
+        "name": "Santos",
+        "sameAs": "https://www.wikidata.org/wiki/Q81823"
       },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -23.96612982,
-        "longitude": -46.32258521
-      },
-      "sameAs": [
-        "https://maps.app.goo.gl/m4Hk9V1aQcHLCVRU8",
-        "https://www.instagram.com/instaladordetvemsantos/",
-        "https://www.instagram.com/instalador_tv/",
-        "https://www.facebook.com/tvinstalador",
-        "https://br.pinterest.com/instalador_tv/"
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "178"
-      },
-      "email": "contato@instaladortv.com",
-      "logo": "https://instaladortv.com/assets/img/logo192x192.png",
-      "currenciesAccepted": "BRL",
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+55-13-99117-1478",
         "email": "contato@instaladortv.com",
         "contactType": "customer service",
         "availableLanguage": "Portuguese",
-        "areaServed": {
-          "@type": "City",
-          "name": "Santos"
-        },
+        "areaServed": "BR",
         "hoursAvailable": [
           {
             "@type": "OpeningHoursSpecification",
@@ -484,33 +374,55 @@ svg.svg-inline.fa-2x{font-size:2em}
             "closes": "17:00"
           }
         ]
-      }
-    },
-    {
-      "@type": "OfferCatalog",
-      "@id": "https://instaladortv.com/institucional/contatos#catalogo",
-      "name": "Serviços de Instalação de TV",
-      "provider": {
-        "@id": "https://instaladortv.com/#business"
       },
-      "itemListElement": [
+      "openingHoursSpecification": [
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Fixação de suportes de TV (fixos, inclináveis e articulados)",
-            "description": "Instalação com nivelamento a laser em parede de alvenaria, painel de madeira ou drywall, seguindo as normas NBR 5410 e NR-10."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Configuração de Smart TV e organização de cabos",
-            "description": "Configuração inicial, ocultação de cabos e integração de dispositivos externos com garantia de 3 meses."
-          }
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
         }
-      ]
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "bestRating": "5",
+        "ratingCount": "178"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de Instalação de TV",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fixação de suportes de TV (fixos, inclináveis e articulados)",
+              "description": "Instalação com nivelamento a laser em parede de alvenaria, painel de madeira ou drywall, seguindo as normas NBR 5410 e NR-10."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Configuração de Smart TV e organização de cabos",
+              "description": "Configuração inicial, ocultação de cabos e integração de dispositivos externos com garantia de 3 meses."
+            }
+          }
+        ]
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -23.96612982,
+        "longitude": -46.32258521
+      }
     }
   ]
 }
